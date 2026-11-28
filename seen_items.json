@@ -1,9 +1,30 @@
 {
+  "29450": {
+    "name": "Яблоко Медовый хруст",
+    "price": "135",
+    "old_price": "225",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/yabloko-medovyy-khrust-29450/"
+  },
   "605": {
     "name": "Лук репчатый",
     "price": "37",
     "old_price": "62",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/luk-repchatyy-605/"
+  },
+  "71655": {
+    "name": "Шоколад молочный с солёным арахисом и карамелью",
+    "price": "123",
+    "old_price": "205",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shokolad-molochnyy-s-solyenym-arakhisom-i-karamelyu-71655/"
+  },
+  "114794": {
+    "name": "Сэндвич с тунцом и салатом Айсберг",
+    "price": "162",
+    "old_price": "270",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sendvich-s-tuntsom-i-salatom-aysberg-114794/"
   }
 }
