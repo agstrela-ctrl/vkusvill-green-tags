@@ -41,13 +41,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lapsha-udon-s-kalmarami-119435/"
   },
-  "82338": {
-    "name": "Наггетсы куриные, 500 г",
-    "price": "311",
-    "old_price": "518",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/naggetsy-kurinye-82338/"
-  },
   "117219": {
     "name": "Паста Ризони с куриными фрикадельками и томатным соусом",
     "price": "179",
@@ -97,13 +90,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shashlyk-kurinyy-s-sousom-ayoli-98595/"
   },
-  "54880": {
-    "name": "Котлеты из телятины",
-    "price": "270",
-    "old_price": "450",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-iz-telyatiny-54880/"
-  },
   "12304": {
     "name": "Котлеты из кролика",
     "price": "320",
@@ -118,26 +104,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-tushenaya-s-ovoshchami-89997/"
   },
-  "88563": {
-    "name": "Желе \"Шарики\" клубника, яблоко-виноград, апельсин-маракуйя",
-    "price": "168",
-    "old_price": "280",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zhele-shariki-klubnika-88563/"
-  },
   "63899": {
     "name": "Котлеты из свинины и говядины, 300 г",
     "price": "282",
     "old_price": "470",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotlety-iz-svininy-i-govyadiny-63899/"
-  },
-  "125081": {
-    "name": "Крокеты по-французски с грибами и творожным сыром",
-    "price": "279",
-    "old_price": "465",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krokety-po-frantsuzski-s-gribami-i-tvorozhnym-syrom-125081/"
   },
   "108518": {
     "name": "Конвертики с капустой и грибами, постные",
@@ -146,13 +118,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/konvertiki-s-kapustoy-i-gribami-108518/"
   },
-  "114501": {
-    "name": "Овсяноблин с курицей, творожным сыром и вялеными томатами",
-    "price": "155",
-    "old_price": "258",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ovsyanoblin-s-kuritsey-114501/"
-  },
   "127532": {
     "name": "Курица с картофелем по-деревенски и маринованной капустой",
     "price": "198",
@@ -160,19 +125,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kuritsa-s-kartofelem-po-derevenski-i-marinovannoy-kapustoy-127532/"
   },
-  "14844": {
-    "name": "Котлеты \"Домашние\"",
-    "price": "222",
-    "old_price": "370",
+  "53285": {
+    "name": "Пирожное \"Пралине Роял\", 110 г",
+    "price": "134",
+    "old_price": "224",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-domashnie-14844/"
-  },
-  "100149": {
-    "name": "Каша гречневая \"по-драгомировски\" на бульоне из грибов",
-    "price": "120",
-    "old_price": "200",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kasha-grechnevaya-po-dragomirovski-na-bulone-iz-gribov-100149/"
+    "link": "https://vkusvill.ru/goods/pirozhnoe-praline-royal-53285/"
   },
   "127264": {
     "name": "Сэндвич ролл с индейкой и запеченной тыквой",
@@ -180,13 +138,6 @@
     "old_price": "340",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-roll-s-indeykoy-i-zapechennoy-tykvoy-127264/"
-  },
-  "125443": {
-    "name": "Чизкейк Сан-Себастьян \"Баскская ночь\", 100 г",
-    "price": "127",
-    "old_price": "212",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chizkeyk-san-sebastyan-baskskaya-noch-125443/"
   },
   "71374": {
     "name": "Салат \"Гранатовый\" с куриным филе, 500 г",
@@ -202,47 +153,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kukuruza-mini-21394/"
   },
+  "104678": {
+    "name": "Рулетики-мини с маком",
+    "price": "121",
+    "old_price": "202",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ruletiki-mini-s-makom-104678/"
+  },
   "28942": {
     "name": "Смородина красная, 125 г",
     "price": "277",
     "old_price": "462",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/smorodina-krasnaya-28942/"
-  },
-  "90948": {
-    "name": "Рулет из цыпленка-бройлера на зерновом откорме \"Сливочный с зеленью\"",
-    "price": "591",
-    "old_price": "985",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/rulet-iz-tsyplenka-broylera-na-zernovom-otkorme-slivochnyy-s-zelenyu-90948/"
-  },
-  "119677": {
-    "name": "Торт \"Банан-карамель\" с вареной сгущенкой",
-    "price": "512",
-    "old_price": "854",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-banan-karamel-s-varenoy-sgushchenkoy-119677/"
-  },
-  "124131": {
-    "name": "Пирожное \"Медовик\" в дубайском стиле",
-    "price": "253",
-    "old_price": "422",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhnoe-medovik-v-dubayskom-stile-124131/"
-  },
-  "30211": {
-    "name": "Омлет с сыром и шпинатом",
-    "price": "142",
-    "old_price": "236",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/omlet-s-syrom-i-shpinatom-30211/"
-  },
-  "115089": {
-    "name": "Шаурма с курицей и луком фри",
-    "price": "180",
-    "old_price": "300",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shaurma-s-kuritsey-i-lukom-fri-115089/"
   },
   "116805": {
     "name": "Ряженка безлактозная 2,5%",
@@ -272,11 +195,32 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zharkoe-iz-krolika-so-smetanoy-115112/"
   },
-  "18743": {
-    "name": "Эклер \"Классический\"",
-    "price": "221",
-    "old_price": "368",
+  "90948": {
+    "name": "Рулет из цыпленка-бройлера на зерновом откорме \"Сливочный с зеленью\"",
+    "price": "591",
+    "old_price": "985",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/ekler-klassicheskiy-18743/"
+    "link": "https://vkusvill.ru/goods/rulet-iz-tsyplenka-broylera-na-zernovom-otkorme-slivochnyy-s-zelenyu-90948/"
+  },
+  "119677": {
+    "name": "Торт \"Банан-карамель\" с вареной сгущенкой",
+    "price": "512",
+    "old_price": "854",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-banan-karamel-s-varenoy-sgushchenkoy-119677/"
+  },
+  "30211": {
+    "name": "Омлет с сыром и шпинатом",
+    "price": "142",
+    "old_price": "236",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/omlet-s-syrom-i-shpinatom-30211/"
+  },
+  "115089": {
+    "name": "Шаурма с курицей и луком фри",
+    "price": "180",
+    "old_price": "300",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shaurma-s-kuritsey-i-lukom-fri-115089/"
   }
 }
