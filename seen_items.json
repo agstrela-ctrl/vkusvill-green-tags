@@ -1,16 +1,16 @@
 {
-  "17243": {
-    "name": "Изделие цельнозер. без муки \"Целебный\" с цикорием",
-    "price": "38",
-    "old_price": "63",
+  "88508": {
+    "name": "Шашлык из курицы гриль",
+    "price": "198",
+    "old_price": "330",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-tselnozer-bez-muki-tselebnyy-s-tsikoriem-17243/"
+    "link": "https://vkusvill.ru/goods/shashlyk-iz-kuritsy-gril-88508/"
   },
-  "69091": {
-    "name": "Изделие цельнозерновое без муки \"Полбяной с пажитником\"",
-    "price": "50",
-    "old_price": "83",
+  "123016": {
+    "name": "\"Пицца-кот\" с ветчиной и сыром",
+    "price": "282",
+    "old_price": "470",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-tselnozernovoe-bez-muki-polbyanoy-s-pazhitnikom-69091/"
+    "link": "https://vkusvill.ru/goods/pitstsa-kot-s-vetchinoy-i-syrom-123016/"
   }
 }
