@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-kurinaya-s-farfalle-75244/"
   },
-  "125622": {
-    "name": "Чиабатта с оливками",
-    "price": "71",
-    "old_price": "118",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chiabatta-s-olivkami-125622/"
-  },
   "105270": {
     "name": "Комбо-набор: Котлета куриная с картофельным пюре и Салат \"Витаминный\" с лимонной заправкой",
     "price": "240",
@@ -33,13 +26,6 @@
     "old_price": "270",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/roll-simfoniya-klassiki-s-krabovymi-palochkami-71190/"
-  },
-  "119435": {
-    "name": "Лапша удон с кальмарами, креветками и овощами",
-    "price": "239",
-    "old_price": "398",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lapsha-udon-s-kalmarami-119435/"
   },
   "117219": {
     "name": "Паста Ризони с куриными фрикадельками и томатным соусом",
@@ -110,13 +96,6 @@
     "old_price": "470",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotlety-iz-svininy-i-govyadiny-63899/"
-  },
-  "108518": {
-    "name": "Конвертики с капустой и грибами, постные",
-    "price": "118",
-    "old_price": "196",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/konvertiki-s-kapustoy-i-gribami-108518/"
   },
   "127532": {
     "name": "Курица с картофелем по-деревенски и маринованной капустой",
@@ -201,20 +180,6 @@
     "old_price": "985",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/rulet-iz-tsyplenka-broylera-na-zernovom-otkorme-slivochnyy-s-zelenyu-90948/"
-  },
-  "119677": {
-    "name": "Торт \"Банан-карамель\" с вареной сгущенкой",
-    "price": "512",
-    "old_price": "854",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-banan-karamel-s-varenoy-sgushchenkoy-119677/"
-  },
-  "30211": {
-    "name": "Омлет с сыром и шпинатом",
-    "price": "142",
-    "old_price": "236",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/omlet-s-syrom-i-shpinatom-30211/"
   },
   "115089": {
     "name": "Шаурма с курицей и луком фри",
