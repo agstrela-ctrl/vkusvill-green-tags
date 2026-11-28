@@ -20,33 +20,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/baton-bez-dobavleniya-sakhara-narezannyy-115477/"
   },
-  "71190": {
-    "name": "Ролл \"Симфония классики\" с крабовыми палочками",
-    "price": "162",
-    "old_price": "270",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/roll-simfoniya-klassiki-s-krabovymi-palochkami-71190/"
-  },
-  "117219": {
-    "name": "Паста Ризони с куриными фрикадельками и томатным соусом",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pasta-rizoni-s-kurinymi-frikadelkami-i-tomatnym-sousom-117219/"
-  },
   "46647": {
     "name": "Гречка с котлетами из индейки",
     "price": "192",
     "old_price": "320",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grechka-s-kotletami-iz-indeyki-46647/"
-  },
-  "62414": {
-    "name": "Котлеты куриные",
-    "price": "258",
-    "old_price": "430",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-kurinye-62414/"
   },
   "98204": {
     "name": "Сэндвич ролл с индейкой и сладким чили",
@@ -90,13 +69,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kuritsa-s-kartofelem-po-derevenski-i-marinovannoy-kapustoy-127532/"
   },
-  "53285": {
-    "name": "Пирожное \"Пралине Роял\", 110 г",
-    "price": "134",
-    "old_price": "224",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhnoe-praline-royal-53285/"
-  },
   "127264": {
     "name": "Сэндвич ролл с индейкой и запеченной тыквой",
     "price": "204",
@@ -117,13 +89,6 @@
     "old_price": "235",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kukuruza-mini-21394/"
-  },
-  "104678": {
-    "name": "Рулетики-мини с маком",
-    "price": "121",
-    "old_price": "202",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ruletiki-mini-s-makom-104678/"
   },
   "28942": {
     "name": "Смородина красная, 125 г",
@@ -159,19 +124,5 @@
     "old_price": "832",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zharkoe-iz-krolika-so-smetanoy-115112/"
-  },
-  "90948": {
-    "name": "Рулет из цыпленка-бройлера на зерновом откорме \"Сливочный с зеленью\"",
-    "price": "591",
-    "old_price": "985",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/rulet-iz-tsyplenka-broylera-na-zernovom-otkorme-slivochnyy-s-zelenyu-90948/"
-  },
-  "115089": {
-    "name": "Шаурма с курицей и луком фри",
-    "price": "180",
-    "old_price": "300",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shaurma-s-kuritsey-i-lukom-fri-115089/"
   }
 }
