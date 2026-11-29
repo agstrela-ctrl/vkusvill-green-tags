@@ -1,10 +1,10 @@
 {
-  "123607": {
-    "name": "Пирожное \"Малина\" в шоколаде с малиновым конфи",
-    "price": "216",
-    "old_price": "360",
+  "488": {
+    "name": "Филе грудки цыпленка-бройлера",
+    "price": "406",
+    "old_price": "676",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhnoe-malina-v-shokolade-s-malinovym-konfi-123607/"
+    "link": "https://vkusvill.ru/goods/file-grudki-tsyplenka-broylera-488/"
   },
   "34835": {
     "name": "Салат \"Витаминный\" с лимонной заправкой",
@@ -62,12 +62,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grechka-s-kotletami-iz-indeyki-46647/"
   },
-  "101657": {
-    "name": "Десерт \"Баноффи\" с бананом и маскарпоне",
-    "price": "227",
-    "old_price": "378",
+  "128534": {
+    "name": "Торт бисквитно-маковый \"Любимой маме\" с маракуйей",
+    "price": "585",
+    "old_price": "975",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/desert-banoffi-s-bananom-i-maskarpone-101657/"
+    "link": "https://vkusvill.ru/goods/tort-biskvitno-makovyy-lyubimoy-mame-s-marakuyey-128534/"
   },
   "101137": {
     "name": "Торт \"Брауни\", веган",
@@ -75,6 +75,13 @@
     "old_price": "678",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-brauni-101137/"
+  },
+  "68168": {
+    "name": "Суповой набор говяжий, охлажденный",
+    "price": "209",
+    "old_price": "349",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/supovoy-nabor-govyazhiy-68168/"
   },
   "123897": {
     "name": "Сэндвич \"ВкусМаффин\" с курицей",
@@ -103,6 +110,13 @@
     "old_price": "152",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bretsel-na-slivochnom-masle-s-kunzhutom-107823/"
+  },
+  "17916": {
+    "name": "Чизкейк \"Нью-Йорк\", охлажденный",
+    "price": "539",
+    "old_price": "898",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/chizkeyk-nyu-york-17916/"
   },
   "101062": {
     "name": "Кнекерсы кукурузные с перцем, луком и огурцами",
