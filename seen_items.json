@@ -48,13 +48,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-granatovyy-s-kurinym-file-71374/"
   },
-  "28942": {
-    "name": "Смородина красная, 125 г",
-    "price": "277",
-    "old_price": "462",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/smorodina-krasnaya-28942/"
-  },
   "123947": {
     "name": "Десерт \"НеНаполеон\" с кокосовым кремом, веган",
     "price": "140",
@@ -68,5 +61,12 @@
     "old_price": "832",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zharkoe-iz-krolika-so-smetanoy-115112/"
+  },
+  "28942": {
+    "name": "Смородина красная, 125 г",
+    "price": "277",
+    "old_price": "462",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/smorodina-krasnaya-28942/"
   }
 }
