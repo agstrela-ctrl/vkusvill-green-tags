@@ -1,38 +1,10 @@
 {
-  "20542": {
-    "name": "Сэндвич ролл \"Цезарь\"",
-    "price": "137",
-    "old_price": "229",
+  "122489": {
+    "name": "Чиабатта с куриной ветчиной и соусом \"Цезарь\", кафе",
+    "price": "173",
+    "old_price": "288",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-tsezar-20542/"
-  },
-  "104860": {
-    "name": "Кольцо песочное с арахисом",
-    "price": "75",
-    "old_price": "125",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/koltso-pesochnoe-s-arakhisom-104860/"
-  },
-  "65395": {
-    "name": "Сочники с творогом (набор 250 г)",
-    "price": "222",
-    "old_price": "370",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sochniki-s-tvorogom-nabor-250-g-65395/"
-  },
-  "121339": {
-    "name": "Кесадилья с курицей, шпинатом и моцареллой",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kesadilya-s-kuritsey-121339/"
-  },
-  "54702": {
-    "name": "Торт \"Медовый\" со сметанным кремом",
-    "price": "395",
-    "old_price": "658",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-medovyy-so-smetannym-kremom-54702/"
+    "link": "https://vkusvill.ru/goods/chiabatta-s-kurinoy-vetchinoy-i-sousom-tsezar-122489/"
   },
   "71374": {
     "name": "Салат \"Гранатовый\" с куриным филе, 500 г",
