@@ -34,13 +34,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kuritsa-s-kartofelem-po-derevenski-i-marinovannoy-kapustoy-127532/"
   },
-  "58320": {
-    "name": "Слайм \"Смайлик\" в ассортименте",
-    "price": "181",
-    "old_price": "302",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/slaym-smaylik-v-assortimente-58320/"
-  },
   "101062": {
     "name": "Кнекерсы кукурузные с перцем, луком и огурцами",
     "price": "74",
@@ -61,6 +54,13 @@
     "old_price": "234",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-nenapoleon-s-kokosovym-kremom-123947/"
+  },
+  "58320": {
+    "name": "Слайм \"Смайлик\" в ассортименте",
+    "price": "181",
+    "old_price": "302",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/slaym-smaylik-v-assortimente-58320/"
   },
   "28942": {
     "name": "Смородина красная, 125 г",
