@@ -1,16 +1,9 @@
 {
-  "105270": {
-    "name": "Комбо-набор: Котлета куриная с картофельным пюре и Салат \"Витаминный\" с лимонной заправкой",
-    "price": "240",
-    "old_price": "400",
+  "731": {
+    "name": "Бананы",
+    "price": "101",
+    "old_price": "168",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kombo-nabor-kotleta-kurinaya-s-kartofelnym-pyure-i-salat-vitaminnyy-s-limonnoy-zapravkoy-105270/"
-  },
-  "115477": {
-    "name": "Батон без добавления сахара нарезанный, половинка",
-    "price": "35",
-    "old_price": "58",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/baton-bez-dobavleniya-sakhara-narezannyy-115477/"
+    "link": "https://vkusvill.ru/goods/banany-731/"
   }
 }
