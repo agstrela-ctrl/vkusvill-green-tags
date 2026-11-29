@@ -1,11 +1,4 @@
 {
-  "34835": {
-    "name": "Салат \"Витаминный\" с лимонной заправкой",
-    "price": "132",
-    "old_price": "220",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-vitaminnyy-s-limonnoy-zapravkoy-34835/"
-  },
   "105270": {
     "name": "Комбо-набор: Котлета куриная с картофельным пюре и Салат \"Витаминный\" с лимонной заправкой",
     "price": "240",
@@ -26,13 +19,6 @@
     "old_price": "260",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bitochki-iz-kuritsy-i-syra-s-zapechennym-kartofelem-92843/"
-  },
-  "113281": {
-    "name": "Комбо-набор: Грудка куриная с картофелем по-деревенски и Салат из летних овощей",
-    "price": "240",
-    "old_price": "400",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kombo-nabor-grudka-kurinaya-s-kartofelem-po-derevenski-i-salat-iz-letnikh-ovoshchey-113281/"
   },
   "68168": {
     "name": "Суповой набор говяжий, охлажденный",
@@ -61,20 +47,6 @@
     "old_price": "152",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bretsel-na-slivochnom-masle-s-kunzhutom-107823/"
-  },
-  "101062": {
-    "name": "Кнекерсы кукурузные с перцем, луком и огурцами",
-    "price": "74",
-    "old_price": "124",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/knekersy-kukuruznye-s-pertsem-101062/"
-  },
-  "71374": {
-    "name": "Салат \"Гранатовый\" с куриным филе, 500 г",
-    "price": "456",
-    "old_price": "760",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-granatovyy-s-kurinym-file-71374/"
   },
   "58320": {
     "name": "Слайм \"Смайлик\" в ассортименте",
