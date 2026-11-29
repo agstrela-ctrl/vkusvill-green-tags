@@ -1,24 +1,10 @@
 {
-  "488": {
-    "name": "Филе грудки цыпленка-бройлера",
-    "price": "406",
-    "old_price": "676",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-grudki-tsyplenka-broylera-488/"
-  },
   "34835": {
     "name": "Салат \"Витаминный\" с лимонной заправкой",
     "price": "132",
     "old_price": "220",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-vitaminnyy-s-limonnoy-zapravkoy-34835/"
-  },
-  "75244": {
-    "name": "Котлета куриная с фарфалле",
-    "price": "156",
-    "old_price": "260",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-s-farfalle-75244/"
   },
   "105270": {
     "name": "Комбо-набор: Котлета куриная с картофельным пюре и Салат \"Витаминный\" с лимонной заправкой",
@@ -48,20 +34,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kombo-nabor-grudka-kurinaya-s-kartofelem-po-derevenski-i-salat-iz-letnikh-ovoshchey-113281/"
   },
-  "46647": {
-    "name": "Гречка с котлетами из индейки",
-    "price": "192",
-    "old_price": "320",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/grechka-s-kotletami-iz-indeyki-46647/"
-  },
-  "101137": {
-    "name": "Торт \"Брауни\", веган",
-    "price": "407",
-    "old_price": "678",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-brauni-101137/"
-  },
   "68168": {
     "name": "Суповой набор говяжий, охлажденный",
     "price": "209",
@@ -90,13 +62,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bretsel-na-slivochnom-masle-s-kunzhutom-107823/"
   },
-  "17916": {
-    "name": "Чизкейк \"Нью-Йорк\", охлажденный",
-    "price": "539",
-    "old_price": "898",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chizkeyk-nyu-york-17916/"
-  },
   "101062": {
     "name": "Кнекерсы кукурузные с перцем, луком и огурцами",
     "price": "74",
@@ -110,13 +75,6 @@
     "old_price": "760",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-granatovyy-s-kurinym-file-71374/"
-  },
-  "123947": {
-    "name": "Десерт \"НеНаполеон\" с кокосовым кремом, веган",
-    "price": "140",
-    "old_price": "234",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/desert-nenapoleon-s-kokosovym-kremom-123947/"
   },
   "58320": {
     "name": "Слайм \"Смайлик\" в ассортименте",
