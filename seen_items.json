@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-kuritsey-i-ananasami-68083/"
   },
-  "18580": {
-    "name": "Бедро цыпленка бройлера",
-    "price": "285",
-    "old_price": "475",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bedro-tsyplenka-broylera-18580/"
-  },
   "102212": {
     "name": "Комбо-набор: Биточек сочный с пенне и Салат \"Крабовый\"",
     "price": "240",
@@ -41,13 +34,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/golen-tsyplenka-broylera-khalyal-24952/"
   },
-  "14962": {
-    "name": "Мясо цыпленка-бройлера на косточке",
-    "price": "334",
-    "old_price": "556",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/myaso-tsyplenka-broylera-na-kostochke-14962/"
-  },
   "271": {
     "name": "Кефир детский 3,2%, 210 г",
     "price": "32",
@@ -68,13 +54,6 @@
     "old_price": "230",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kasha-risovaya-na-kokosovoy-osnove-s-s-frukt-33785/"
-  },
-  "31275": {
-    "name": "Укроп, 100 г",
-    "price": "63",
-    "old_price": "105",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ukrop-31275/"
   },
   "127143": {
     "name": "Круассан миндальный с яблоком и корицей",
@@ -125,27 +104,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-dlya-burgera-iz-govyadiny-s-syrom-90296/"
   },
-  "22779": {
-    "name": "Творог \"Зернышко\" 9%, 300 г",
-    "price": "112",
-    "old_price": "186",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-zernyshko-9-22779/"
-  },
-  "116536": {
-    "name": "Молоко 3,5-4% со слоем сливок",
-    "price": "85",
-    "old_price": "142",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/moloko-3-116536/"
-  },
-  "118663": {
-    "name": "Масса творожная с ванилью 23%",
-    "price": "65",
-    "old_price": "108",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/massa-tvorozhnaya-s-vanilyu-23-118663/"
-  },
   "26198": {
     "name": "Изделие х/б \"Бородинский\" бездрожжевой",
     "price": "49",
@@ -173,13 +131,6 @@
     "old_price": "710",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shashlychki-kurinye-v-bekone-s-pechenymi-ovoshchami-i-syrnym-sousom-117119/"
-  },
-  "62806": {
-    "name": "Фарш из говядины и свинины, 360 г",
-    "price": "212",
-    "old_price": "353",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/farsh-iz-govyadiny-i-svininy-62806/"
   },
   "75360": {
     "name": "Творог Савушкин продукт Мягкий нежный обезжиренный 125 г",
@@ -253,8 +204,8 @@
   },
   "68612": {
     "name": "Ряженка Вкуснотеево 3,2% 900 г",
-    "price": "107",
-    "old_price": "179",
+    "price": "137",
+    "old_price": "229",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ryazhenka-vkusnoteevo-3-68612/"
   },
@@ -264,19 +215,5 @@
     "old_price": "998",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/myakot-yagnenka-bez-kosti-khalyal-113775/"
-  },
-  "127153": {
-    "name": "Полутушка утки \"По-пекински\"",
-    "price": "471",
-    "old_price": "785",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/polutushka-utki-po-pekinski-127153/"
-  },
-  "112139": {
-    "name": "Йогурт \"Мандарин\" 5,3%",
-    "price": "58",
-    "old_price": "96",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yogurt-mandarin-5-112139/"
   }
 }
