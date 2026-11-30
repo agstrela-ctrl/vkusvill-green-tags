@@ -1,23 +1,9 @@
 {
-  "40085": {
-    "name": "Мандарины с листочком",
-    "price": "195",
-    "old_price": "325",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/mandariny-s-listochkom-40085/"
-  },
   "109206": {
     "name": "Лук крымский, 300 г",
     "price": "93",
     "old_price": "155",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/luk-krymskiy-109206/"
-  },
-  "126315": {
-    "name": "Гранат \"ВВ отборное\", шт",
-    "price": "288",
-    "old_price": "480",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/granat-vv-otbornoe-126315/"
   }
 }
