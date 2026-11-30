@@ -1,11 +1,4 @@
 {
-  "23160": {
-    "name": "Микс салатный \"Грасс\"",
-    "price": "144",
-    "old_price": "240",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-salatnyy-grass-23160/"
-  },
   "104701": {
     "name": "Закрытый омлет с ветчиной и сыром, кафе",
     "price": "155",
@@ -19,13 +12,6 @@
     "old_price": "340",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zavtrak-boul-s-khashbraunom-99743/"
-  },
-  "86669": {
-    "name": "Корюшка жареная, 200 г",
-    "price": "286",
-    "old_price": "477",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/koryushka-zharenaya-86669/"
   },
   "62324": {
     "name": "Стейк мачете в устрично-луковом маринаде",
@@ -54,13 +40,6 @@
     "old_price": "322",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/stripsy-iz-file-tsyplenka-broylera-na-zernovom-otkorme-123860/"
-  },
-  "118102": {
-    "name": "Шашлык из свиного окорока с аджапсандали",
-    "price": "498",
-    "old_price": "830",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shashlyk-iz-svinogo-okoroka-s-adzhapsandali-118102/"
   },
   "127027": {
     "name": "Сэндвич с грибами и сливочным соусом",
@@ -110,13 +89,6 @@
     "old_price": "445",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sosiski-iz-indeyki-s-brokkoli-i-morkovyu-23598/"
-  },
-  "119946": {
-    "name": "Лапша из батата с говядиной и овощами",
-    "price": "221",
-    "old_price": "368",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lapsha-iz-batata-s-govyadinoy-i-ovoshchami-119946/"
   },
   "118985": {
     "name": "Грибы свежие Майтаке, 150 г",
