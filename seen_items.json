@@ -6,12 +6,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/luk-repchatyy-605/"
   },
-  "603": {
-    "name": "Картофель красный",
-    "price": "48",
-    "old_price": "80",
+  "18735": {
+    "name": "Морковь мытая",
+    "price": "53",
+    "old_price": "88",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kartofel-krasnyy-603/"
+    "link": "https://vkusvill.ru/goods/morkov-mytaya-18735/"
   },
   "15991": {
     "name": "Яблоко Богатырь",
@@ -19,5 +19,12 @@
     "old_price": "197",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/yabloko-bogatyr-15991/"
+  },
+  "603": {
+    "name": "Картофель красный",
+    "price": "48",
+    "old_price": "80",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kartofel-krasnyy-603/"
   }
 }
