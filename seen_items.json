@@ -1,11 +1,4 @@
 {
-  "605": {
-    "name": "Лук репчатый",
-    "price": "37",
-    "old_price": "62",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/luk-repchatyy-605/"
-  },
   "18735": {
     "name": "Морковь мытая",
     "price": "53",
@@ -27,54 +20,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
   },
-  "104701": {
-    "name": "Закрытый омлет с ветчиной и сыром, кафе",
-    "price": "155",
-    "old_price": "258",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zakrytyy-omlet-s-vetchinoy-i-syrom-104701/"
-  },
-  "99768": {
-    "name": "Пикша филе спинка без кожи зам., 500 г",
-    "price": "750",
-    "old_price": "1250",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/piksha-file-spinka-bez-kozhi-zam-99768/"
-  },
-  "75991": {
-    "name": "Микс салатный \"Витамикс\" , 150 г",
-    "price": "159",
-    "old_price": "265",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-salatnyy-vitamiks--75991/"
-  },
-  "123860": {
-    "name": "Стрипсы из филе цыпленка-бройлера на зерновом откорме",
-    "price": "193",
-    "old_price": "322",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/stripsy-iz-file-tsyplenka-broylera-na-zernovom-otkorme-123860/"
-  },
   "123577": {
     "name": "Ветчина из индейки со сливками",
     "price": "359",
     "old_price": "598",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/vetchina-iz-indeyki-so-slivkami-123577/"
-  },
-  "76038": {
-    "name": "Джекфрут очищенный, 150 г",
-    "price": "264",
-    "old_price": "440",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/dzhekfrut-ochishchennyy-76038/"
-  },
-  "26582": {
-    "name": "Стрипсы в панировке",
-    "price": "186",
-    "old_price": "310",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/stripsy-v-panirovke-26582/"
   },
   "23598": {
     "name": "Сосиски из индейки с брокколи и морковью",
@@ -89,12 +40,5 @@
     "old_price": "360",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/griby-svezhie-maytake-118985/"
-  },
-  "81029": {
-    "name": "Шоколад ассорти \"Палитра вкусов\"",
-    "price": "233",
-    "old_price": "388",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shokolad-assorti-palitra-vkusov-81029/"
   }
 }
