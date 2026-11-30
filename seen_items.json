@@ -1,23 +1,9 @@
 {
-  "39249": {
-    "name": "Чиабатта с курицей, моцареллой и омлетом, кафе",
-    "price": "173",
-    "old_price": "288",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chiabatta-s-kuritsey-39249/"
-  },
   "123729": {
     "name": "Чиабатта оливковая с ветчиной из индейки, омлетом и сырным соусом, кафе",
     "price": "169",
     "old_price": "282",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-olivkovaya-s-vetchinoy-iz-indeyki-123729/"
-  },
-  "118985": {
-    "name": "Грибы свежие Майтаке, 150 г",
-    "price": "216",
-    "old_price": "360",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/griby-svezhie-maytake-118985/"
   }
 }
