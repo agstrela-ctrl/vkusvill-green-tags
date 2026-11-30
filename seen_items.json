@@ -27,13 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-salatnyy-grass-23160/"
   },
-  "23954": {
-    "name": "Сэндвич ролл с курицей и соусом \"Дор-Блю\"",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-s-kuritsey-i-sousom-dor-blyu-23954/"
-  },
   "63576": {
     "name": "Семга филе-кусок на коже охл., 350 г",
     "price": "798",
@@ -167,6 +160,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotlety-iz-shchuki-okhl-15924/"
   },
+  "23598": {
+    "name": "Сосиски из индейки с брокколи и морковью",
+    "price": "267",
+    "old_price": "445",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sosiski-iz-indeyki-s-brokkoli-i-morkovyu-23598/"
+  },
   "119946": {
     "name": "Лапша из батата с говядиной и овощами",
     "price": "221",
@@ -236,13 +236,6 @@
     "old_price": "404",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sosiski-sochnye-iz-indeyki-123576/"
-  },
-  "64465": {
-    "name": "Ассорти чизкейков, 4 шт",
-    "price": "443",
-    "old_price": "738",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/assorti-chizkeykov-64465/"
   },
   "123577": {
     "name": "Ветчина из индейки со сливками",
