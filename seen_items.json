@@ -1,17 +1,17 @@
 {
+  "731": {
+    "name": "Бананы",
+    "price": "101",
+    "old_price": "168",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/banany-731/"
+  },
   "18735": {
     "name": "Морковь мытая",
     "price": "53",
     "old_price": "88",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morkov-mytaya-18735/"
-  },
-  "21495": {
-    "name": "Мандарины Абхазия",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/mandariny-abkhaziya-21495/"
   },
   "19080": {
     "name": "Хлеб \"Донской\", нарезка",
