@@ -1,4 +1,11 @@
 {
+  "114231": {
+    "name": "Яблоко молодое Липецкое",
+    "price": "93",
+    "old_price": "155",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/yabloko-molodoe-lipetskoe-114231/"
+  },
   "114432": {
     "name": "Яблоко вишневое",
     "price": "124",
@@ -12,5 +19,12 @@
     "old_price": "155",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/luk-krymskiy-109206/"
+  },
+  "126315": {
+    "name": "Гранат \"ВВ отборное\", шт",
+    "price": "288",
+    "old_price": "480",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/granat-vv-otbornoe-126315/"
   }
 }
