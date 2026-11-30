@@ -13,13 +13,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zakrytyy-omlet-s-vetchinoy-i-syrom-104701/"
   },
-  "107585": {
-    "name": "Салат из соевой спаржи с соусом маринованный по-корейски",
-    "price": "143",
-    "old_price": "238",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-iz-soevoy-sparzhi-s-sousom-marinovannyy-po-koreyski-107585/"
-  },
   "75991": {
     "name": "Микс салатный \"Витамикс\" , 150 г",
     "price": "159",
@@ -40,19 +33,5 @@
     "old_price": "451",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/vetchina-iz-kuritsy-s-krolikom-zapechennaya-117331/"
-  },
-  "738": {
-    "name": "Хурма спелая",
-    "price": "138",
-    "old_price": "230",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khurma-spelaya-738/"
-  },
-  "63921": {
-    "name": "Йогурт \"Голубика-ежевика\" с гранолой и изюмом",
-    "price": "74",
-    "old_price": "124",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yogurt-golubika-ezhevika-s-granoloy-i-izyumom-63921/"
   }
 }
