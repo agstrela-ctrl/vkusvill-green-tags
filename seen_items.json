@@ -13,19 +13,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morkov-mytaya-18735/"
   },
+  "21495": {
+    "name": "Мандарины Абхазия",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/mandariny-abkhaziya-21495/"
+  },
   "19080": {
     "name": "Хлеб \"Донской\", нарезка",
     "price": "30",
     "old_price": "50",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
-  },
-  "122780": {
-    "name": "Микс салатный \"Тулон\", 180г",
-    "price": "105",
-    "old_price": "175",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-salatnyy-tulon-122780/"
   },
   "104701": {
     "name": "Закрытый омлет с ветчиной и сыром, кафе",
@@ -34,33 +34,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zakrytyy-omlet-s-vetchinoy-i-syrom-104701/"
   },
-  "76038": {
-    "name": "Джекфрут очищенный, 150 г",
-    "price": "264",
-    "old_price": "440",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/dzhekfrut-ochishchennyy-76038/"
-  },
-  "53285": {
-    "name": "Пирожное \"Пралине Роял\", 110 г",
-    "price": "134",
-    "old_price": "224",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhnoe-praline-royal-53285/"
-  },
   "99768": {
     "name": "Пикша филе спинка без кожи зам., 500 г",
     "price": "750",
     "old_price": "1250",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/piksha-file-spinka-bez-kozhi-zam-99768/"
-  },
-  "26582": {
-    "name": "Стрипсы в панировке",
-    "price": "186",
-    "old_price": "310",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/stripsy-v-panirovke-26582/"
   },
   "75991": {
     "name": "Микс салатный \"Витамикс\" , 150 г",
@@ -69,26 +48,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-salatnyy-vitamiks--75991/"
   },
-  "23598": {
-    "name": "Сосиски из индейки с брокколи и морковью",
-    "price": "267",
-    "old_price": "445",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sosiski-iz-indeyki-s-brokkoli-i-morkovyu-23598/"
-  },
   "123860": {
     "name": "Стрипсы из филе цыпленка-бройлера на зерновом откорме",
     "price": "193",
     "old_price": "322",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/stripsy-iz-file-tsyplenka-broylera-na-zernovom-otkorme-123860/"
-  },
-  "118985": {
-    "name": "Грибы свежие Майтаке, 150 г",
-    "price": "216",
-    "old_price": "360",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/griby-svezhie-maytake-118985/"
   },
   "123577": {
     "name": "Ветчина из индейки со сливками",
@@ -97,18 +62,39 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/vetchina-iz-indeyki-so-slivkami-123577/"
   },
+  "76038": {
+    "name": "Джекфрут очищенный, 150 г",
+    "price": "264",
+    "old_price": "440",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/dzhekfrut-ochishchennyy-76038/"
+  },
+  "26582": {
+    "name": "Стрипсы в панировке",
+    "price": "186",
+    "old_price": "310",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/stripsy-v-panirovke-26582/"
+  },
+  "23598": {
+    "name": "Сосиски из индейки с брокколи и морковью",
+    "price": "267",
+    "old_price": "445",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sosiski-iz-indeyki-s-brokkoli-i-morkovyu-23598/"
+  },
+  "118985": {
+    "name": "Грибы свежие Майтаке, 150 г",
+    "price": "216",
+    "old_price": "360",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/griby-svezhie-maytake-118985/"
+  },
   "81029": {
     "name": "Шоколад ассорти \"Палитра вкусов\"",
     "price": "233",
     "old_price": "388",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shokolad-assorti-palitra-vkusov-81029/"
-  },
-  "603": {
-    "name": "Картофель красный",
-    "price": "48",
-    "old_price": "80",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kartofel-krasnyy-603/"
   }
 }
