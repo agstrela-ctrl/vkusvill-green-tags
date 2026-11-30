@@ -20,13 +20,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/gorbusha-slabosolenaya-lomtiki-66659/"
   },
-  "81525": {
-    "name": "Салат по-гречески с сыром \"Фета\"",
-    "price": "191",
-    "old_price": "318",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-po-grecheski-s-syrom-feta-81525/"
-  },
   "23160": {
     "name": "Микс салатный \"Грасс\"",
     "price": "144",
@@ -62,19 +55,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ukrop-31275/"
   },
+  "27966": {
+    "name": "Пирог осетинский \"Картофель с сыром\", 250 г",
+    "price": "138",
+    "old_price": "230",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pirog-osetinskiy-kartofel-s-syrom-27966/"
+  },
   "104701": {
     "name": "Закрытый омлет с ветчиной и сыром, кафе",
     "price": "155",
     "old_price": "258",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zakrytyy-omlet-s-vetchinoy-i-syrom-104701/"
-  },
-  "63579": {
-    "name": "Нерка слабосоленая ломтик, 100 г",
-    "price": "249",
-    "old_price": "415",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/nerka-slabosolenaya-lomtik-63579/"
   },
   "107585": {
     "name": "Салат из соевой спаржи с соусом маринованный по-корейски",
@@ -83,26 +76,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-iz-soevoy-sparzhi-s-sousom-marinovannyy-po-koreyski-107585/"
   },
-  "127532": {
-    "name": "Курица с картофелем по-деревенски и маринованной капустой",
-    "price": "198",
-    "old_price": "330",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kuritsa-s-kartofelem-po-derevenski-i-marinovannoy-kapustoy-127532/"
-  },
   "86669": {
     "name": "Корюшка жареная, 200 г",
     "price": "286",
     "old_price": "477",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/koryushka-zharenaya-86669/"
-  },
-  "65794": {
-    "name": "Нерка холодного копчения ломтики, 100 г",
-    "price": "280",
-    "old_price": "467",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/nerka-kholodnogo-kopcheniya-lomtiki-65794/"
   },
   "116990": {
     "name": "Квисо цыпленка-бройлера в цитрусовом маринаде",
@@ -118,13 +97,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/steyk-machete-v-ustrichno-lukovom-marinade-62324/"
   },
-  "116530": {
-    "name": "Творог детский \"Земляника\" 4,2%",
-    "price": "49",
-    "old_price": "82",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-detskiy-zemlyanika-4-116530/"
-  },
   "120589": {
     "name": "Кальмар стружка сушено-вяленый с перцем, 70 г",
     "price": "144",
@@ -138,13 +110,6 @@
     "old_price": "222",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/produkt-kislomolochnyy-exponenta-high-pro-so-vkusom-limonnyy-chizkeyk-obezzhirennyy-250-g-114510/"
-  },
-  "124258": {
-    "name": "Cыр плавленый Hochland Мега ломтик чеддер 45% 140 г",
-    "price": "149",
-    "old_price": "249",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/cyr-plavlenyy-hochland-mega-lomtik-chedder-45-140-g-124258/"
   },
   "127027": {
     "name": "Сэндвич с грибами и сливочным соусом",
@@ -202,13 +167,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotlety-iz-shchuki-okhl-15924/"
   },
-  "23598": {
-    "name": "Сосиски из индейки с брокколи и морковью",
-    "price": "267",
-    "old_price": "445",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sosiski-iz-indeyki-s-brokkoli-i-morkovyu-23598/"
-  },
   "119946": {
     "name": "Лапша из батата с говядиной и овощами",
     "price": "221",
@@ -230,13 +188,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/forel-malosolenaya-opalennaya-file-kusok-83788/"
   },
-  "127264": {
-    "name": "Сэндвич ролл с индейкой и запеченной тыквой",
-    "price": "204",
-    "old_price": "340",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-s-indeykoy-i-zapechennoy-tykvoy-127264/"
-  },
   "124492": {
     "name": "Десерт творожный на финиковом сиропе 12%",
     "price": "105",
@@ -251,13 +202,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lyulya-kebab-iz-govyadiny-i-baraniny-po-gizhduvanski-126684/"
   },
-  "114227": {
-    "name": "Трубочки вафельные с фисташк. начинкой, 2 шт.",
-    "price": "95",
-    "old_price": "158",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/trubochki-vafelnye-s-fistashk-nachinkoy-114227/"
-  },
   "117331": {
     "name": "Ветчина \"Из курицы с кроликом запеченная\"",
     "price": "271",
@@ -271,13 +215,6 @@
     "old_price": "180",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/strelki-chesnoka-solenye-125281/"
-  },
-  "102642": {
-    "name": "Сэндвич-ролл с курицей и сливочным сыром",
-    "price": "150",
-    "old_price": "250",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-s-kuritsey-i-slivochnym-syrom-102642/"
   },
   "125084": {
     "name": "Биолакт детский с инулином, 210 г",
