@@ -1,17 +1,17 @@
 {
+  "69648": {
+    "name": "Мандарины Надоркотт",
+    "price": "252",
+    "old_price": "420",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/mandariny-nadorkott-69648/"
+  },
   "104701": {
     "name": "Закрытый омлет с ветчиной и сыром, кафе",
     "price": "155",
     "old_price": "258",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zakrytyy-omlet-s-vetchinoy-i-syrom-104701/"
-  },
-  "99743": {
-    "name": "Завтрак боул с хашбрауном, кафе",
-    "price": "204",
-    "old_price": "340",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zavtrak-boul-s-khashbraunom-99743/"
   },
   "62324": {
     "name": "Стейк мачете в устрично-луковом маринаде",
@@ -47,20 +47,6 @@
     "old_price": "290",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-s-gribami-i-slivochnym-sousom-127027/"
-  },
-  "68412": {
-    "name": "Сэндвич ролл \"Сельдь под шубой\"",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-seld-pod-shuboy-68412/"
-  },
-  "14501": {
-    "name": "Наггетсы куриные, 250 г",
-    "price": "171",
-    "old_price": "285",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/naggetsy-kurinye-14501/"
   },
   "76038": {
     "name": "Джекфрут очищенный, 150 г",
@@ -103,13 +89,6 @@
     "old_price": "451",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/vetchina-iz-kuritsy-s-krolikom-zapechennaya-117331/"
-  },
-  "97953": {
-    "name": "Язык свиной прессованный, 150 г",
-    "price": "296",
-    "old_price": "493",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yazyk-svinoy-pressovannyy-97953/"
   },
   "123577": {
     "name": "Ветчина из индейки со сливками",
