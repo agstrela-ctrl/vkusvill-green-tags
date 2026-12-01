@@ -104,13 +104,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-dlya-burgera-iz-govyadiny-s-syrom-90296/"
   },
-  "26198": {
-    "name": "Изделие х/б \"Бородинский\" бездрожжевой",
-    "price": "49",
-    "old_price": "82",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-borodinskiy-bezdrozhzhevoy-26198/"
-  },
   "90366": {
     "name": "Набор пирожных \"Картошка - Муравьешкино\", 6 шт.",
     "price": "317",
@@ -195,25 +188,11 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/rulka-kaliningradskaya-s-kvashenoy-kapustoy-i-brusnikoy-125188/"
   },
-  "127568": {
-    "name": "Окорочок утиный в маринаде Хойсин",
-    "price": "677",
-    "old_price": "1128",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/okorochok-utinyy-v-marinade-khoysin-127568/"
-  },
   "68612": {
     "name": "Ряженка Вкуснотеево 3,2% 900 г",
     "price": "137",
     "old_price": "229",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ryazhenka-vkusnoteevo-3-68612/"
-  },
-  "113775": {
-    "name": "Мякоть ягненка без кости Халяль",
-    "price": "599",
-    "old_price": "998",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/myakot-yagnenka-bez-kosti-khalyal-113775/"
   }
 }
