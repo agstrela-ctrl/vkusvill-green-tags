@@ -1,58 +1,30 @@
 {
-  "271": {
-    "name": "Кефир детский 3,2%, 210 г",
-    "price": "32",
-    "old_price": "54",
-    "discount": "41",
-    "link": "https://vkusvill.ru/goods/kefir-detskiy-3-271/"
-  },
-  "25528": {
-    "name": "Авокадо Хасс, 600 г",
-    "price": "351",
-    "old_price": "585",
+  "605": {
+    "name": "Лук репчатый",
+    "price": "37",
+    "old_price": "62",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/avokado-khass-25528/"
+    "link": "https://vkusvill.ru/goods/luk-repchatyy-605/"
   },
-  "115459": {
-    "name": "Котлеты из мяса цыплят-бройлеров с сыром сулугуни и базиликом",
-    "price": "307",
-    "old_price": "511",
+  "619": {
+    "name": "Кабачки",
+    "price": "215",
+    "old_price": "358",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-iz-myasa-tsyplyat-broylerov-s-syrom-suluguni-i-bazilikom-115459/"
+    "link": "https://vkusvill.ru/goods/kabachki-619/"
   },
-  "75360": {
-    "name": "Творог Савушкин продукт Мягкий нежный обезжиренный 125 г",
-    "price": "40",
-    "old_price": "67",
+  "71612": {
+    "name": "Кокосовое молоко Foco Organic Tetra Pak 250 мл",
+    "price": "71",
+    "old_price": "119",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-savushkin-produkt-myagkiy-nezhnyy-obezzhirennyy-125-g-75360/"
+    "link": "https://vkusvill.ru/goods/kokosovoe-moloko-foco-organic-tetra-pak-250-ml-71612/"
   },
-  "128342": {
-    "name": "Хурма Персимон дольки, 140 г",
-    "price": "117",
-    "old_price": "195",
+  "110865": {
+    "name": "Сливки питьевые Село Зеленое для взбивания ультрапастеризованные 33% 200 г",
+    "price": "125",
+    "old_price": "209",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/khurma-persimon-dolki-128342/"
-  },
-  "125081": {
-    "name": "Крокеты по-французски с грибами и творожным сыром",
-    "price": "279",
-    "old_price": "465",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krokety-po-frantsuzski-s-gribami-i-tvorozhnym-syrom-125081/"
-  },
-  "124094": {
-    "name": "Скумбрия филе-кусок горячего копчения, 200 г",
-    "price": "375",
-    "old_price": "625",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/skumbriya-file-kusok-goryachego-kopcheniya-124094/"
-  },
-  "125188": {
-    "name": "Рулька \"Калининградская\" с квашеной капустой и брусникой",
-    "price": "407",
-    "old_price": "678",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/rulka-kaliningradskaya-s-kvashenoy-kapustoy-i-brusnikoy-125188/"
+    "link": "https://vkusvill.ru/goods/slivki-pitevye-selo-zelenoe-dlya-vzbivaniya-ultrapasterizovannye-33-200-g-110865/"
   }
 }
