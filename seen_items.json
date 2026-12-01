@@ -104,18 +104,18 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/skumbriya-file-kusok-goryachego-kopcheniya-124094/"
   },
-  "125188": {
-    "name": "Рулька \"Калининградская\" с квашеной капустой и брусникой",
-    "price": "407",
-    "old_price": "678",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/rulka-kaliningradskaya-s-kvashenoy-kapustoy-i-brusnikoy-125188/"
-  },
   "68612": {
     "name": "Ряженка Вкуснотеево 3,2% 900 г",
     "price": "137",
     "old_price": "229",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ryazhenka-vkusnoteevo-3-68612/"
+  },
+  "125188": {
+    "name": "Рулька \"Калининградская\" с квашеной капустой и брусникой",
+    "price": "407",
+    "old_price": "678",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/rulka-kaliningradskaya-s-kvashenoy-kapustoy-i-brusnikoy-125188/"
   }
 }
