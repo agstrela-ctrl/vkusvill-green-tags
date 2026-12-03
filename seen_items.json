@@ -41,12 +41,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-molochnyy-napoleon-20744/"
   },
-  "46868": {
-    "name": "Голубика \"ВВ Отборное\", 250 г",
-    "price": "417",
-    "old_price": "695",
+  "66659": {
+    "name": "Горбуша слабосоленая ломтики, 100 г",
+    "price": "237",
+    "old_price": "395",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/golubika-vv-otbornoe-46868/"
+    "link": "https://vkusvill.ru/goods/gorbusha-slabosolenaya-lomtiki-66659/"
   },
   "17125": {
     "name": "Салат Айсберг, 200 г",
@@ -111,6 +111,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/syr-strachatella-150-g-65890/"
   },
+  "126378": {
+    "name": "Салат с курицей и маринованными лисичками",
+    "price": "203",
+    "old_price": "338",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-s-kuritsey-i-marinovannymi-lisichkami-126378/"
+  },
   "121251": {
     "name": "Филе куриной грудки с кунжутом, запеченное",
     "price": "194",
@@ -124,13 +131,6 @@
     "old_price": "306",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/syr-strachatella-bezlaktoznyy-123191/"
-  },
-  "84160": {
-    "name": "Сыр \"Страчателла-Трюфель\", 200 г",
-    "price": "240",
-    "old_price": "400",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/syr-strachatella-tryufel-84160/"
   },
   "15433": {
     "name": "Молоко 2,5% в бутылке, 450 мл",
@@ -146,6 +146,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/syr-s-beloy-plesenyu-kamamber-bezlaktoznyy-108876/"
   },
+  "125473": {
+    "name": "Плов \"Самаркандский\" с изюмом",
+    "price": "316",
+    "old_price": "526",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/plov-samarkandskiy-s-izyumom-125473/"
+  },
   "112416": {
     "name": "Колбаса вареная \"Мортаделла Трюфельная\", нарезка 120 г",
     "price": "174",
@@ -153,25 +160,11 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kolbasa-varenaya-mortadella-tryufelnaya-112416/"
   },
-  "126378": {
-    "name": "Салат с курицей и маринованными лисичками",
-    "price": "203",
-    "old_price": "338",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-s-kuritsey-i-marinovannymi-lisichkami-126378/"
-  },
   "21115": {
     "name": "Масло из козьего молока, вес",
     "price": "1195",
     "old_price": "1992",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/maslo-iz-kozego-moloka-21115/"
-  },
-  "125473": {
-    "name": "Плов \"Самаркандский\" с изюмом",
-    "price": "316",
-    "old_price": "526",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/plov-samarkandskiy-s-izyumom-125473/"
   }
 }
