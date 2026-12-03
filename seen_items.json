@@ -76,13 +76,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lapsha-iz-batata-s-krevetkami-v-souse-teriyaki-113300/"
   },
-  "119445": {
-    "name": "Тофу с томатами и базиликом, 250 г",
-    "price": "111",
-    "old_price": "185",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tofu-s-tomatami-i-bazilikom-119445/"
-  },
   "117119": {
     "name": "Шашлычки куриные в беконе с печеными овощами и сырным соусом",
     "price": "426",
@@ -117,12 +110,5 @@
     "old_price": "82",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/moloko-2-15433/"
-  },
-  "125473": {
-    "name": "Плов \"Самаркандский\" с изюмом",
-    "price": "316",
-    "old_price": "526",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/plov-samarkandskiy-s-izyumom-125473/"
   }
 }
