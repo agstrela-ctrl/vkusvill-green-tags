@@ -118,13 +118,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-kuritsey-i-marinovannymi-lisichkami-126378/"
   },
-  "121251": {
-    "name": "Филе куриной грудки с кунжутом, запеченное",
-    "price": "194",
-    "old_price": "324",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-kurinoy-grudki-s-kunzhutom-121251/"
-  },
   "123191": {
     "name": "Сыр \"Страчателла\" безлактозный, 150 г",
     "price": "184",
@@ -159,6 +152,13 @@
     "old_price": "290",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kolbasa-varenaya-mortadella-tryufelnaya-112416/"
+  },
+  "121251": {
+    "name": "Филе куриной грудки с кунжутом, запеченное",
+    "price": "194",
+    "old_price": "324",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/file-kurinoy-grudki-s-kunzhutom-121251/"
   },
   "21115": {
     "name": "Масло из козьего молока, вес",
