@@ -1,9 +1,16 @@
 {
-  "18735": {
-    "name": "Морковь мытая",
-    "price": "53",
-    "old_price": "88",
+  "127053": {
+    "name": "Спагетти отварные, зам",
+    "price": "42",
+    "old_price": "70",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/morkov-mytaya-18735/"
+    "link": "https://vkusvill.ru/goods/spagetti-otvarnye-127053/"
+  },
+  "110412": {
+    "name": "Тесто Bontier Катаифи замороженное 450 г",
+    "price": "219",
+    "old_price": "365",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/testo-bontier-kataifi-zamorozhennoe-450-g-110412/"
   }
 }
