@@ -97,13 +97,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shashlychki-kurinye-v-bekone-s-pechenymi-ovoshchami-i-syrnym-sousom-117119/"
   },
-  "65293": {
-    "name": "Сардельки свиные Ближние Горки 580 г",
-    "price": "293",
-    "old_price": "489",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sardelki-svinye-blizhnie-gorki-580-g-65293/"
-  },
   "65890": {
     "name": "Сыр \"Страчателла\" 150 г",
     "price": "178",
@@ -132,13 +125,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/moloko-2-15433/"
   },
-  "108876": {
-    "name": "Сыр с белой плесенью \"Камамбер\" безлактозный, 125 г",
-    "price": "192",
-    "old_price": "320",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/syr-s-beloy-plesenyu-kamamber-bezlaktoznyy-108876/"
-  },
   "125473": {
     "name": "Плов \"Самаркандский\" с изюмом",
     "price": "316",
@@ -146,25 +132,11 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/plov-samarkandskiy-s-izyumom-125473/"
   },
-  "112416": {
-    "name": "Колбаса вареная \"Мортаделла Трюфельная\", нарезка 120 г",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kolbasa-varenaya-mortadella-tryufelnaya-112416/"
-  },
   "121251": {
     "name": "Филе куриной грудки с кунжутом, запеченное",
     "price": "194",
     "old_price": "324",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/file-kurinoy-grudki-s-kunzhutom-121251/"
-  },
-  "21115": {
-    "name": "Масло из козьего молока, вес",
-    "price": "1195",
-    "old_price": "1992",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/maslo-iz-kozego-moloka-21115/"
   }
 }
