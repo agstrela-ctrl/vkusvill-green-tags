@@ -6,12 +6,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-tselnozernovoy-s-otrubyami-58728/"
   },
-  "32931": {
-    "name": "Тартин пшенично-ржаной, половинка",
-    "price": "50",
-    "old_price": "84",
+  "98575": {
+    "name": "Крем-суп с лисичками и белыми грибами",
+    "price": "187",
+    "old_price": "312",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/tartin-pshenichno-rzhanoy-32931/"
+    "link": "https://vkusvill.ru/goods/krem-sup-s-lisichkami-i-belymi-gribami-98575/"
   },
   "100604": {
     "name": "Картофель мини с чесноком, зеленью запеченный",
@@ -41,19 +41,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/blinchiki-postnye-na-kokosovom-napitke-s-vishney-128481/"
   },
+  "109601": {
+    "name": "Конвертики с курицей, шпинатом и сыром",
+    "price": "183",
+    "old_price": "305",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/konvertiki-s-kuritsey-109601/"
+  },
   "44309": {
     "name": "Капуста белокочанная резаная \"Свежая капуста\"",
     "price": "75",
     "old_price": "125",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
-  },
-  "111212": {
-    "name": "Куриное филе запеченное с цукини и моцареллой",
-    "price": "197",
-    "old_price": "328",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kurinoe-file-zapechennoe-s-tsukini-i-motsarelloy-111212/"
   },
   "20744": {
     "name": "Десерт молочный \"Наполеон\"",
@@ -83,13 +83,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-aysberg-17125/"
   },
-  "31276": {
-    "name": "Лук зеленый, 100 г",
-    "price": "72",
-    "old_price": "120",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/luk-zelenyy-31276/"
-  },
   "49979": {
     "name": "Изделие х/б \"Тостовый с льном и кунжутом\", нарезка",
     "price": "62",
@@ -117,13 +110,6 @@
     "old_price": "340",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lapsha-iz-batata-s-krevetkami-v-souse-teriyaki-113300/"
-  },
-  "77153": {
-    "name": "Свекольник на кефире",
-    "price": "119",
-    "old_price": "198",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/svekolnik-na-kefire-77153/"
   },
   "119445": {
     "name": "Тофу с томатами и базиликом, 250 г",
@@ -208,13 +194,6 @@
     "old_price": "290",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kolbasa-varenaya-mortadella-tryufelnaya-112416/"
-  },
-  "127022": {
-    "name": "Творог \"Савушкин Хуторок\" 9 % цилиндр 300 г",
-    "price": "113",
-    "old_price": "189",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-savushkin-khutorok-9-tsilindr-300-g-127022/"
   },
   "126612": {
     "name": "Йогурт \"Кокосовый крем\" с миндалем и кокосовой стружкой",
