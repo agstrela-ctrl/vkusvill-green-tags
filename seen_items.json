@@ -27,33 +27,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kasha-perlovaya-s-gribami-i-syrom-125604/"
   },
-  "79208": {
-    "name": "Салат из свеклы с черносливом и грецкими орехами",
-    "price": "114",
-    "old_price": "190",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-iz-svekly-s-chernoslivom-i-gretskimi-orekhami-79208/"
-  },
   "89186": {
     "name": "Хлеб \"На кефире с сывороткой\", нарезка",
     "price": "60",
     "old_price": "100",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-na-kefire-s-syvorotkoy-89186/"
-  },
-  "62798": {
-    "name": "Фарш из говядины \"Постный по стандарту ВВ\", 360 г",
-    "price": "249",
-    "old_price": "415",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/farsh-iz-govyadiny-postnyy-po-standartu-vv-62798/"
-  },
-  "42406": {
-    "name": "Кефир 2,5% в бутылке, 900 г",
-    "price": "69",
-    "old_price": "115",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kefir-2-42406/"
   },
   "21482": {
     "name": "Лаваш \"Армянский\" тандырный, 150 г",
@@ -90,33 +69,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-tykvennyy-s-semechkami-125687/"
   },
-  "82086": {
-    "name": "Суп \"Уха\" (с горбушей, судаком, палтусом), 270 г",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-ukha-s-gorbushey-82086/"
-  },
   "63727": {
     "name": "Клаб-сэндвич с курицей и яйцом",
     "price": "144",
     "old_price": "240",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/klab-sendvich-s-kuritsey-i-yaytsom-63727/"
-  },
-  "18360": {
-    "name": "Суп \"Харчо\"",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-kharcho-18360/"
-  },
-  "68307": {
-    "name": "Суп Том ям с курицей",
-    "price": "184",
-    "old_price": "307",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-tom-yam-s-kuritsey-68307/"
   },
   "119016": {
     "name": "Микс из капусты краснокочанной, капусты белокочанной и моркови, нарезка",
@@ -131,13 +89,6 @@
     "old_price": "527",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/krylo-tsyplenka-broylera-82543/"
-  },
-  "93018": {
-    "name": "Фрикадельки из мяса цыплят-бройлеров",
-    "price": "159",
-    "old_price": "265",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/frikadelki-iz-myasa-tsyplyat-broylerov-93018/"
   },
   "65549": {
     "name": "Семга слабосоленая ломтики, 100 г",
@@ -160,26 +111,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kinza-15310/"
   },
-  "98014": {
-    "name": "Улитка с творогом и изюмом",
-    "price": "90",
-    "old_price": "150",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ulitka-s-tvorogom-i-izyumom-98014/"
-  },
   "122034": {
     "name": "Крыло индейки в маринаде с лимоном и перцем",
     "price": "384",
     "old_price": "640",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/krylo-indeyki-v-marinade-s-limonom-i-pertsem-122034/"
-  },
-  "98614": {
-    "name": "Филе минтая жареное в кляре с картофельным пюре",
-    "price": "173",
-    "old_price": "288",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-mintaya-zharenoe-v-klyare-s-kartofelnym-pyure-98614/"
   },
   "65170": {
     "name": "Мойва жареная, 200 г",
@@ -216,13 +153,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/prorostki-fasoli-mash-17398/"
   },
-  "106517": {
-    "name": "Масса творожная с соленой карамелью и арахисом 12%",
-    "price": "86",
-    "old_price": "144",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/massa-tvorozhnaya-s-solenoy-karamelyu-i-arakhisom-12-106517/"
-  },
   "92875": {
     "name": "Молоко ЭкоНива пастеризованное цельное 3,3-6% 1 л",
     "price": "89",
@@ -244,26 +174,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/omlet-belkovyy-s-kurinym-file-52515/"
   },
-  "108518": {
-    "name": "Конвертики с капустой и грибами, постные",
-    "price": "118",
-    "old_price": "196",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/konvertiki-s-kapustoy-i-gribami-108518/"
-  },
   "128342": {
     "name": "Хурма Персимон дольки, 140 г",
     "price": "117",
     "old_price": "195",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khurma-persimon-dolki-128342/"
-  },
-  "124808": {
-    "name": "Чебурени с мясом, 4 шт",
-    "price": "145",
-    "old_price": "242",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chebureni-s-myasom-124808/"
   },
   "128481": {
     "name": "Блинчики постные на кокосовом напитке с вишней",
@@ -300,13 +216,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/odzhakhuri-s-kuritsey-114196/"
   },
-  "115669": {
-    "name": "Мимоза с горбушей горячего копчения",
-    "price": "197",
-    "old_price": "328",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/mimoza-s-gorbushey-goryachego-kopcheniya-115669/"
-  },
   "125444": {
     "name": "Салат винегрет с маринованными лисичками",
     "price": "125",
@@ -320,13 +229,6 @@
     "old_price": "290",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/klab-sendvich-s-vetchinoy-i-syrom-chedder-123710/"
-  },
-  "119124": {
-    "name": "Креветки \"Королевские\" очищ. с хвостом вареные подкопченные 41/50 охл., 150 г",
-    "price": "273",
-    "old_price": "455",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krevetki-korolevskie-ochishch-s-khvostom-varenye-podkopchennye-41-50-okhl-119124/"
   },
   "81523": {
     "name": "Круассан пшеничный с куриной ветчиной и сыром \"Моцарелла\"",
@@ -342,25 +244,11 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/gnezda-iz-tsyplenka-broylera-i-indeyki-po-italyanski-121009/"
   },
-  "38118": {
-    "name": "Блин-омлет с куриным филе",
-    "price": "151",
-    "old_price": "252",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/blin-omlet-s-kurinym-file-38118/"
-  },
   "115249": {
     "name": "Курица в сливочно-грибном соусе \"Альфредо\"",
     "price": "307",
     "old_price": "512",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kuritsa-v-slivochno-gribnom-souse-alfredo-115249/"
-  },
-  "74326": {
-    "name": "Суп \"Рассольник\" вегетарианский с грибами и сельдереем",
-    "price": "107",
-    "old_price": "178",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-rassolnik-vegetarianskiy-s-gribami-i-seldereem-74326/"
   }
 }
