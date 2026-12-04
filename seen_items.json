@@ -1,4 +1,53 @@
 {
+  "71058": {
+    "name": "Десерт Сливочно-шоколадный с вишней",
+    "price": "206",
+    "old_price": "344",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/desert-slivochno-shokoladnyy-s-vishney-71058/"
+  },
+  "58728": {
+    "name": "Хлеб цельнозерновой с отрубями",
+    "price": "180",
+    "old_price": "300",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-tselnozernovoy-s-otrubyami-58728/"
+  },
+  "123606": {
+    "name": "Пирожное \"Фисташка\" в шоколаде",
+    "price": "222",
+    "old_price": "370",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pirozhnoe-fistashka-v-shokolade-123606/"
+  },
+  "88414": {
+    "name": "Торт блинный шоколадный, 1 кг",
+    "price": "761",
+    "old_price": "1268",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-blinnyy-shokoladnyy-88414/"
+  },
+  "102212": {
+    "name": "Комбо-набор: Биточек сочный с пенне и Салат \"Крабовый\"",
+    "price": "240",
+    "old_price": "400",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kombo-nabor-bitochek-sochnyy-s-penne-i-salat-krabovyy-102212/"
+  },
+  "115285": {
+    "name": "Торт \"Медовый\" с карамелью, 450 г",
+    "price": "502",
+    "old_price": "836",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-medovyy-s-karamelyu-115285/"
+  },
+  "64073": {
+    "name": "Салат \"Крабовый\"",
+    "price": "161",
+    "old_price": "268",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-krabovyy-64073/"
+  },
   "19080": {
     "name": "Хлеб \"Донской\", нарезка",
     "price": "30",
@@ -6,25 +55,32 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
   },
-  "65890": {
-    "name": "Сыр \"Страчателла\" 150 г",
-    "price": "178",
-    "old_price": "297",
+  "123951": {
+    "name": "Самоса по-азиатски с курицей",
+    "price": "130",
+    "old_price": "217",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/syr-strachatella-150-g-65890/"
+    "link": "https://vkusvill.ru/goods/samosa-po-aziatski-s-kuritsey-123951/"
   },
-  "123191": {
-    "name": "Сыр \"Страчателла\" безлактозный, 150 г",
-    "price": "184",
-    "old_price": "306",
+  "23160": {
+    "name": "Микс салатный \"Грасс\"",
+    "price": "144",
+    "old_price": "240",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/syr-strachatella-bezlaktoznyy-123191/"
+    "link": "https://vkusvill.ru/goods/miks-salatnyy-grass-23160/"
   },
-  "15433": {
-    "name": "Молоко 2,5% в бутылке, 450 мл",
-    "price": "49",
-    "old_price": "82",
+  "108638": {
+    "name": "Торт \"Воздушный полет\"",
+    "price": "503",
+    "old_price": "838",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/moloko-2-15433/"
+    "link": "https://vkusvill.ru/goods/tort-vozdushnyy-polet-108638/"
+  },
+  "112773": {
+    "name": "Хлеб \"Гречневый\" на закваске",
+    "price": "77",
+    "old_price": "128",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-grechnevyy-na-zakvaske-112773/"
   }
 }
