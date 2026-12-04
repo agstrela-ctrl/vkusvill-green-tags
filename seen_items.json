@@ -76,6 +76,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kuritsa-s-kartofelem-po-derevenski-i-marinovannoy-kapustoy-127532/"
   },
+  "117672": {
+    "name": "Рис \"Басмати\" отварной",
+    "price": "155",
+    "old_price": "258",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ris-basmati-otvarnoy-117672/"
+  },
   "52515": {
     "name": "Омлет белковый с куриным филе, овощами и мягким сыром",
     "price": "172",
@@ -97,6 +104,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kruassan-pshenichnyy-s-kurinoy-vetchinoy-i-syrom-motsarella-81523/"
   },
+  "115249": {
+    "name": "Курица в сливочно-грибном соусе \"Альфредо\"",
+    "price": "307",
+    "old_price": "512",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kuritsa-v-slivochno-gribnom-souse-alfredo-115249/"
+  },
   "127027": {
     "name": "Сэндвич с грибами и сливочным соусом",
     "price": "174",
@@ -104,25 +118,11 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-s-gribami-i-slivochnym-sousom-127027/"
   },
-  "117672": {
-    "name": "Рис \"Басмати\" отварной",
-    "price": "155",
-    "old_price": "258",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ris-basmati-otvarnoy-117672/"
-  },
   "123710": {
     "name": "Клаб-сэндвич с ветчиной и сыром Чеддер",
     "price": "174",
     "old_price": "290",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/klab-sendvich-s-vetchinoy-i-syrom-chedder-123710/"
-  },
-  "115249": {
-    "name": "Курица в сливочно-грибном соусе \"Альфредо\"",
-    "price": "307",
-    "old_price": "512",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kuritsa-v-slivochno-gribnom-souse-alfredo-115249/"
   }
 }
