@@ -1,18 +1,4 @@
 {
-  "48637": {
-    "name": "Вареники \"Четыре сыра\"",
-    "price": "262",
-    "old_price": "437",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/vareniki-chetyre-syra-48637/"
-  },
-  "110730": {
-    "name": "Нерка филе с кожей зам., вес",
-    "price": "1593",
-    "old_price": "2655",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/nerka-file-s-kozhey-zam-110730/"
-  },
   "127099": {
     "name": "Котлета куриная в сухариках, зам",
     "price": "144",
@@ -26,5 +12,12 @@
     "old_price": "172",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/banany-731/"
+  },
+  "110730": {
+    "name": "Нерка филе с кожей зам., вес",
+    "price": "1593",
+    "old_price": "2655",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/nerka-file-s-kozhey-zam-110730/"
   }
 }
