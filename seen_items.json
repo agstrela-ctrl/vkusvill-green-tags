@@ -41,40 +41,12 @@
     "discount": "41",
     "link": "https://vkusvill.ru/goods/lavash-armyanskiy-tandyrnyy-21482/"
   },
-  "125981": {
-    "name": "Кукис \"Балу\" с вишневой начинкой, кафе",
-    "price": "107",
-    "old_price": "178",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kukis-balu-s-vishnevoy-nachinkoy-125981/"
-  },
-  "58171": {
-    "name": "Котлеты Домашние с картофельным пюре",
-    "price": "185",
-    "old_price": "308",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-domashnie-s-kartofelnym-pyure-58171/"
-  },
   "59996": {
     "name": "Блины овсяные, 6 шт",
     "price": "168",
     "old_price": "280",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bliny-ovsyanye-59996/"
-  },
-  "125687": {
-    "name": "Хлеб \"Тыквенный\" с семечками",
-    "price": "80",
-    "old_price": "133",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-tykvennyy-s-semechkami-125687/"
-  },
-  "63727": {
-    "name": "Клаб-сэндвич с курицей и яйцом",
-    "price": "144",
-    "old_price": "240",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/klab-sendvich-s-kuritsey-i-yaytsom-63727/"
   },
   "119016": {
     "name": "Микс из капусты краснокочанной, капусты белокочанной и моркови, нарезка",
@@ -125,13 +97,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/moyva-zharenaya-65170/"
   },
-  "113296": {
-    "name": "Крем-суп с тыквой и жареными креветками",
-    "price": "172",
-    "old_price": "286",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krem-sup-s-tykvoy-i-zharenymi-krevetkami-113296/"
-  },
   "127532": {
     "name": "Курица с картофелем по-деревенски и маринованной капустой",
     "price": "198",
@@ -139,26 +104,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kuritsa-s-kartofelem-po-derevenski-i-marinovannoy-kapustoy-127532/"
   },
-  "30357": {
-    "name": "Ассорти х/к из скумбрии и горбуши, 250 г",
-    "price": "288",
-    "old_price": "480",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/assorti-kh-k-iz-skumbrii-i-gorbushi-30357/"
-  },
   "17398": {
     "name": "Проростки Фасоли (маш)",
     "price": "96",
     "old_price": "160",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/prorostki-fasoli-mash-17398/"
-  },
-  "92875": {
-    "name": "Молоко ЭкоНива пастеризованное цельное 3,3-6% 1 л",
-    "price": "89",
-    "old_price": "149",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/moloko-ekoniva-pasterizovannoe-tselnoe-3-92875/"
   },
   "126530": {
     "name": "Зефир Беловея на сиропе топинамбура со вкусом апельсина, 200 гр",
@@ -181,19 +132,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khurma-persimon-dolki-128342/"
   },
-  "128481": {
-    "name": "Блинчики постные на кокосовом напитке с вишней",
-    "price": "132",
-    "old_price": "220",
+  "81523": {
+    "name": "Круассан пшеничный с куриной ветчиной и сыром \"Моцарелла\"",
+    "price": "150",
+    "old_price": "250",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/blinchiki-postnye-na-kokosovom-napitke-s-vishney-128481/"
-  },
-  "124143": {
-    "name": "Креветки с булгуром, брокколи, тыквой и соусом Тахини",
-    "price": "293",
-    "old_price": "488",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krevetki-s-bulgurom-124143/"
+    "link": "https://vkusvill.ru/goods/kruassan-pshenichnyy-s-kurinoy-vetchinoy-i-syrom-motsarella-81523/"
   },
   "127027": {
     "name": "Сэндвич с грибами и сливочным соусом",
@@ -209,33 +153,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ris-basmati-otvarnoy-117672/"
   },
-  "114196": {
-    "name": "Оджахури с курицей",
-    "price": "209",
-    "old_price": "348",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/odzhakhuri-s-kuritsey-114196/"
-  },
-  "125444": {
-    "name": "Салат винегрет с маринованными лисичками",
-    "price": "125",
-    "old_price": "208",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-vinegret-s-marinovannymi-lisichkami-125444/"
-  },
   "123710": {
     "name": "Клаб-сэндвич с ветчиной и сыром Чеддер",
     "price": "174",
     "old_price": "290",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/klab-sendvich-s-vetchinoy-i-syrom-chedder-123710/"
-  },
-  "81523": {
-    "name": "Круассан пшеничный с куриной ветчиной и сыром \"Моцарелла\"",
-    "price": "150",
-    "old_price": "250",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kruassan-pshenichnyy-s-kurinoy-vetchinoy-i-syrom-motsarella-81523/"
   },
   "121009": {
     "name": "Гнезда из цыпленка-бройлера и индейки \"По-итальянски\"",
