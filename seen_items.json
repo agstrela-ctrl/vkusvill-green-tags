@@ -1,17 +1,24 @@
 {
-  "731": {
-    "name": "Бананы",
-    "price": "103",
-    "old_price": "172",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/banany-731/"
-  },
   "605": {
     "name": "Лук репчатый",
     "price": "37",
     "old_price": "62",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/luk-repchatyy-605/"
+  },
+  "15456": {
+    "name": "Томаты красные",
+    "price": "141",
+    "old_price": "235",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tomaty-krasnye-15456/"
+  },
+  "731": {
+    "name": "Бананы",
+    "price": "103",
+    "old_price": "172",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/banany-731/"
   },
   "90194": {
     "name": "Зефир воздушный \"Барбекю\", 42г",
