@@ -1,11 +1,4 @@
 {
-  "79662": {
-    "name": "Курица с картофельным хашбрауном в тортилье",
-    "price": "185",
-    "old_price": "308",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kuritsa-s-kartofelnym-khashbraunom-v-tortile-79662/"
-  },
   "19080": {
     "name": "Хлеб \"Донской\", нарезка",
     "price": "30",
@@ -19,13 +12,6 @@
     "old_price": "297",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/syr-strachatella-150-g-65890/"
-  },
-  "126378": {
-    "name": "Салат с курицей и маринованными лисичками",
-    "price": "203",
-    "old_price": "338",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-s-kuritsey-i-marinovannymi-lisichkami-126378/"
   },
   "123191": {
     "name": "Сыр \"Страчателла\" безлактозный, 150 г",
