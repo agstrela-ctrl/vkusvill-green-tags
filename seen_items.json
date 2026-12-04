@@ -6,33 +6,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/baton-molodezhnaya-klassika-113571/"
   },
-  "106904": {
-    "name": "Макароны с тушёной говядиной",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/makarony-s-tushyenoy-govyadinoy-106904/"
-  },
   "68438": {
     "name": "Оладьи куриные, 320 г",
     "price": "228",
     "old_price": "380",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/oladi-kurinye-68438/"
-  },
-  "125604": {
-    "name": "Каша перловая с грибами и сыром",
-    "price": "114",
-    "old_price": "190",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kasha-perlovaya-s-gribami-i-syrom-125604/"
-  },
-  "89186": {
-    "name": "Хлеб \"На кефире с сывороткой\", нарезка",
-    "price": "60",
-    "old_price": "100",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-na-kefire-s-syvorotkoy-89186/"
   },
   "21482": {
     "name": "Лаваш \"Армянский\" тандырный, 150 г",
@@ -69,13 +48,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/semga-slabosolenaya-lomtiki-65549/"
   },
-  "113300": {
-    "name": "Лапша из батата с креветками в соусе терияки",
-    "price": "204",
-    "old_price": "340",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lapsha-iz-batata-s-krevetkami-v-souse-teriyaki-113300/"
-  },
   "15310": {
     "name": "Кинза, 50 г",
     "price": "69",
@@ -103,20 +75,6 @@
     "old_price": "330",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kuritsa-s-kartofelem-po-derevenski-i-marinovannoy-kapustoy-127532/"
-  },
-  "17398": {
-    "name": "Проростки Фасоли (маш)",
-    "price": "96",
-    "old_price": "160",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/prorostki-fasoli-mash-17398/"
-  },
-  "126530": {
-    "name": "Зефир Беловея на сиропе топинамбура со вкусом апельсина, 200 гр",
-    "price": "273",
-    "old_price": "455",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zefir-beloveya-na-sirope-topinambura-so-vkusom-apelsina-126530/"
   },
   "52515": {
     "name": "Омлет белковый с куриным филе, овощами и мягким сыром",
@@ -159,13 +117,6 @@
     "old_price": "290",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/klab-sendvich-s-vetchinoy-i-syrom-chedder-123710/"
-  },
-  "121009": {
-    "name": "Гнезда из цыпленка-бройлера и индейки \"По-итальянски\"",
-    "price": "204",
-    "old_price": "340",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/gnezda-iz-tsyplenka-broylera-i-indeyki-po-italyanski-121009/"
   },
   "115249": {
     "name": "Курица в сливочно-грибном соусе \"Альфредо\"",
