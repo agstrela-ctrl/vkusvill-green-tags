@@ -13,13 +13,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-molochnyy-napoleon-20744/"
   },
-  "58202": {
-    "name": "Кефир 2,5%, 290 г",
-    "price": "42",
-    "old_price": "70",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kefir-2-58202/"
-  },
   "120495": {
     "name": "Мак-н-шницель",
     "price": "209",
@@ -139,33 +132,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/rambutan-36454/"
   },
-  "110470": {
-    "name": "Бифштекс из мраморной говядины",
-    "price": "236",
-    "old_price": "394",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bifshteks-iz-mramornoy-govyadiny-110470/"
-  },
   "37782": {
     "name": "Вок рамен с курицей в апельсиново-имбирном соусе",
     "price": "239",
     "old_price": "398",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/vok-ramen-s-kuritsey-v-apelsinovo-imbirnom-souse-37782/"
-  },
-  "79473": {
-    "name": "Биойогурт с черникой, злаками и семенами льна \"ВкусВилл\" 1,5%",
-    "price": "60",
-    "old_price": "100",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bioyogurt-s-chernikoy-79473/"
-  },
-  "115459": {
-    "name": "Котлеты из мяса цыплят-бройлеров с сыром сулугуни и базиликом",
-    "price": "307",
-    "old_price": "511",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-iz-myasa-tsyplyat-broylerov-s-syrom-suluguni-i-bazilikom-115459/"
   },
   "24640": {
     "name": "Грибы свежие Опята, 200г",
