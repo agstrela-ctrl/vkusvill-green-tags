@@ -6,6 +6,13 @@
     "discount": "41",
     "link": "https://vkusvill.ru/goods/lavash-armyanskiy-tandyrnyy-21482/"
   },
+  "14993": {
+    "name": "Морковь-мини",
+    "price": "78",
+    "old_price": "130",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/morkov-mini-14993/"
+  },
   "119016": {
     "name": "Микс из капусты краснокочанной, капусты белокочанной и моркови, нарезка",
     "price": "66",
@@ -19,5 +26,12 @@
     "old_price": "262",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pechene-rozovye-lepestki-s-vanilnoy-nachinkoy-100214/"
+  },
+  "18640": {
+    "name": "Ежевика, 125 г",
+    "price": "330",
+    "old_price": "550",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ezhevika-18640/"
   }
 }
