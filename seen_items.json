@@ -6,12 +6,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/baton-molodezhnaya-klassika-113571/"
   },
-  "80814": {
-    "name": "Творог для сырников 5%, 200 г",
-    "price": "83",
-    "old_price": "138",
+  "15310": {
+    "name": "Кинза, 50 г",
+    "price": "69",
+    "old_price": "115",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-dlya-syrnikov-5-80814/"
+    "link": "https://vkusvill.ru/goods/kinza-15310/"
   },
   "21482": {
     "name": "Лаваш \"Армянский\" тандырный, 150 г",
@@ -20,40 +20,12 @@
     "discount": "41",
     "link": "https://vkusvill.ru/goods/lavash-armyanskiy-tandyrnyy-21482/"
   },
-  "59996": {
-    "name": "Блины овсяные, 6 шт",
-    "price": "168",
-    "old_price": "280",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-ovsyanye-59996/"
-  },
   "119016": {
     "name": "Микс из капусты краснокочанной, капусты белокочанной и моркови, нарезка",
     "price": "66",
     "old_price": "110",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-iz-kapusty-krasnokochannoy-119016/"
-  },
-  "15310": {
-    "name": "Кинза, 50 г",
-    "price": "69",
-    "old_price": "115",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kinza-15310/"
-  },
-  "65170": {
-    "name": "Мойва жареная, 200 г",
-    "price": "214",
-    "old_price": "356",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/moyva-zharenaya-65170/"
-  },
-  "52515": {
-    "name": "Омлет белковый с куриным филе, овощами и мягким сыром",
-    "price": "172",
-    "old_price": "287",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/omlet-belkovyy-s-kurinym-file-52515/"
   },
   "127027": {
     "name": "Сэндвич с грибами и сливочным соусом",
