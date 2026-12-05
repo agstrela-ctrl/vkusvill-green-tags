@@ -111,13 +111,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kuritsa-po-chkmerski-v-slivochno-chesnochnom-souse-s-kartofelem-126291/"
   },
-  "124787": {
-    "name": "Блины \"Штрудель\" с пряным яблоком, грецким орехом и заварным кремом",
-    "price": "132",
-    "old_price": "220",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-shtrudel-s-pryanym-yablokom-124787/"
-  },
   "26582": {
     "name": "Стрипсы в панировке",
     "price": "186",
@@ -125,19 +118,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/stripsy-v-panirovke-26582/"
   },
-  "36454": {
-    "name": "Рамбутан, 150 г",
-    "price": "195",
-    "old_price": "325",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/rambutan-36454/"
-  },
   "37782": {
     "name": "Вок рамен с курицей в апельсиново-имбирном соусе",
     "price": "239",
     "old_price": "398",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/vok-ramen-s-kuritsey-v-apelsinovo-imbirnom-souse-37782/"
+  },
+  "36454": {
+    "name": "Рамбутан, 150 г",
+    "price": "195",
+    "old_price": "325",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/rambutan-36454/"
   },
   "24640": {
     "name": "Грибы свежие Опята, 200г",
