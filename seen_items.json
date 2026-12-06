@@ -1,4 +1,11 @@
 {
+  "609": {
+    "name": "Огурцы короткоплодные",
+    "price": "252",
+    "old_price": "420",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ogurtsy-korotkoplodnye-609/"
+  },
   "67859": {
     "name": "Розы кустовые в горшочке",
     "price": "270",
@@ -12,20 +19,6 @@
     "old_price": "295",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-mytyy-fasovannyy-18941/"
-  },
-  "126698": {
-    "name": "Овощи тушеные \"Рататуй\", зам.",
-    "price": "103",
-    "old_price": "172",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ovoshchi-tushenye-ratatuy-126698/"
-  },
-  "126724": {
-    "name": "Гречка с грибами и овощами, зам.",
-    "price": "51",
-    "old_price": "85",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/grechka-s-gribami-i-ovoshchami-126724/"
   },
   "126677": {
     "name": "Соус по-мексикански с говядиной, зам.",
