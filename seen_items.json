@@ -1,9 +1,72 @@
 {
-  "36205": {
-    "name": "Мандарины Новый урожай",
-    "price": "159",
-    "old_price": "265",
+  "67859": {
+    "name": "Розы кустовые в горшочке",
+    "price": "270",
+    "old_price": "450",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/mandariny-novyy-urozhay-36205/"
+    "link": "https://vkusvill.ru/goods/rozy-kustovye-v-gorshochke-67859/"
+  },
+  "15991": {
+    "name": "Яблоко Богатырь",
+    "price": "123",
+    "old_price": "205",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/yabloko-bogatyr-15991/"
+  },
+  "18941": {
+    "name": "Картофель мытый фасованный, 2,5 кг",
+    "price": "177",
+    "old_price": "295",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kartofel-mytyy-fasovannyy-18941/"
+  },
+  "126698": {
+    "name": "Овощи тушеные \"Рататуй\", зам.",
+    "price": "103",
+    "old_price": "172",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ovoshchi-tushenye-ratatuy-126698/"
+  },
+  "126724": {
+    "name": "Гречка с грибами и овощами, зам.",
+    "price": "51",
+    "old_price": "85",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/grechka-s-gribami-i-ovoshchami-126724/"
+  },
+  "126677": {
+    "name": "Соус по-мексикански с говядиной, зам.",
+    "price": "153",
+    "old_price": "255",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sous-po-meksikanski-s-govyadinoy-126677/"
+  },
+  "127054": {
+    "name": "Соус по - итальянски с курицей, зам.",
+    "price": "171",
+    "old_price": "285",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sous-po-italyanski-s-kuritsey-127054/"
+  },
+  "126668": {
+    "name": "Тефтели домашние из говядины и свинины, зам.",
+    "price": "158",
+    "old_price": "263",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tefteli-domashnie-iz-govyadiny-i-svininy-126668/"
+  },
+  "127422": {
+    "name": "Соус томатный, зам.",
+    "price": "85",
+    "old_price": "142",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sous-tomatnyy-127422/"
+  },
+  "126841": {
+    "name": "Соус медово-горчичный, зам.",
+    "price": "108",
+    "old_price": "180",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sous-medovo-gorchichnyy-126841/"
   }
 }
