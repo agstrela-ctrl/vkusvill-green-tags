@@ -13,20 +13,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/govyadina-tomlenaya-v-granatovom-soke-s-kartofelnym-pyure-i-fasolyu-71656/"
   },
-  "23995": {
-    "name": "Стейк из филе грудки цыпленка-бройлера",
-    "price": "224",
-    "old_price": "373",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/steyk-iz-file-grudki-tsyplenka-broylera-23995/"
-  },
-  "53515": {
-    "name": "Котлеты куриные с моцареллой с булгуром, киноа и овощами",
-    "price": "204",
-    "old_price": "340",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-kurinye-s-motsarelloy-s-bulgurom-53515/"
-  },
   "67492": {
     "name": "Рис с куриной бризолью",
     "price": "192",
@@ -69,20 +55,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-marakuyya-81582/"
   },
-  "61281": {
-    "name": "Пирог с семгой, брокколи и брынзой",
-    "price": "194",
-    "old_price": "323",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirog-s-semgoy-61281/"
-  },
-  "113281": {
-    "name": "Комбо-набор: Грудка куриная с картофелем по-деревенски и Салат из летних овощей",
-    "price": "240",
-    "old_price": "400",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kombo-nabor-grudka-kurinaya-s-kartofelem-po-derevenski-i-salat-iz-letnikh-ovoshchey-113281/"
-  },
   "24934": {
     "name": "Ряженка детская 3,2%",
     "price": "38",
@@ -111,40 +83,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-tykvennyy-s-semechkami-125687/"
   },
-  "66335": {
-    "name": "Творог \"Пластовой\" обезжиренный, 250 г",
-    "price": "99",
-    "old_price": "165",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-plastovoy-obezzhirennyy-66335/"
-  },
-  "20748": {
-    "name": "Коктейль из морепродуктов в маринаде, 200 г",
-    "price": "171",
-    "old_price": "285",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kokteyl-iz-moreproduktov-v-marinade-20748/"
-  },
-  "100069": {
-    "name": "Котлеты из цыпленка-бройлера с индейкой и сливочным сыром",
-    "price": "241",
-    "old_price": "401",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-iz-tsyplenka-broylera-s-indeykoy-i-slivochnym-syrom-100069/"
-  },
   "68288": {
     "name": "Котлета куриная на пару фаршированная брокколи",
-    "price": "168",
-    "old_price": "280",
+    "price": "174",
+    "old_price": "290",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-kurinaya-na-paru-farshirovannaya-brokkoli-68288/"
-  },
-  "122740": {
-    "name": "Шницель куриный в сырной панировке",
-    "price": "204",
-    "old_price": "340",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shnitsel-kurinyy-v-syrnoy-panirovke-122740/"
   },
   "66211": {
     "name": "Филе цыпленка бройлера кубиком, 450 г",
@@ -181,13 +125,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-roll-s-utkoy-po-pekinski-i-sousom-khoysin-125027/"
   },
-  "123118": {
-    "name": "Сырок творожный с маком в молочном шоколаде 5%",
-    "price": "39",
-    "old_price": "65",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/syrok-tvorozhnyy-s-makom-v-molochnom-shokolade-5-123118/"
-  },
   "99757": {
     "name": "Минтай филе в пивном кляре, 200 г",
     "price": "230",
@@ -202,26 +139,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/assorti-kh-k-iz-kety-102993/"
   },
-  "125034": {
-    "name": "Блины с бананом и ореховой пастой",
-    "price": "155",
-    "old_price": "258",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-s-bananom-i-orekhovoy-pastoy-125034/"
-  },
   "113787": {
     "name": "Жаркое из ягненка Халяль",
     "price": "456",
     "old_price": "760",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zharkoe-iz-yagnenka-khalyal-113787/"
-  },
-  "84218": {
-    "name": "Лепешка с чесноком и зеленью 3 шт",
-    "price": "63",
-    "old_price": "105",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lepeshka-s-chesnokom-i-zelenyu-3-sht-84218/"
   },
   "106055": {
     "name": "Кальмар гигантский филе горячего копчения, 150 г",
@@ -286,13 +209,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-medovo-smetannyy-s-chernoslivom-117310/"
   },
-  "83302": {
-    "name": "Суп по-деревенски с курицей",
-    "price": "126",
-    "old_price": "210",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-po-derevenski-s-kuritsey-83302/"
-  },
   "26904": {
     "name": "Сэндвич с форелью.",
     "price": "180",
@@ -307,33 +223,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/biolakt-detskiy-s-inulinom-125084/"
   },
-  "22639": {
-    "name": "Курица \"Терияки\" с рисом по-сингапурски",
-    "price": "196",
-    "old_price": "326",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kuritsa-teriyaki-s-risom-po-singapurski-22639/"
-  },
   "63514": {
     "name": "Семга слабосоленая филе-кусок, 180 г",
     "price": "430",
     "old_price": "717",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/semga-slabosolenaya-file-kusok-63514/"
-  },
-  "15924": {
-    "name": "Котлеты из щуки охл., 300 г",
-    "price": "210",
-    "old_price": "350",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-iz-shchuki-okhl-15924/"
-  },
-  "125448": {
-    "name": "Хлеб “Медово-солодовый”, на закваске",
-    "price": "64",
-    "old_price": "107",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-medovo-solodovyy-125448/"
   },
   "122386": {
     "name": "Салат Шпинат, 65г",
@@ -404,13 +299,6 @@
     "old_price": "116",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-kolomenskoe-danilovskiy-zernovoy-narezannyy-300-g-63588/"
-  },
-  "123280": {
-    "name": "Ватрушка с творогом и черникой, 130 г",
-    "price": "83",
-    "old_price": "138",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/vatrushka-s-tvorogom-i-chernikoy-123280/"
   },
   "119651": {
     "name": "Говядина в томатном соусе с кабачками гриль и гречкой",
