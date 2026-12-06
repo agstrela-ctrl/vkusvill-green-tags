@@ -13,13 +13,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/govyadina-tomlenaya-v-granatovom-soke-s-kartofelnym-pyure-i-fasolyu-71656/"
   },
-  "30084": {
-    "name": "Котлетки рыбные с запеченными овощами",
-    "price": "186",
-    "old_price": "310",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotletki-rybnye-s-zapechennymi-ovoshchami-30084/"
-  },
   "23995": {
     "name": "Стейк из филе грудки цыпленка-бройлера",
     "price": "224",
@@ -47,13 +40,6 @@
     "old_price": "328",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kurinoe-file-gril-s-ovoshchami-119583/"
-  },
-  "22929": {
-    "name": "Куриное филе запеченное с овощами",
-    "price": "216",
-    "old_price": "360",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kurinoe-file-zapechennoe-s-ovoshchami-22929/"
   },
   "127069": {
     "name": "Боул \"50/25/25\" с булгуром, киноа и куриным филе су-вид",
@@ -97,33 +83,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kombo-nabor-grudka-kurinaya-s-kartofelem-po-derevenski-i-salat-iz-letnikh-ovoshchey-113281/"
   },
-  "58173": {
-    "name": "Котлета куриная с картофельным пюре, 400 г",
-    "price": "282",
-    "old_price": "470",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-s-kartofelnym-pyure-58173/"
-  },
-  "118098": {
-    "name": "Паста \"Карбонара\" со сливками",
-    "price": "222",
-    "old_price": "370",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pasta-karbonara-so-slivkami-118098/"
-  },
   "24934": {
     "name": "Ряженка детская 3,2%",
     "price": "38",
     "old_price": "64",
     "discount": "41",
     "link": "https://vkusvill.ru/goods/ryazhenka-detskaya-3-24934/"
-  },
-  "111212": {
-    "name": "Куриное филе запеченное с цукини и моцареллой",
-    "price": "197",
-    "old_price": "328",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kurinoe-file-zapechennoe-s-tsukini-i-motsarelloy-111212/"
   },
   "18161": {
     "name": "Лаваш \"Армянский по-деревенски\", 220 г",
@@ -146,33 +111,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-tykvennyy-s-semechkami-125687/"
   },
-  "126591": {
-    "name": "Сэндвич-ролл по-итальянски с колбасой \"Фелино\" и моцареллой",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-po-italyanski-s-kolbasoy-felino-i-motsarelloy-126591/"
-  },
   "66335": {
     "name": "Творог \"Пластовой\" обезжиренный, 250 г",
     "price": "99",
     "old_price": "165",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-plastovoy-obezzhirennyy-66335/"
-  },
-  "123119": {
-    "name": "Сырок творожный \"Вареная сгущенка\" на печенье в шоколаде 5%",
-    "price": "43",
-    "old_price": "71",
-    "discount": "39",
-    "link": "https://vkusvill.ru/goods/syrok-tvorozhnyy-varenaya-sgushchenka-na-pechene-v-shokolade-5-123119/"
-  },
-  "89299": {
-    "name": "Щи из свежей капусты постные",
-    "price": "125",
-    "old_price": "208",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shchi-iz-svezhey-kapusty-postnye-89299/"
   },
   "20748": {
     "name": "Коктейль из морепродуктов в маринаде, 200 г",
@@ -272,13 +216,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zharkoe-iz-yagnenka-khalyal-113787/"
   },
-  "125578": {
-    "name": "\"Просто шаурма\" с курицей и морковкой по-корейски",
-    "price": "155",
-    "old_price": "258",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/prosto-shaurma-s-kuritsey-i-morkovkoy-po-koreyski-125578/"
-  },
   "84218": {
     "name": "Лепешка с чесноком и зеленью 3 шт",
     "price": "63",
@@ -314,26 +251,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/navaga-zharenaya-119741/"
   },
-  "70074": {
-    "name": "Котлеты с сырной начинкой и картофельным пюре",
-    "price": "234",
-    "old_price": "390",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-s-syrnoy-nachinkoy-i-kartofelnym-pyure-70074/"
-  },
   "124975": {
     "name": "Напиток ФрутоНяня вода с соком смеси фруктов с малиной с 5 месяцев 200 мл",
     "price": "38",
     "old_price": "63",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/napitok-frutonyanya-voda-s-sokom-smesi-fruktov-s-malinoy-s-5-mesyatsev-200-ml-124975/"
-  },
-  "118038": {
-    "name": "Нэмы с курицей и манговым майонезом",
-    "price": "198",
-    "old_price": "330",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/nemy-s-kuritsey-i-mangovym-mayonezom-118038/"
   },
   "71212": {
     "name": "Салат с курицей, сыром \"Фета\" и виноградом",
