@@ -1,17 +1,24 @@
 {
-  "127069": {
-    "name": "Боул \"50/25/25\" с булгуром, киноа и куриным филе су-вид",
-    "price": "222",
-    "old_price": "370",
+  "68438": {
+    "name": "Оладьи куриные, 320 г",
+    "price": "234",
+    "old_price": "390",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/boul-50-25-25-s-bulgurom-127069/"
+    "link": "https://vkusvill.ru/goods/oladi-kurinye-68438/"
   },
-  "18161": {
-    "name": "Лаваш \"Армянский по-деревенски\", 220 г",
-    "price": "48",
-    "old_price": "80",
+  "78790": {
+    "name": "Суп \"Грибной\" с домашней лапшой",
+    "price": "127",
+    "old_price": "211",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/lavash-armyanskiy-po-derevenski-18161/"
+    "link": "https://vkusvill.ru/goods/sup-gribnoy-s-domashney-lapshoy-78790/"
+  },
+  "76795": {
+    "name": "Биточки из курицы и капусты, 480 г",
+    "price": "305",
+    "old_price": "508",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bitochki-iz-kuritsy-i-kapusty-76795/"
   },
   "115245": {
     "name": "Фрикадельки \"Сливочные\" из мяса цыплят-бройлеров и индейки",
@@ -19,6 +26,20 @@
     "old_price": "279",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/frikadelki-slivochnye-iz-myasa-tsyplyat-broylerov-i-indeyki-115245/"
+  },
+  "95536": {
+    "name": "Куриная котлета-гриль с гречкой",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kurinaya-kotleta-gril-s-grechkoy-95536/"
+  },
+  "110403": {
+    "name": "Вкусмаффин с ветчиной, сыром и яйцом",
+    "price": "144",
+    "old_price": "240",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/vkusmaffin-s-vetchinoy-110403/"
   },
   "63514": {
     "name": "Семга слабосоленая филе-кусок, 180 г",
@@ -54,6 +75,20 @@
     "old_price": "154",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-zernyshko-obezzhirennyy-20231/"
+  },
+  "118283": {
+    "name": "Салат из моркови с сыром и чесноком",
+    "price": "107",
+    "old_price": "178",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-iz-morkovi-s-syrom-i-chesnokom-118283/"
+  },
+  "43175": {
+    "name": "Куриная котлета-гриль",
+    "price": "197",
+    "old_price": "328",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kurinaya-kotleta-gril-43175/"
   },
   "127953": {
     "name": "Набор макарон \"Праздничный\", 9 шт.",
