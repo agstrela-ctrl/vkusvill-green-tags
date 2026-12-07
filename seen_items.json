@@ -1,10 +1,10 @@
 {
-  "68438": {
-    "name": "Оладьи куриные, 320 г",
-    "price": "234",
-    "old_price": "390",
+  "27195": {
+    "name": "Суп щавелевый с курицей",
+    "price": "137",
+    "old_price": "228",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/oladi-kurinye-68438/"
+    "link": "https://vkusvill.ru/goods/sup-shchavelevyy-s-kuritsey-27195/"
   },
   "127069": {
     "name": "Боул \"50/25/25\" с булгуром, киноа и куриным филе су-вид",
@@ -13,40 +13,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/boul-50-25-25-s-bulgurom-127069/"
   },
-  "27195": {
-    "name": "Суп щавелевый с курицей",
-    "price": "137",
-    "old_price": "228",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-shchavelevyy-s-kuritsey-27195/"
-  },
   "18161": {
     "name": "Лаваш \"Армянский по-деревенски\", 220 г",
     "price": "48",
     "old_price": "80",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lavash-armyanskiy-po-derevenski-18161/"
-  },
-  "127953": {
-    "name": "Набор макарон \"Праздничный\", 9 шт.",
-    "price": "723",
-    "old_price": "1205",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/nabor-makaron-prazdnichnyy-127953/"
-  },
-  "117310": {
-    "name": "Торт \"Медово-сметанный\" с черносливом",
-    "price": "545",
-    "old_price": "908",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-medovo-smetannyy-s-chernoslivom-117310/"
-  },
-  "108688": {
-    "name": "Картофель жареный с грибами, 500 г",
-    "price": "251",
-    "old_price": "418",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kartofel-zharenyy-s-gribami-108688/"
   },
   "63514": {
     "name": "Семга слабосоленая филе-кусок, 180 г",
@@ -55,12 +27,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/semga-slabosolenaya-file-kusok-63514/"
   },
-  "115246": {
-    "name": "Фрикадельки из индейки и говядины",
-    "price": "220",
-    "old_price": "366",
+  "108688": {
+    "name": "Картофель жареный с грибами, 500 г",
+    "price": "251",
+    "old_price": "418",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/frikadelki-iz-indeyki-i-govyadiny-115246/"
+    "link": "https://vkusvill.ru/goods/kartofel-zharenyy-s-gribami-108688/"
   },
   "106055": {
     "name": "Кальмар гигантский филе горячего копчения, 150 г",
@@ -69,26 +41,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kalmar-gigantskiy-file-goryachego-kopcheniya-106055/"
   },
-  "119651": {
-    "name": "Говядина в томатном соусе с кабачками гриль и гречкой",
-    "price": "245",
-    "old_price": "408",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-v-tomatnom-souse-s-kabachkami-gril-i-grechkoy-119651/"
-  },
   "20231": {
     "name": "Творог \"Зернышко\" обезжиренный",
     "price": "92",
     "old_price": "154",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-zernyshko-obezzhirennyy-20231/"
-  },
-  "125473": {
-    "name": "Плов \"Самаркандский\" с изюмом",
-    "price": "316",
-    "old_price": "526",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/plov-samarkandskiy-s-izyumom-125473/"
   },
   "119741": {
     "name": "Навага жареная, 200 г",
@@ -97,19 +55,33 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/navaga-zharenaya-119741/"
   },
+  "117310": {
+    "name": "Торт \"Медово-сметанный\" с черносливом",
+    "price": "545",
+    "old_price": "908",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-medovo-smetannyy-s-chernoslivom-117310/"
+  },
+  "127953": {
+    "name": "Набор макарон \"Праздничный\", 9 шт.",
+    "price": "723",
+    "old_price": "1205",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/nabor-makaron-prazdnichnyy-127953/"
+  },
+  "119651": {
+    "name": "Говядина в томатном соусе с кабачками гриль и гречкой",
+    "price": "245",
+    "old_price": "408",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/govyadina-v-tomatnom-souse-s-kabachkami-gril-i-grechkoy-119651/"
+  },
   "119742": {
     "name": "Форель филе-кусок горячего копчения, 150 г",
     "price": "429",
     "old_price": "715",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/forel-file-kusok-goryachego-kopcheniya-119742/"
-  },
-  "70074": {
-    "name": "Котлеты с сырной начинкой и картофельным пюре",
-    "price": "234",
-    "old_price": "390",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-s-syrnoy-nachinkoy-i-kartofelnym-pyure-70074/"
   },
   "63588": {
     "name": "Хлеб Коломенское Даниловский зерновой нарезанный 300 г",
