@@ -27,13 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-tykvennyy-s-semechkami-125687/"
   },
-  "66211": {
-    "name": "Филе цыпленка бройлера кубиком, 450 г",
-    "price": "237",
-    "old_price": "395",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-tsyplenka-broylera-kubikom-66211/"
-  },
   "108688": {
     "name": "Картофель жареный с грибами, 500 г",
     "price": "251",
@@ -83,13 +76,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/navaga-zharenaya-119741/"
   },
-  "127953": {
-    "name": "Набор макарон \"Праздничный\", 9 шт.",
-    "price": "723",
-    "old_price": "1205",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/nabor-makaron-prazdnichnyy-127953/"
-  },
   "117310": {
     "name": "Торт \"Медово-сметанный\" с черносливом",
     "price": "545",
@@ -110,20 +96,6 @@
     "old_price": "717",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/semga-slabosolenaya-file-kusok-63514/"
-  },
-  "107822": {
-    "name": "Брецель на сливочном масле с семечками",
-    "price": "91",
-    "old_price": "152",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bretsel-na-slivochnom-masle-s-semechkami-107822/"
-  },
-  "125081": {
-    "name": "Крокеты по-французски с грибами и творожным сыром",
-    "price": "279",
-    "old_price": "465",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krokety-po-frantsuzski-s-gribami-i-tvorozhnym-syrom-125081/"
   },
   "92433": {
     "name": "Пирожное \"НеМедовик\" шоколадный, веган",
@@ -146,6 +118,20 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kalmar-komandorskiy-v-slivochnom-souse-94226/"
   },
+  "127953": {
+    "name": "Набор макарон \"Праздничный\", 9 шт.",
+    "price": "723",
+    "old_price": "1205",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/nabor-makaron-prazdnichnyy-127953/"
+  },
+  "119651": {
+    "name": "Говядина в томатном соусе с кабачками гриль и гречкой",
+    "price": "245",
+    "old_price": "408",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/govyadina-v-tomatnom-souse-s-kabachkami-gril-i-grechkoy-119651/"
+  },
   "119742": {
     "name": "Форель филе-кусок горячего копчения, 150 г",
     "price": "429",
@@ -159,12 +145,5 @@
     "old_price": "116",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-kolomenskoe-danilovskiy-zernovoy-narezannyy-300-g-63588/"
-  },
-  "119651": {
-    "name": "Говядина в томатном соусе с кабачками гриль и гречкой",
-    "price": "245",
-    "old_price": "408",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-v-tomatnom-souse-s-kabachkami-gril-i-grechkoy-119651/"
   }
 }
