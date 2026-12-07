@@ -27,20 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-assorti-110843/"
   },
-  "126728": {
-    "name": "Запеканка творожная \"Тирамису\"",
-    "price": "125",
-    "old_price": "208",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zapekanka-tvorozhnaya-tiramisu-126728/"
-  },
-  "108638": {
-    "name": "Торт \"Воздушный полет\"",
-    "price": "503",
-    "old_price": "838",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-vozdushnyy-polet-108638/"
-  },
   "18161": {
     "name": "Лаваш \"Армянский по-деревенски\", 220 г",
     "price": "48",
@@ -55,26 +41,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-pyure-s-gribami-19435/"
   },
-  "51915": {
-    "name": "Вок фунчоза с креветками",
-    "price": "203",
-    "old_price": "338",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/vok-funchoza-s-krevetkami-51915/"
-  },
   "123169": {
     "name": "Кнели из мяса цыплёнка-бройлера с овощами",
     "price": "173",
     "old_price": "288",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kneli-iz-myasa-tsyplyenka-broylera-s-ovoshchami-123169/"
-  },
-  "114282": {
-    "name": "Баклажаны по-сычуаньски, 200 г",
-    "price": "173",
-    "old_price": "288",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/baklazhany-po-sychuanski-114282/"
   },
   "65193": {
     "name": "Лепешка с сыром и зеленью",
@@ -90,13 +62,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-plastovoy-obezzhirennyy-66335/"
   },
-  "96522": {
-    "name": "Десерт \"Морковный на двоих\" с сырно-сливочным кремом",
-    "price": "299",
-    "old_price": "498",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/desert-morkovnyy-na-dvoikh-s-syrno-slivochnym-kremom-96522/"
-  },
   "125477": {
     "name": "Салат с фасолью и куриной ветчиной",
     "price": "159",
@@ -110,13 +75,6 @@
     "old_price": "150",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/smetana-bezlaktoznaya-20-50142/"
-  },
-  "61150": {
-    "name": "Ролл с огурцом",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/roll-s-ogurtsom-61150/"
   },
   "89299": {
     "name": "Щи из свежей капусты постные",
@@ -159,13 +117,6 @@
     "old_price": "418",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-zharenyy-s-gribami-108688/"
-  },
-  "20324": {
-    "name": "Котлеты из трески охл., 300 г",
-    "price": "178",
-    "old_price": "297",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-iz-treski-okhl-20324/"
   },
   "123819": {
     "name": "Крем-суп тыквенный в бутылке",
@@ -237,26 +188,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/moloko-2-15433/"
   },
-  "114517": {
-    "name": "Йогурт сливочный с яблоком, изюмом и корицей 5%",
-    "price": "65",
-    "old_price": "109",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yogurt-slivochnyy-s-yablokom-114517/"
-  },
   "70754": {
     "name": "Творог с черной смородиной 5%",
     "price": "94",
     "old_price": "156",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-s-chernoy-smorodinoy-5-70754/"
-  },
-  "125769": {
-    "name": "Пибимпаб с курицей",
-    "price": "197",
-    "old_price": "328",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pibimpab-s-kuritsey-125769/"
   },
   "109022": {
     "name": "Корзиночка \"Клубничная\" с масляным кремом, кафе",
@@ -313,6 +250,13 @@
     "old_price": "89",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/yogurt-chernaya-buzina-asai-5-123327/"
+  },
+  "125769": {
+    "name": "Пибимпаб с курицей",
+    "price": "197",
+    "old_price": "328",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pibimpab-s-kuritsey-125769/"
   },
   "79543": {
     "name": "Биойогурт с клубникой и земляникой \"ВкусВилл\" 1,5%",
