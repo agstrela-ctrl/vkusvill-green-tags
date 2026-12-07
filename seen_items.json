@@ -1,18 +1,4 @@
 {
-  "68438": {
-    "name": "Оладьи куриные, 320 г",
-    "price": "234",
-    "old_price": "390",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/oladi-kurinye-68438/"
-  },
-  "95536": {
-    "name": "Куриная котлета-гриль с гречкой",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kurinaya-kotleta-gril-s-grechkoy-95536/"
-  },
   "20231": {
     "name": "Творог \"Зернышко\" обезжиренный",
     "price": "92",
@@ -26,20 +12,6 @@
     "old_price": "178",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-iz-morkovi-s-syrom-i-chesnokom-118283/"
-  },
-  "43175": {
-    "name": "Куриная котлета-гриль",
-    "price": "197",
-    "old_price": "328",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kurinaya-kotleta-gril-43175/"
-  },
-  "127953": {
-    "name": "Набор макарон \"Праздничный\", 9 шт.",
-    "price": "723",
-    "old_price": "1205",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/nabor-makaron-prazdnichnyy-127953/"
   },
   "119742": {
     "name": "Форель филе-кусок горячего копчения, 150 г",
