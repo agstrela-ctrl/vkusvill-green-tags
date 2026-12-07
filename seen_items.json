@@ -1,18 +1,4 @@
 {
-  "112440": {
-    "name": "Паста Ризони с сырным соусом и курицей",
-    "price": "180",
-    "old_price": "300",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pasta-rizoni-s-syrnym-sousom-i-kuritsey-112440/"
-  },
-  "71656": {
-    "name": "Говядина томленая в гранатовом соке с картофельным пюре и фасолью",
-    "price": "216",
-    "old_price": "360",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-tomlenaya-v-granatovom-soke-s-kartofelnym-pyure-i-fasolyu-71656/"
-  },
   "67492": {
     "name": "Рис с куриной бризолью",
     "price": "192",
@@ -41,26 +27,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-shchavelevyy-s-kuritsey-27195/"
   },
-  "15896": {
-    "name": "Салат \"Грин Энерджи\"",
-    "price": "138",
-    "old_price": "230",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-grin-enerdzhi-15896/"
-  },
   "81582": {
     "name": "Торт \"Маракуйя\", 1 кг",
     "price": "694",
     "old_price": "1156",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-marakuyya-81582/"
-  },
-  "24934": {
-    "name": "Ряженка детская 3,2%",
-    "price": "38",
-    "old_price": "64",
-    "discount": "41",
-    "link": "https://vkusvill.ru/goods/ryazhenka-detskaya-3-24934/"
   },
   "18161": {
     "name": "Лаваш \"Армянский по-деревенски\", 220 г",
@@ -104,26 +76,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/krylya-kurinye-v-marinade-24945/"
   },
-  "75938": {
-    "name": "Круассан с малиной, кафе",
-    "price": "100",
-    "old_price": "166",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kruassan-s-malinoy-75938/"
-  },
   "108688": {
     "name": "Картофель жареный с грибами, 500 г",
     "price": "251",
     "old_price": "418",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-zharenyy-s-gribami-108688/"
-  },
-  "125027": {
-    "name": "Сэндвич ролл с уткой по-пекински и соусом Хойсин",
-    "price": "185",
-    "old_price": "308",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-s-utkoy-po-pekinski-i-sousom-khoysin-125027/"
   },
   "99757": {
     "name": "Минтай филе в пивном кляре, 200 г",
@@ -173,27 +131,6 @@
     "old_price": "275",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/navaga-zharenaya-119741/"
-  },
-  "124975": {
-    "name": "Напиток ФрутоНяня вода с соком смеси фруктов с малиной с 5 месяцев 200 мл",
-    "price": "38",
-    "old_price": "63",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/napitok-frutonyanya-voda-s-sokom-smesi-fruktov-s-malinoy-s-5-mesyatsev-200-ml-124975/"
-  },
-  "71212": {
-    "name": "Салат с курицей, сыром \"Фета\" и виноградом",
-    "price": "203",
-    "old_price": "338",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-s-kuritsey-71212/"
-  },
-  "116368": {
-    "name": "Курица по-французски",
-    "price": "227",
-    "old_price": "378",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kuritsa-po-frantsuzski-116368/"
   },
   "127953": {
     "name": "Набор макарон \"Праздничный\", 9 шт.",
@@ -271,13 +208,6 @@
     "old_price": "285",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kalmar-komandorskiy-v-slivochnom-souse-94226/"
-  },
-  "45342": {
-    "name": "Салат с рукколой и моцареллой, 150 г",
-    "price": "210",
-    "old_price": "350",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-s-rukkoloy-i-motsarelloy-45342/"
   },
   "119742": {
     "name": "Форель филе-кусок горячего копчения, 150 г",
