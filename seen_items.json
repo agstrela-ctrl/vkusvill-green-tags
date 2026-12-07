@@ -1,23 +1,30 @@
 {
-  "123729": {
-    "name": "Чиабатта оливковая с ветчиной из индейки, омлетом и сырным соусом, кафе",
-    "price": "169",
-    "old_price": "282",
+  "44310": {
+    "name": "Морковь резаная \"Сочная морковь\"",
+    "price": "75",
+    "old_price": "125",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/chiabatta-olivkovaya-s-vetchinoy-iz-indeyki-123729/"
+    "link": "https://vkusvill.ru/goods/morkov-rezanaya-sochnaya-morkov-44310/"
   },
-  "20231": {
-    "name": "Творог \"Зернышко\" обезжиренный",
-    "price": "92",
-    "old_price": "154",
+  "116187": {
+    "name": "Печенье овсяное с яблоком, брусникой, грецким орехом, веган",
+    "price": "154",
+    "old_price": "257",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-zernyshko-obezzhirennyy-20231/"
+    "link": "https://vkusvill.ru/goods/pechene-ovsyanoe-s-yablokom-116187/"
   },
-  "63588": {
-    "name": "Хлеб Коломенское Даниловский зерновой нарезанный 300 г",
-    "price": "70",
-    "old_price": "116",
+  "123818": {
+    "name": "Крем-суп сырный в бутылке",
+    "price": "195",
+    "old_price": "325",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-kolomenskoe-danilovskiy-zernovoy-narezannyy-300-g-63588/"
+    "link": "https://vkusvill.ru/goods/krem-sup-syrnyy-v-butylke-123818/"
+  },
+  "63976": {
+    "name": "Печенье сахарное Forno Bonomi Савоярди 400 г",
+    "price": "345",
+    "old_price": "575",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pechene-sakharnoe-forno-bonomi-savoyardi-400-g-63976/"
   }
 }
