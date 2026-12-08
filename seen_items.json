@@ -69,27 +69,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-zharenyy-s-gribami-108688/"
   },
-  "75991": {
-    "name": "Микс салатный \"Витамикс\" , 150 г",
-    "price": "159",
-    "old_price": "265",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-salatnyy-vitamiks--75991/"
-  },
-  "121663": {
-    "name": "Овощи свежие листовые резаные \"Кейл\", 65 г",
-    "price": "63",
-    "old_price": "105",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ovoshchi-svezhie-listovye-rezanye-keyl-121663/"
-  },
-  "117237": {
-    "name": "Микс салатный \"Шпинат и мангольд\", 75 г",
-    "price": "105",
-    "old_price": "175",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-salatnyy-shpinat-i-mangold-117237/"
-  },
   "123819": {
     "name": "Крем-суп тыквенный в бутылке",
     "price": "131",
@@ -159,6 +138,13 @@
     "old_price": "102",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-myagkiy-abrikos-vysokobelkovyy-1-114707/"
+  },
+  "75991": {
+    "name": "Микс салатный \"Витамикс\" , 150 г",
+    "price": "159",
+    "old_price": "265",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/miks-salatnyy-vitamiks--75991/"
   },
   "119744": {
     "name": "Икра минтая подкопченая в масле, 150 г",
