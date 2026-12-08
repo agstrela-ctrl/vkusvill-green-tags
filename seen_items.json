@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-1713/"
   },
-  "1357": {
-    "name": "Орехи кедровые очищенные",
-    "price": "383",
-    "old_price": "638",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/orekhi-kedrovye-ochishchennye-1357/"
-  },
   "100821": {
     "name": "Печень жареная с луком с гречкой",
     "price": "174",
@@ -33,5 +26,19 @@
     "old_price": "120",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/luk-zelenyy-31276/"
+  },
+  "112933": {
+    "name": "Зефир на сиропе топинамбура в молочном шоколаде, ВЕС",
+    "price": "2112",
+    "old_price": "3520",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/zefir-na-sirope-topinambura-v-molochnom-shokolade-112933/"
+  },
+  "124706": {
+    "name": "Суфле кофейное в молочном шоколаде, ВЕС",
+    "price": "1162",
+    "old_price": "1937",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sufle-kofeynoe-v-molochnom-shokolade-124706/"
   }
 }
