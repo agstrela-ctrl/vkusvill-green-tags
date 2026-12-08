@@ -6,20 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-iz-kapusty-krasnokochannoy-119016/"
   },
-  "99743": {
-    "name": "Завтрак боул с хашбрауном, кафе",
-    "price": "204",
-    "old_price": "340",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zavtrak-boul-s-khashbraunom-99743/"
-  },
-  "122213": {
-    "name": "Шоколад с хрустящей вафлей",
-    "price": "171",
-    "old_price": "285",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shokolad-s-khrustyashchey-vafley-122213/"
-  },
   "31276": {
     "name": "Лук зеленый, 100 г",
     "price": "72",
@@ -27,18 +13,18 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/luk-zelenyy-31276/"
   },
-  "17398": {
-    "name": "Проростки Фасоли (маш)",
-    "price": "96",
-    "old_price": "160",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/prorostki-fasoli-mash-17398/"
-  },
   "124706": {
     "name": "Суфле кофейное в молочном шоколаде, ВЕС",
     "price": "1162",
     "old_price": "1937",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sufle-kofeynoe-v-molochnom-shokolade-124706/"
+  },
+  "122213": {
+    "name": "Шоколад с хрустящей вафлей",
+    "price": "171",
+    "old_price": "285",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shokolad-s-khrustyashchey-vafley-122213/"
   }
 }
