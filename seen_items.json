@@ -1,11 +1,4 @@
 {
-  "96067": {
-    "name": "Конвертики с яйцом и луком",
-    "price": "137",
-    "old_price": "229",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/konvertiki-s-yaytsom-i-lukom-96067/"
-  },
   "58728": {
     "name": "Хлеб цельнозерновой с отрубями",
     "price": "180",
@@ -61,19 +54,5 @@
     "old_price": "580",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/krevetki-zharenye-65425/"
-  },
-  "26198": {
-    "name": "Изделие х/б \"Бородинский\" бездрожжевой",
-    "price": "49",
-    "old_price": "82",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-borodinskiy-bezdrozhzhevoy-26198/"
-  },
-  "81582": {
-    "name": "Торт \"Маракуйя\", 1 кг",
-    "price": "694",
-    "old_price": "1156",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-marakuyya-81582/"
   }
 }
