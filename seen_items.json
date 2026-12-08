@@ -13,26 +13,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/boul-50-25-25-s-bulgurom-127069/"
   },
-  "33473": {
-    "name": "Котлеты \"Пожарские\"",
-    "price": "242",
-    "old_price": "404",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-pozharskie-33473/"
-  },
   "66659": {
     "name": "Горбуша слабосоленая ломтики, 100 г",
     "price": "237",
     "old_price": "395",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/gorbusha-slabosolenaya-lomtiki-66659/"
-  },
-  "73475": {
-    "name": "Торт \"Бенто\" с клубникой (С Днем Рождения)",
-    "price": "332",
-    "old_price": "554",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-bento-s-klubnikoy-s-dnem-rozhdeniya-73475/"
   },
   "125731": {
     "name": "Шаурма с курицей \"Два сыра\"",
@@ -68,13 +54,6 @@
     "old_price": "268",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bliny-s-kuritsey-v-slivochnom-souse-34570/"
-  },
-  "113787": {
-    "name": "Жаркое из ягненка Халяль",
-    "price": "456",
-    "old_price": "760",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zharkoe-iz-yagnenka-khalyal-113787/"
   },
   "75441": {
     "name": "Бифилайф классический 2,9%",
@@ -132,13 +111,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ayran-2-37029/"
   },
-  "125794": {
-    "name": "Ковурма-лагман с говядиной и соусом Лаза",
-    "price": "287",
-    "old_price": "478",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kovurma-lagman-s-govyadinoy-i-sousom-laza-125794/"
-  },
   "49979": {
     "name": "Изделие х/б \"Тостовый с льном и кунжутом\", нарезка",
     "price": "62",
@@ -152,13 +124,6 @@
     "old_price": "2145",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/govyadina-dlya-zapekaniya-v-yagodnom-marinade-115492/"
-  },
-  "117337": {
-    "name": "Гратен картофельный с моцареллой, чеддером и пармезаном",
-    "price": "361",
-    "old_price": "602",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/graten-kartofelnyy-s-motsarelloy-117337/"
   },
   "113851": {
     "name": "Капуста очищенная половинка, шт",
@@ -188,33 +153,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tofu-s-belymi-gribami-88800/"
   },
-  "115250": {
-    "name": "Перец фаршированный с курицей",
-    "price": "361",
-    "old_price": "602",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/perets-farshirovannyy-s-kuritsey-115250/"
-  },
   "90076": {
     "name": "Колбаса вареная \"Классическая\", 400 г",
     "price": "231",
     "old_price": "385",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kolbasa-varenaya-klassicheskaya-90076/"
-  },
-  "89696": {
-    "name": "Сельдь \"Праздничная\" с икрой, 180 г",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/seld-prazdnichnaya-s-ikroy-89696/"
-  },
-  "122743": {
-    "name": "Вырезка из ягненка Халяль",
-    "price": "660",
-    "old_price": "1100",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/vyrezka-iz-yagnenka-khalyal-122743/"
   },
   "16552": {
     "name": "Филе индейки копчено-вареное, нарезка",
