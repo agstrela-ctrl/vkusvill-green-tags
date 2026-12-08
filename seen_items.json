@@ -48,20 +48,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ovoshchnoy-miks-vitaminnoe-trio-105788/"
   },
-  "31276": {
-    "name": "Лук зеленый, 100 г",
-    "price": "72",
-    "old_price": "120",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/luk-zelenyy-31276/"
-  },
-  "125477": {
-    "name": "Салат с фасолью и куриной ветчиной",
-    "price": "159",
-    "old_price": "265",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
-  },
   "15197": {
     "name": "Ассорти из зелени, 100 г",
     "price": "75",
@@ -83,26 +69,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/profitroli-s-syrom-rikotta-39288/"
   },
-  "31277": {
-    "name": "Петрушка, 100 г",
-    "price": "60",
-    "old_price": "100",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/petrushka-31277/"
-  },
   "82440": {
     "name": "Булочки сдобные, 4 шт",
     "price": "84",
     "old_price": "140",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bulochki-sdobnye-82440/"
-  },
-  "121663": {
-    "name": "Овощи свежие листовые резаные \"Кейл\", 65 г",
-    "price": "63",
-    "old_price": "105",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ovoshchi-svezhie-listovye-rezanye-keyl-121663/"
   },
   "117237": {
     "name": "Микс салатный \"Шпинат и мангольд\", 75 г",
@@ -131,12 +103,5 @@
     "old_price": "1156",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-marakuyya-81582/"
-  },
-  "75991": {
-    "name": "Микс салатный \"Витамикс\" , 150 г",
-    "price": "159",
-    "old_price": "265",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-salatnyy-vitamiks--75991/"
   }
 }
