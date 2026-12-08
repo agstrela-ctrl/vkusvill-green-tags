@@ -90,13 +90,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/assorti-iz-zeleni-15197/"
   },
-  "61785": {
-    "name": "Творожник с черной смородиной",
-    "price": "131",
-    "old_price": "218",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorozhnik-s-chernoy-smorodinoy-61785/"
-  },
   "119016": {
     "name": "Микс из капусты краснокочанной, капусты белокочанной и моркови, нарезка",
     "price": "66",
@@ -118,13 +111,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/petrushka-31277/"
   },
-  "37284": {
-    "name": "Блины шоколадные с маскарпоне и вишней",
-    "price": "156",
-    "old_price": "260",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-shokoladnye-s-maskarpone-i-vishney-37284/"
-  },
   "82440": {
     "name": "Булочки сдобные, 4 шт",
     "price": "84",
@@ -139,19 +125,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-zharenyy-s-gribami-108688/"
   },
-  "125034": {
-    "name": "Блины с бананом и ореховой пастой",
-    "price": "155",
-    "old_price": "258",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-s-bananom-i-orekhovoy-pastoy-125034/"
-  },
   "65513": {
     "name": "Биточки из мяса индейки",
     "price": "237",
     "old_price": "395",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bitochki-iz-myasa-indeyki-65513/"
+  },
+  "121663": {
+    "name": "Овощи свежие листовые резаные \"Кейл\", 65 г",
+    "price": "63",
+    "old_price": "105",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ovoshchi-svezhie-listovye-rezanye-keyl-121663/"
+  },
+  "117237": {
+    "name": "Микс салатный \"Шпинат и мангольд\", 75 г",
+    "price": "105",
+    "old_price": "175",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/miks-salatnyy-shpinat-i-mangold-117237/"
   },
   "65425": {
     "name": "Креветки жареные, 150 г",
