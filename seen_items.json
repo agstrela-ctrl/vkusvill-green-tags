@@ -20,13 +20,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/boul-50-25-25-s-bulgurom-127069/"
   },
-  "110843": {
-    "name": "Торт \"Ассорти\"",
-    "price": "486",
-    "old_price": "810",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-assorti-110843/"
-  },
   "123169": {
     "name": "Кнели из мяса цыплёнка-бройлера с овощами",
     "price": "173",
@@ -90,46 +83,88 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-morkovnyy-na-dvoikh-s-syrno-slivochnym-kremom-76248/"
   },
-  "125027": {
-    "name": "Сэндвич ролл с уткой по-пекински и соусом Хойсин",
-    "price": "185",
-    "old_price": "308",
+  "75130": {
+    "name": "Филе форели на пару",
+    "price": "353",
+    "old_price": "588",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-s-utkoy-po-pekinski-i-sousom-khoysin-125027/"
+    "link": "https://vkusvill.ru/goods/file-foreli-na-paru-75130/"
   },
-  "30357": {
-    "name": "Ассорти х/к из скумбрии и горбуши, 250 г",
-    "price": "288",
-    "old_price": "480",
+  "114399": {
+    "name": "Перец фаршированный с мясом курицы",
+    "price": "191",
+    "old_price": "318",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/assorti-kh-k-iz-skumbrii-i-gorbushi-30357/"
+    "link": "https://vkusvill.ru/goods/perets-farshirovannyy-s-myasom-kuritsy-114399/"
   },
-  "15433": {
-    "name": "Молоко 2,5% в бутылке, 450 мл",
-    "price": "49",
-    "old_price": "82",
+  "116721": {
+    "name": "Фрикадельки куриные с картофельным пюре и брусничным соусом",
+    "price": "245",
+    "old_price": "408",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/moloko-2-15433/"
+    "link": "https://vkusvill.ru/goods/frikadelki-kurinye-s-kartofelnym-pyure-i-brusnichnym-sousom-116721/"
   },
-  "55223": {
-    "name": "Йогурт питьевой \"Лесная ягода\" без доб. сахара 1,2%",
-    "price": "60",
-    "old_price": "100",
+  "114608": {
+    "name": "Тарт \"Лимонный пирог с меренгой\", 450 г",
+    "price": "419",
+    "old_price": "698",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/yogurt-pitevoy-lesnaya-yagoda-bez-dob-sakhara-1-55223/"
+    "link": "https://vkusvill.ru/goods/tart-limonnyy-pirog-s-merengoy-114608/"
   },
-  "119741": {
-    "name": "Навага жареная, 200 г",
-    "price": "165",
-    "old_price": "275",
+  "66659": {
+    "name": "Горбуша слабосоленая ломтики, 100 г",
+    "price": "237",
+    "old_price": "395",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/navaga-zharenaya-119741/"
+    "link": "https://vkusvill.ru/goods/gorbusha-slabosolenaya-lomtiki-66659/"
   },
-  "119744": {
-    "name": "Икра минтая подкопченая в масле, 150 г",
-    "price": "119",
-    "old_price": "198",
+  "117192": {
+    "name": "Филе лосося запеченное со сливочным пюре из шпината и кускусом",
+    "price": "287",
+    "old_price": "478",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/ikra-mintaya-podkopchenaya-v-masle-119744/"
+    "link": "https://vkusvill.ru/goods/file-lososya-zapechennoe-so-slivochnym-pyure-iz-shpinata-i-kuskusom-117192/"
+  },
+  "44309": {
+    "name": "Капуста белокочанная резаная \"Свежая капуста\"",
+    "price": "75",
+    "old_price": "125",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
+  },
+  "123360": {
+    "name": "Торт бисквитный \"Вишня в шоколаде\", 700 г",
+    "price": "668",
+    "old_price": "1114",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-biskvitnyy-vishnya-v-shokolade-123360/"
+  },
+  "732": {
+    "name": "Бифилайф детский \"Малина-шиповник\" 2,5%",
+    "price": "36",
+    "old_price": "60",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bifilayf-detskiy-malina-shipovnik-2-732/"
+  },
+  "119815": {
+    "name": "Торт \"Банчотти\" шоколадный с бананом",
+    "price": "521",
+    "old_price": "868",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-banchotti-shokoladnyy-s-bananom-119815/"
+  },
+  "68366": {
+    "name": "Десерт \"Киевский\", 100 г",
+    "price": "153",
+    "old_price": "255",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/desert-kievskiy-68366/"
+  },
+  "112143": {
+    "name": "Торт \"Половинки Маракуйя-Малина\"",
+    "price": "439",
+    "old_price": "732",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-polovinki-marakuyya-malina-112143/"
   }
 }
