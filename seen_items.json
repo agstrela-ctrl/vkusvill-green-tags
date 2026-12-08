@@ -62,13 +62,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shaurma-s-rastitelnym-myasom-i-pechenym-kartofelem-108295/"
   },
-  "114707": {
-    "name": "Творог мягкий \"Абрикос\" высокобелковый 1,2%",
-    "price": "61",
-    "old_price": "102",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-myagkiy-abrikos-vysokobelkovyy-1-114707/"
-  },
   "76248": {
     "name": "Десерт \"Морковный на двоих\" с сырно-сливочным кремом, 300 г",
     "price": "307",
@@ -110,6 +103,13 @@
     "old_price": "275",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/navaga-zharenaya-119741/"
+  },
+  "114707": {
+    "name": "Творог мягкий \"Абрикос\" высокобелковый 1,2%",
+    "price": "61",
+    "old_price": "102",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tvorog-myagkiy-abrikos-vysokobelkovyy-1-114707/"
   },
   "119744": {
     "name": "Икра минтая подкопченая в масле, 150 г",
