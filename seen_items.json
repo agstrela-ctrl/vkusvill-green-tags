@@ -27,13 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/keys-tort-napoleon-molochnyy-76466/"
   },
-  "1621": {
-    "name": "Рулет бисквитный",
-    "price": "243",
-    "old_price": "405",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/rulet-biskvitnyy-1621/"
-  },
   "74272": {
     "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
     "price": "77",
@@ -61,20 +54,6 @@
     "old_price": "120",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/luk-zelenyy-31276/"
-  },
-  "123910": {
-    "name": "Сэндвич \"Вкусмаффин\" с яйцом и беконом",
-    "price": "144",
-    "old_price": "240",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-vkusmaffin-s-yaytsom-i-bekonom-123910/"
-  },
-  "123169": {
-    "name": "Кнели из мяса цыплёнка-бройлера с овощами",
-    "price": "173",
-    "old_price": "288",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kneli-iz-myasa-tsyplyenka-broylera-s-ovoshchami-123169/"
   },
   "125477": {
     "name": "Салат с фасолью и куриной ветчиной",
@@ -118,20 +97,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bulochki-sdobnye-82440/"
   },
-  "108688": {
-    "name": "Картофель жареный с грибами, 500 г",
-    "price": "251",
-    "old_price": "418",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kartofel-zharenyy-s-gribami-108688/"
-  },
-  "65513": {
-    "name": "Биточки из мяса индейки",
-    "price": "237",
-    "old_price": "395",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bitochki-iz-myasa-indeyki-65513/"
-  },
   "121663": {
     "name": "Овощи свежие листовые резаные \"Кейл\", 65 г",
     "price": "63",
@@ -166,20 +131,6 @@
     "old_price": "1156",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-marakuyya-81582/"
-  },
-  "53885": {
-    "name": "Пирожное \"Корзиночки с белковым кремом\", 2 шт.",
-    "price": "89",
-    "old_price": "148",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhnoe-korzinochki-s-belkovym-kremom-53885/"
-  },
-  "125084": {
-    "name": "Биолакт детский с инулином, 210 г",
-    "price": "36",
-    "old_price": "60",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/biolakt-detskiy-s-inulinom-125084/"
   },
   "75991": {
     "name": "Микс салатный \"Витамикс\" , 150 г",
