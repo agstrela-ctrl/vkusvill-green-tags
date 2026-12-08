@@ -1,18 +1,4 @@
 {
-  "102350": {
-    "name": "Торт \"Бонфуа\" с клубникой и крем-чиз",
-    "price": "659",
-    "old_price": "1098",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-bonfua-s-klubnikoy-i-krem-chiz-102350/"
-  },
-  "127069": {
-    "name": "Боул \"50/25/25\" с булгуром, киноа и куриным филе су-вид",
-    "price": "222",
-    "old_price": "370",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/boul-50-25-25-s-bulgurom-127069/"
-  },
   "74272": {
     "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
     "price": "77",
@@ -96,34 +82,6 @@
     "old_price": "418",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-zharenyy-s-gribami-108688/"
-  },
-  "123819": {
-    "name": "Крем-суп тыквенный в бутылке",
-    "price": "131",
-    "old_price": "218",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krem-sup-tykvennyy-v-butylke-123819/"
-  },
-  "83473": {
-    "name": "Лимонад Borjomi Limonati by Цитрус ж/б 330 мл",
-    "price": "101",
-    "old_price": "169",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/limonad-borjomi-limonati-by-tsitrus-zh-b-330-ml-83473/"
-  },
-  "76248": {
-    "name": "Десерт \"Морковный на двоих\" с сырно-сливочным кремом, 300 г",
-    "price": "307",
-    "old_price": "512",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/desert-morkovnyy-na-dvoikh-s-syrno-slivochnym-kremom-76248/"
-  },
-  "15433": {
-    "name": "Молоко 2,5% в бутылке, 450 мл",
-    "price": "49",
-    "old_price": "82",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/moloko-2-15433/"
   },
   "30357": {
     "name": "Ассорти х/к из скумбрии и горбуши, 250 г",
