@@ -6,40 +6,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-bonfua-s-klubnikoy-i-krem-chiz-102350/"
   },
-  "65192": {
-    "name": "Изделие х/б \"Цельнозерновой\" полбяной с семенами льна",
-    "price": "89",
-    "old_price": "149",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-tselnozernovoy-polbyanoy-s-semenami-lna-65192/"
-  },
   "127069": {
     "name": "Боул \"50/25/25\" с булгуром, киноа и куриным филе су-вид",
     "price": "222",
     "old_price": "370",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/boul-50-25-25-s-bulgurom-127069/"
-  },
-  "102917": {
-    "name": "Десерт \"Бонфуа\" с цельной клубникой и крем-чиз",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/desert-bonfua-s-tselnoy-klubnikoy-i-krem-chiz-102917/"
-  },
-  "76466": {
-    "name": "Кейс-торт \"Наполеон молочный\"",
-    "price": "228",
-    "old_price": "380",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/keys-tort-napoleon-molochnyy-76466/"
-  },
-  "15197": {
-    "name": "Ассорти из зелени, 100 г",
-    "price": "75",
-    "old_price": "125",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/assorti-iz-zeleni-15197/"
   },
   "74272": {
     "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
@@ -48,19 +20,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
   },
-  "1621": {
-    "name": "Рулет бисквитный",
-    "price": "243",
-    "old_price": "405",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/rulet-biskvitnyy-1621/"
-  },
   "44309": {
     "name": "Капуста белокочанная резаная \"Свежая капуста\"",
     "price": "75",
     "old_price": "125",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
+  },
+  "105788": {
+    "name": "Овощной микс \"Витаминное трио\", 250 г",
+    "price": "72",
+    "old_price": "120",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ovoshchnoy-miks-vitaminnoe-trio-105788/"
   },
   "31276": {
     "name": "Лук зеленый, 100 г",
@@ -83,33 +55,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kneli-iz-myasa-tsyplyenka-broylera-s-ovoshchami-123169/"
   },
-  "105788": {
-    "name": "Овощной микс \"Витаминное трио\", 250 г",
-    "price": "72",
-    "old_price": "120",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ovoshchnoy-miks-vitaminnoe-trio-105788/"
-  },
-  "61785": {
-    "name": "Творожник с черной смородиной",
-    "price": "131",
-    "old_price": "218",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorozhnik-s-chernoy-smorodinoy-61785/"
-  },
   "115962": {
     "name": "Капкейки с малиновой начинкой",
     "price": "153",
     "old_price": "255",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapkeyki-s-malinovoy-nachinkoy-115962/"
-  },
-  "76248": {
-    "name": "Десерт \"Морковный на двоих\" с сырно-сливочным кремом, 300 г",
-    "price": "307",
-    "old_price": "512",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/desert-morkovnyy-na-dvoikh-s-syrno-slivochnym-kremom-76248/"
   },
   "125477": {
     "name": "Салат с фасолью и куриной ветчиной",
@@ -118,19 +69,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
   },
+  "15197": {
+    "name": "Ассорти из зелени, 100 г",
+    "price": "75",
+    "old_price": "125",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/assorti-iz-zeleni-15197/"
+  },
   "119016": {
     "name": "Микс из капусты краснокочанной, капусты белокочанной и моркови, нарезка",
     "price": "66",
     "old_price": "110",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-iz-kapusty-krasnokochannoy-119016/"
-  },
-  "39288": {
-    "name": "Профитроли с сыром рикотта",
-    "price": "176",
-    "old_price": "293",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/profitroli-s-syrom-rikotta-39288/"
   },
   "31277": {
     "name": "Петрушка, 100 г",
@@ -139,96 +90,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/petrushka-31277/"
   },
-  "37284": {
-    "name": "Блины шоколадные с маскарпоне и вишней",
-    "price": "156",
-    "old_price": "260",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-shokoladnye-s-maskarpone-i-vishney-37284/"
-  },
-  "125084": {
-    "name": "Биолакт детский с инулином, 210 г",
-    "price": "36",
-    "old_price": "60",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/biolakt-detskiy-s-inulinom-125084/"
-  },
-  "82440": {
-    "name": "Булочки сдобные, 4 шт",
-    "price": "84",
-    "old_price": "140",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bulochki-sdobnye-82440/"
-  },
   "108688": {
     "name": "Картофель жареный с грибами, 500 г",
     "price": "251",
     "old_price": "418",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-zharenyy-s-gribami-108688/"
-  },
-  "65513": {
-    "name": "Биточки из мяса индейки",
-    "price": "237",
-    "old_price": "395",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bitochki-iz-myasa-indeyki-65513/"
-  },
-  "61604": {
-    "name": "Блинчики с капустой и яйцом",
-    "price": "113",
-    "old_price": "188",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/blinchiki-s-kapustoy-i-yaytsom-61604/"
-  },
-  "125034": {
-    "name": "Блины с бананом и ореховой пастой",
-    "price": "155",
-    "old_price": "258",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-s-bananom-i-orekhovoy-pastoy-125034/"
-  },
-  "75991": {
-    "name": "Микс салатный \"Витамикс\" , 150 г",
-    "price": "159",
-    "old_price": "265",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-salatnyy-vitamiks--75991/"
-  },
-  "30357": {
-    "name": "Ассорти х/к из скумбрии и горбуши, 250 г",
-    "price": "288",
-    "old_price": "480",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/assorti-kh-k-iz-skumbrii-i-gorbushi-30357/"
-  },
-  "121663": {
-    "name": "Овощи свежие листовые резаные \"Кейл\", 65 г",
-    "price": "63",
-    "old_price": "105",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ovoshchi-svezhie-listovye-rezanye-keyl-121663/"
-  },
-  "15433": {
-    "name": "Молоко 2,5% в бутылке, 450 мл",
-    "price": "49",
-    "old_price": "82",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/moloko-2-15433/"
-  },
-  "117237": {
-    "name": "Микс салатный \"Шпинат и мангольд\", 75 г",
-    "price": "105",
-    "old_price": "175",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-salatnyy-shpinat-i-mangold-117237/"
-  },
-  "65425": {
-    "name": "Креветки жареные, 150 г",
-    "price": "348",
-    "old_price": "580",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krevetki-zharenye-65425/"
   },
   "123819": {
     "name": "Крем-суп тыквенный в бутылке",
@@ -237,12 +104,33 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/krem-sup-tykvennyy-v-butylke-123819/"
   },
-  "26198": {
-    "name": "Изделие х/б \"Бородинский\" бездрожжевой",
+  "83473": {
+    "name": "Лимонад Borjomi Limonati by Цитрус ж/б 330 мл",
+    "price": "101",
+    "old_price": "169",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/limonad-borjomi-limonati-by-tsitrus-zh-b-330-ml-83473/"
+  },
+  "76248": {
+    "name": "Десерт \"Морковный на двоих\" с сырно-сливочным кремом, 300 г",
+    "price": "307",
+    "old_price": "512",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/desert-morkovnyy-na-dvoikh-s-syrno-slivochnym-kremom-76248/"
+  },
+  "15433": {
+    "name": "Молоко 2,5% в бутылке, 450 мл",
     "price": "49",
     "old_price": "82",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-borodinskiy-bezdrozhzhevoy-26198/"
+    "link": "https://vkusvill.ru/goods/moloko-2-15433/"
+  },
+  "30357": {
+    "name": "Ассорти х/к из скумбрии и горбуши, 250 г",
+    "price": "288",
+    "old_price": "480",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/assorti-kh-k-iz-skumbrii-i-gorbushi-30357/"
   },
   "55223": {
     "name": "Йогурт питьевой \"Лесная ягода\" без доб. сахара 1,2%",
@@ -258,12 +146,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/navaga-zharenaya-119741/"
   },
-  "115802": {
-    "name": "Биточки из индейки с сыром",
-    "price": "176",
-    "old_price": "294",
+  "125084": {
+    "name": "Биолакт детский с инулином, 210 г",
+    "price": "36",
+    "old_price": "60",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/bitochki-iz-indeyki-s-syrom-115802/"
+    "link": "https://vkusvill.ru/goods/biolakt-detskiy-s-inulinom-125084/"
+  },
+  "75991": {
+    "name": "Микс салатный \"Витамикс\" , 150 г",
+    "price": "159",
+    "old_price": "265",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/miks-salatnyy-vitamiks--75991/"
   },
   "119744": {
     "name": "Икра минтая подкопченая в масле, 150 г",
@@ -271,12 +166,5 @@
     "old_price": "198",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ikra-mintaya-podkopchenaya-v-masle-119744/"
-  },
-  "83473": {
-    "name": "Лимонад Borjomi Limonati by Цитрус ж/б 330 мл",
-    "price": "101",
-    "old_price": "169",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/limonad-borjomi-limonati-by-tsitrus-zh-b-330-ml-83473/"
   }
 }
