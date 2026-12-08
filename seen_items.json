@@ -27,40 +27,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-assorti-110843/"
   },
-  "18161": {
-    "name": "Лаваш \"Армянский по-деревенски\", 220 г",
-    "price": "48",
-    "old_price": "80",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lavash-armyanskiy-po-derevenski-18161/"
-  },
-  "19435": {
-    "name": "Суп-пюре с грибами",
-    "price": "132",
-    "old_price": "220",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-pyure-s-gribami-19435/"
-  },
   "123169": {
     "name": "Кнели из мяса цыплёнка-бройлера с овощами",
     "price": "173",
     "old_price": "288",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kneli-iz-myasa-tsyplyenka-broylera-s-ovoshchami-123169/"
-  },
-  "65193": {
-    "name": "Лепешка с сыром и зеленью",
-    "price": "172",
-    "old_price": "286",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lepeshka-s-syrom-i-zelenyu-65193/"
-  },
-  "66335": {
-    "name": "Творог \"Пластовой\" обезжиренный, 250 г",
-    "price": "99",
-    "old_price": "165",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-plastovoy-obezzhirennyy-66335/"
   },
   "125477": {
     "name": "Салат с фасолью и куриной ветчиной",
@@ -69,47 +41,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
   },
-  "50142": {
-    "name": "Сметана безлактозная 20%, 200 г",
-    "price": "90",
-    "old_price": "150",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/smetana-bezlaktoznaya-20-50142/"
-  },
-  "89299": {
-    "name": "Щи из свежей капусты постные",
-    "price": "125",
-    "old_price": "208",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shchi-iz-svezhey-kapusty-postnye-89299/"
-  },
-  "122740": {
-    "name": "Шницель куриный в сырной панировке",
-    "price": "204",
-    "old_price": "340",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shnitsel-kurinyy-v-syrnoy-panirovke-122740/"
-  },
-  "14539": {
-    "name": "Сок яблочный прямого отжима, 3л",
-    "price": "318",
-    "old_price": "530",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sok-yablochnyy-pryamogo-otzhima-14539/"
-  },
   "119614": {
     "name": "Десерт \"Шоколад-мягкая карамель\" (веган)",
     "price": "122",
     "old_price": "203",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-shokolad-myagkaya-karamel-vegan-119614/"
-  },
-  "101030": {
-    "name": "Говядина тушеная с лисичками и пастой Ризо в сливочно-грибном соусе",
-    "price": "234",
-    "old_price": "390",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-tushenaya-s-lisichkami-i-pastoy-rizo-v-slivochno-gribnom-souse-101030/"
   },
   "108688": {
     "name": "Картофель жареный с грибами, 500 г",
@@ -153,13 +90,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-morkovnyy-na-dvoikh-s-syrno-slivochnym-kremom-76248/"
   },
-  "19645": {
-    "name": "Дорадо 400/600 горячего копчения",
-    "price": "1530",
-    "old_price": "2550",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/dorado-400-600-goryachego-kopcheniya-19645/"
-  },
   "125027": {
     "name": "Сэндвич ролл с уткой по-пекински и соусом Хойсин",
     "price": "185",
@@ -194,20 +124,6 @@
     "old_price": "275",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/navaga-zharenaya-119741/"
-  },
-  "126408": {
-    "name": "Рулет \"Мияри\" вишня на японском бисквите",
-    "price": "103",
-    "old_price": "172",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/rulet-miyari-vishnya-na-yaponskom-biskvite-126408/"
-  },
-  "125769": {
-    "name": "Пибимпаб с курицей",
-    "price": "197",
-    "old_price": "328",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pibimpab-s-kuritsey-125769/"
   },
   "119744": {
     "name": "Икра минтая подкопченая в масле, 150 г",
