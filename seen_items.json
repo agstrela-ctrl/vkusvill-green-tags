@@ -153,13 +153,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-morkovnyy-na-dvoikh-s-syrno-slivochnym-kremom-76248/"
   },
-  "109574": {
-    "name": "Филе грудки утенка табака",
-    "price": "397",
-    "old_price": "662",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-grudki-utenka-tabaka-109574/"
-  },
   "19645": {
     "name": "Дорадо 400/600 горячего копчения",
     "price": "1530",
@@ -209,26 +202,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/rulet-miyari-vishnya-na-yaponskom-biskvite-126408/"
   },
-  "123327": {
-    "name": "Йогурт \"Черная бузина-асаи\" 5,3%, 180 г",
-    "price": "53",
-    "old_price": "89",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yogurt-chernaya-buzina-asai-5-123327/"
-  },
   "125769": {
     "name": "Пибимпаб с курицей",
     "price": "197",
     "old_price": "328",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pibimpab-s-kuritsey-125769/"
-  },
-  "79543": {
-    "name": "Биойогурт с клубникой и земляникой \"ВкусВилл\" 1,5%",
-    "price": "60",
-    "old_price": "100",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bioyogurt-s-klubnikoy-i-zemlyanikoy-vkusvill-1-79543/"
   },
   "119744": {
     "name": "Икра минтая подкопченая в масле, 150 г",
