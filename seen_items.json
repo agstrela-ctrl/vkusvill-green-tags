@@ -6,34 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/banany-731/"
   },
-  "96067": {
-    "name": "Конвертики с яйцом и луком",
-    "price": "137",
-    "old_price": "229",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/konvertiki-s-yaytsom-i-lukom-96067/"
-  },
-  "46648": {
-    "name": "Ролл Филадельфия",
-    "price": "359",
-    "old_price": "598",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/roll-filadelfiya-46648/"
-  },
-  "61751": {
-    "name": "Гречка отварная с овощами, 200 г",
-    "price": "90",
-    "old_price": "150",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/grechka-otvarnaya-s-ovoshchami-61751/"
-  },
-  "20698": {
-    "name": "Творог \"Пластовой\" из цельного молока, 350 г",
-    "price": "168",
-    "old_price": "280",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-plastovoy-iz-tselnogo-moloka-20698/"
-  },
   "41152": {
     "name": "Салат оливье с колбасой без майонеза, 500 г",
     "price": "353",
@@ -62,61 +34,12 @@
     "discount": "41",
     "link": "https://vkusvill.ru/goods/kefir-detskiy-3-271/"
   },
-  "125731": {
-    "name": "Шаурма с курицей \"Два сыра\"",
-    "price": "192",
-    "old_price": "320",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shaurma-s-kuritsey-dva-syra-125731/"
-  },
-  "37029": {
-    "name": "Айран 2%",
-    "price": "58",
-    "old_price": "97",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ayran-2-37029/"
-  },
-  "49979": {
-    "name": "Изделие х/б \"Тостовый с льном и кунжутом\", нарезка",
-    "price": "62",
-    "old_price": "103",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-tostovyy-s-lnom-i-kunzhutom-49979/"
-  },
-  "123860": {
-    "name": "Стрипсы из филе цыпленка-бройлера на зерновом откорме",
-    "price": "193",
-    "old_price": "322",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/stripsy-iz-file-tsyplenka-broylera-na-zernovom-otkorme-123860/"
-  },
   "109046": {
     "name": "Картофель жареный с грибами, 200 г",
     "price": "150",
     "old_price": "250",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-zharenyy-s-gribami-109046/"
-  },
-  "84065": {
-    "name": "Лепешка \"Иранская\", 3 шт",
-    "price": "54",
-    "old_price": "90",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lepeshka-iranskaya-84065/"
-  },
-  "113851": {
-    "name": "Капуста очищенная половинка, шт",
-    "price": "57",
-    "old_price": "95",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kapusta-ochishchennaya-polovinka-113851/"
-  },
-  "15433": {
-    "name": "Молоко 2,5% в бутылке, 450 мл",
-    "price": "49",
-    "old_price": "82",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/moloko-2-15433/"
   },
   "67686": {
     "name": "Сало копченое, нарезка",
@@ -132,12 +55,54 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/syrniki-tvorozhnye-s-klubnichnoy-nachinkoy-74314/"
   },
-  "118985": {
-    "name": "Грибы свежие Майтаке, 150 г",
-    "price": "216",
-    "old_price": "360",
+  "126605": {
+    "name": "Гренки Фишка мясо по-тайски 110 г",
+    "price": "59",
+    "old_price": "98",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/griby-svezhie-maytake-118985/"
+    "link": "https://vkusvill.ru/goods/grenki-fishka-myaso-po-tayski-110-g-126605/"
+  },
+  "15433": {
+    "name": "Молоко 2,5% в бутылке, 450 мл",
+    "price": "49",
+    "old_price": "82",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/moloko-2-15433/"
+  },
+  "37029": {
+    "name": "Айран 2%",
+    "price": "58",
+    "old_price": "97",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ayran-2-37029/"
+  },
+  "61195": {
+    "name": "Кефир безлактозный с бананом без доб. сахара 2,5%",
+    "price": "62",
+    "old_price": "104",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kefir-bezlaktoznyy-s-bananom-bez-dob-sakhara-2-61195/"
+  },
+  "49979": {
+    "name": "Изделие х/б \"Тостовый с льном и кунжутом\", нарезка",
+    "price": "62",
+    "old_price": "103",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/izdelie-kh-b-tostovyy-s-lnom-i-kunzhutom-49979/"
+  },
+  "84065": {
+    "name": "Лепешка \"Иранская\", 3 шт",
+    "price": "54",
+    "old_price": "90",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/lepeshka-iranskaya-84065/"
+  },
+  "113851": {
+    "name": "Капуста очищенная половинка, шт",
+    "price": "57",
+    "old_price": "95",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kapusta-ochishchennaya-polovinka-113851/"
   },
   "110364": {
     "name": "Кефир Чабан 2,5% 900 г",
@@ -145,5 +110,12 @@
     "old_price": "154",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kefir-chaban-2-110364/"
+  },
+  "118985": {
+    "name": "Грибы свежие Майтаке, 150 г",
+    "price": "216",
+    "old_price": "360",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/griby-svezhie-maytake-118985/"
   }
 }
