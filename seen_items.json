@@ -20,13 +20,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bifilayf-klassicheskiy-2-75441/"
   },
-  "108638": {
-    "name": "Торт \"Воздушный полет\"",
-    "price": "503",
-    "old_price": "838",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-vozdushnyy-polet-108638/"
-  },
   "37029": {
     "name": "Айран 2%",
     "price": "58",
@@ -55,6 +48,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-ochishchennaya-polovinka-113851/"
   },
+  "108638": {
+    "name": "Торт \"Воздушный полет\"",
+    "price": "503",
+    "old_price": "838",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-vozdushnyy-polet-108638/"
+  },
   "124264": {
     "name": "Котлета \"Грильбургер\"",
     "price": "275",
@@ -62,19 +62,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-grilburger-124264/"
   },
-  "88800": {
-    "name": "Тофу с белыми грибами, 250 г",
-    "price": "112",
-    "old_price": "187",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tofu-s-belymi-gribami-88800/"
-  },
   "16552": {
     "name": "Филе индейки копчено-вареное, нарезка",
     "price": "154",
     "old_price": "256",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/file-indeyki-kopcheno-varenoe-16552/"
+  },
+  "88800": {
+    "name": "Тофу с белыми грибами, 250 г",
+    "price": "112",
+    "old_price": "187",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tofu-s-belymi-gribami-88800/"
   },
   "118985": {
     "name": "Грибы свежие Майтаке, 150 г",
