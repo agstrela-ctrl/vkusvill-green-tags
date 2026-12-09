@@ -1,44 +1,86 @@
 {
-  "61751": {
-    "name": "Гречка отварная с овощами, 200 г",
-    "price": "90",
-    "old_price": "150",
+  "20969": {
+    "name": "Котлета куриная с картофельным пюре",
+    "price": "173",
+    "old_price": "288",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/grechka-otvarnaya-s-ovoshchami-61751/"
+    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-s-kartofelnym-pyure-20969/"
   },
-  "37029": {
-    "name": "Айран 2%",
-    "price": "58",
-    "old_price": "97",
+  "42530": {
+    "name": "Борщ с говядиной",
+    "price": "143",
+    "old_price": "238",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/ayran-2-37029/"
+    "link": "https://vkusvill.ru/goods/borshch-s-govyadinoy-42530/"
   },
-  "49979": {
-    "name": "Изделие х/б \"Тостовый с льном и кунжутом\", нарезка",
-    "price": "62",
-    "old_price": "103",
+  "19434": {
+    "name": "Суп \"Куриный\" с домашней лапшой",
+    "price": "137",
+    "old_price": "228",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-tostovyy-s-lnom-i-kunzhutom-49979/"
+    "link": "https://vkusvill.ru/goods/sup-kurinyy-s-domashney-lapshoy-19434/"
   },
-  "113851": {
-    "name": "Капуста очищенная половинка, шт",
-    "price": "57",
-    "old_price": "95",
+  "19363": {
+    "name": "Салат \"Цезарь\"",
+    "price": "205",
+    "old_price": "342",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kapusta-ochishchennaya-polovinka-113851/"
+    "link": "https://vkusvill.ru/goods/salat-tsezar-19363/"
   },
-  "88800": {
-    "name": "Тофу с белыми грибами, 250 г",
-    "price": "112",
-    "old_price": "187",
+  "128334": {
+    "name": "Рулет шпинатный с творожным сыром и форелью",
+    "price": "215",
+    "old_price": "358",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/tofu-s-belymi-gribami-88800/"
+    "link": "https://vkusvill.ru/goods/rulet-shpinatnyy-s-tvorozhnym-syrom-i-forelyu-128334/"
   },
-  "118985": {
-    "name": "Грибы свежие Майтаке, 150 г",
-    "price": "216",
-    "old_price": "360",
+  "34217": {
+    "name": "Батон нарезной, половинка",
+    "price": "28",
+    "old_price": "46",
+    "discount": "39",
+    "link": "https://vkusvill.ru/goods/baton-nareznoy-34217/"
+  },
+  "68797": {
+    "name": "Картофельное пюре, 500 г",
+    "price": "179",
+    "old_price": "298",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/griby-svezhie-maytake-118985/"
+    "link": "https://vkusvill.ru/goods/kartofelnoe-pyure-68797/"
+  },
+  "61483": {
+    "name": "Салат \"Цезарь\" с курицей и пекинской капустой",
+    "price": "181",
+    "old_price": "301",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-tsezar-s-kuritsey-i-pekinskoy-kapustoy-61483/"
+  },
+  "119583": {
+    "name": "Куриное филе гриль с овощами",
+    "price": "197",
+    "old_price": "328",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kurinoe-file-gril-s-ovoshchami-119583/"
+  },
+  "127069": {
+    "name": "Боул \"50/25/25\" с булгуром, киноа и куриным филе су-вид",
+    "price": "222",
+    "old_price": "370",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/boul-50-25-25-s-bulgurom-127069/"
+  },
+  "32931": {
+    "name": "Тартин пшенично-ржаной, половинка",
+    "price": "50",
+    "old_price": "84",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tartin-pshenichno-rzhanoy-32931/"
+  },
+  "89458": {
+    "name": "Салат \"Коул Слоу\" постный",
+    "price": "113",
+    "old_price": "188",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-koul-slou-postnyy-89458/"
   }
 }
