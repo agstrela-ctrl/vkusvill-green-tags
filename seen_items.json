@@ -1,59 +1,10 @@
 {
-  "731": {
-    "name": "Бананы",
-    "price": "103",
-    "old_price": "172",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/banany-731/"
-  },
-  "102350": {
-    "name": "Торт \"Бонфуа\" с клубникой и крем-чиз",
-    "price": "659",
-    "old_price": "1098",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-bonfua-s-klubnikoy-i-krem-chiz-102350/"
-  },
-  "41152": {
-    "name": "Салат оливье с колбасой без майонеза, 500 г",
-    "price": "353",
-    "old_price": "588",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-olive-s-kolbasoy-bez-mayoneza-41152/"
-  },
-  "271": {
-    "name": "Кефир детский 3,2%, 210 г",
-    "price": "32",
-    "old_price": "54",
-    "discount": "41",
-    "link": "https://vkusvill.ru/goods/kefir-detskiy-3-271/"
-  },
-  "39535": {
-    "name": "Чиабатта с курицей, 205 г",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chiabatta-s-kuritsey-39535/"
-  },
-  "96522": {
-    "name": "Десерт \"Морковный на двоих\" с сырно-сливочным кремом",
-    "price": "299",
-    "old_price": "498",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/desert-morkovnyy-na-dvoikh-s-syrno-slivochnym-kremom-96522/"
-  },
   "109046": {
     "name": "Картофель жареный с грибами, 200 г",
     "price": "150",
     "old_price": "250",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-zharenyy-s-gribami-109046/"
-  },
-  "123558": {
-    "name": "Флан \"Классический\" карамельный",
-    "price": "121",
-    "old_price": "201",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/flan-klassicheskiy-karamelnyy-123558/"
   },
   "126605": {
     "name": "Гренки Фишка мясо по-тайски 110 г",
@@ -68,27 +19,6 @@
     "old_price": "82",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/moloko-2-15433/"
-  },
-  "37029": {
-    "name": "Айран 2%",
-    "price": "58",
-    "old_price": "97",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ayran-2-37029/"
-  },
-  "61195": {
-    "name": "Кефир безлактозный с бананом без доб. сахара 2,5%",
-    "price": "62",
-    "old_price": "104",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kefir-bezlaktoznyy-s-bananom-bez-dob-sakhara-2-61195/"
-  },
-  "49979": {
-    "name": "Изделие х/б \"Тостовый с льном и кунжутом\", нарезка",
-    "price": "62",
-    "old_price": "103",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-tostovyy-s-lnom-i-kunzhutom-49979/"
   },
   "113851": {
     "name": "Капуста очищенная половинка, шт",
