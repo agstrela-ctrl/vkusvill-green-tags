@@ -1,11 +1,4 @@
 {
-  "62775": {
-    "name": "Поджарка из говядины, 300 г",
-    "price": "269",
-    "old_price": "448",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/podzharka-iz-govyadiny-62775/"
-  },
   "61751": {
     "name": "Гречка отварная с овощами, 200 г",
     "price": "90",
@@ -34,13 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-tostovyy-s-lnom-i-kunzhutom-49979/"
   },
-  "115492": {
-    "name": "Говядина для запекания в ягодном маринаде",
-    "price": "1287",
-    "old_price": "2145",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-dlya-zapekaniya-v-yagodnom-marinade-115492/"
-  },
   "113851": {
     "name": "Капуста очищенная половинка, шт",
     "price": "57",
@@ -61,13 +47,6 @@
     "old_price": "458",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-grilburger-124264/"
-  },
-  "16552": {
-    "name": "Филе индейки копчено-вареное, нарезка",
-    "price": "154",
-    "old_price": "256",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-indeyki-kopcheno-varenoe-16552/"
   },
   "88800": {
     "name": "Тофу с белыми грибами, 250 г",
