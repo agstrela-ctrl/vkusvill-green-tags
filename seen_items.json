@@ -1,16 +1,16 @@
 {
-  "116282": {
-    "name": "Пицца римская \"Маргарита\", зам., 380 г",
-    "price": "283",
-    "old_price": "472",
+  "102259": {
+    "name": "Желе фруктово-ягодное Манго, клубника, голубика, 200 г",
+    "price": "162",
+    "old_price": "270",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/pitstsa-rimskaya-margarita-116282/"
+    "link": "https://vkusvill.ru/goods/zhele-fruktovo-yagodnoe-mango-102259/"
   },
-  "15433": {
-    "name": "Молоко 2,5% в бутылке, 450 мл",
-    "price": "49",
-    "old_price": "82",
+  "125060": {
+    "name": "Пиццета с курицей и беконом",
+    "price": "135",
+    "old_price": "225",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/moloko-2-15433/"
+    "link": "https://vkusvill.ru/goods/pitstseta-s-kuritsey-i-bekonom-125060/"
   }
 }
