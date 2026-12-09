@@ -1,37 +1,9 @@
 {
-  "17525": {
-    "name": "Молоко 3,2% в бутылке, 900 мл",
-    "price": "62",
-    "old_price": "104",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/moloko-3-17525/"
-  },
-  "15378": {
-    "name": "Томаты розовые",
-    "price": "219",
-    "old_price": "365",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tomaty-rozovye-15378/"
-  },
-  "121415": {
-    "name": "Бумага туалетная Zemma Only1 без аромата 4-слойная 8 рулона",
-    "price": "402",
-    "old_price": "670",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bumaga-tualetnaya-zemma-only1-bez-aromata-4-sloynaya-8-rulona-121415/"
-  },
   "15433": {
     "name": "Молоко 2,5% в бутылке, 450 мл",
     "price": "49",
     "old_price": "82",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/moloko-2-15433/"
-  },
-  "118985": {
-    "name": "Грибы свежие Майтаке, 150 г",
-    "price": "216",
-    "old_price": "360",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/griby-svezhie-maytake-118985/"
   }
 }
