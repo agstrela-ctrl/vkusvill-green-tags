@@ -1,37 +1,9 @@
 {
-  "61751": {
-    "name": "Гречка отварная с овощами, 200 г",
-    "price": "90",
-    "old_price": "150",
+  "731": {
+    "name": "Бананы",
+    "price": "103",
+    "old_price": "172",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/grechka-otvarnaya-s-ovoshchami-61751/"
-  },
-  "37029": {
-    "name": "Айран 2%",
-    "price": "58",
-    "old_price": "97",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ayran-2-37029/"
-  },
-  "49979": {
-    "name": "Изделие х/б \"Тостовый с льном и кунжутом\", нарезка",
-    "price": "62",
-    "old_price": "103",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-tostovyy-s-lnom-i-kunzhutom-49979/"
-  },
-  "113851": {
-    "name": "Капуста очищенная половинка, шт",
-    "price": "57",
-    "old_price": "95",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kapusta-ochishchennaya-polovinka-113851/"
-  },
-  "118985": {
-    "name": "Грибы свежие Майтаке, 150 г",
-    "price": "216",
-    "old_price": "360",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/griby-svezhie-maytake-118985/"
+    "link": "https://vkusvill.ru/goods/banany-731/"
   }
 }
