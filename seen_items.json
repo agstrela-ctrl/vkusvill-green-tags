@@ -1,4 +1,11 @@
 {
+  "29450": {
+    "name": "Яблоко Медовый хруст",
+    "price": "135",
+    "old_price": "225",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/yabloko-medovyy-khrust-29450/"
+  },
   "15433": {
     "name": "Молоко 2,5% в бутылке, 450 мл",
     "price": "49",
@@ -12,13 +19,6 @@
     "old_price": "95",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-ochishchennaya-polovinka-113851/"
-  },
-  "22870": {
-    "name": "Базилик зеленый, 30 г",
-    "price": "104",
-    "old_price": "174",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bazilik-zelenyy-22870/"
   },
   "118985": {
     "name": "Грибы свежие Майтаке, 150 г",
