@@ -6,27 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tartin-pshenichno-rzhanoy-32931/"
   },
-  "26199": {
-    "name": "Круассан миндальный",
-    "price": "120",
-    "old_price": "200",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kruassan-mindalnyy-26199/"
-  },
-  "128141": {
-    "name": "Булочка \"Маритоццо\" с воздушным кремом и начинкой манго-маракуйя",
-    "price": "130",
-    "old_price": "217",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bulochka-maritotstso-s-vozdushnym-kremom-i-nachinkoy-mango-marakuyya-128141/"
-  },
-  "122564": {
-    "name": "Паста цельнозерновая с тунцом и запеченными томатами",
-    "price": "216",
-    "old_price": "360",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pasta-tselnozernovaya-s-tuntsom-i-zapechennymi-tomatami-122564/"
-  },
   "95811": {
     "name": "Сэндвич ролл с тигровыми креветками",
     "price": "174",
@@ -41,33 +20,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/farsh-iz-govyadiny-postnyy-po-standartu-vv-62798/"
   },
-  "126728": {
-    "name": "Запеканка творожная \"Тирамису\"",
-    "price": "125",
-    "old_price": "208",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zapekanka-tvorozhnaya-tiramisu-126728/"
-  },
   "44309": {
     "name": "Капуста белокочанная резаная \"Свежая капуста\"",
     "price": "75",
     "old_price": "125",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
-  },
-  "16416": {
-    "name": "Суп с фрикадельками из индейки",
-    "price": "136",
-    "old_price": "226",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-s-frikadelkami-iz-indeyki-16416/"
-  },
-  "123910": {
-    "name": "Сэндвич \"Вкусмаффин\" с яйцом и беконом",
-    "price": "144",
-    "old_price": "240",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-vkusmaffin-s-yaytsom-i-bekonom-123910/"
   },
   "62806": {
     "name": "Фарш из говядины и свинины, 360 г",
@@ -111,13 +69,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/farsh-iz-file-tsyplenka-broylera-na-zernovom-otkorme-117805/"
   },
-  "117119": {
-    "name": "Шашлычки куриные в беконе с печеными овощами и сырным соусом",
-    "price": "426",
-    "old_price": "710",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shashlychki-kurinye-v-bekone-s-pechenymi-ovoshchami-i-syrnym-sousom-117119/"
-  },
   "127869": {
     "name": "Два салата: \"Оливье с колбасой\" и \"Салат с курицей и ананасами\"",
     "price": "311",
@@ -139,20 +90,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tart-mandarinovyy-so-slivochno-syrnym-kremom-127084/"
   },
-  "126579": {
-    "name": "Тарт \"Арахисовая нуга с карамелью\"",
-    "price": "382",
-    "old_price": "636",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tart-arakhisovaya-nuga-s-karamelyu-126579/"
-  },
-  "127840": {
-    "name": "Капуста белокочанная, маринованная по-корейски",
-    "price": "91",
-    "old_price": "152",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-127840/"
-  },
   "81642": {
     "name": "Тостовый круассан с курицей и соусом цезарь, кафе",
     "price": "161",
@@ -167,13 +104,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sparzha-s-morkovyu-po-koreyski-54133/"
   },
-  "114196": {
-    "name": "Оджахури с курицей",
-    "price": "209",
-    "old_price": "348",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/odzhakhuri-s-kuritsey-114196/"
-  },
   "62637": {
     "name": "Шницель куриный в яйце с картофельным пюре",
     "price": "198",
@@ -187,13 +117,6 @@
     "old_price": "380",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/file-indeyki-gril-s-pastoy-ptitim-so-shpinatom-i-ovoshchami-48167/"
-  },
-  "122413": {
-    "name": "Шашлык из свиной шейки в луковом маринаде",
-    "price": "534",
-    "old_price": "890",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shashlyk-iz-svinoy-sheyki-v-lukovom-marinade-122413/"
   },
   "115118": {
     "name": "Лапша яичная по-тайски со свининой и овощами",
