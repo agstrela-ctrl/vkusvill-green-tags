@@ -6,6 +6,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/banany-731/"
   },
+  "102350": {
+    "name": "Торт \"Бонфуа\" с клубникой и крем-чиз",
+    "price": "659",
+    "old_price": "1098",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-bonfua-s-klubnikoy-i-krem-chiz-102350/"
+  },
   "41152": {
     "name": "Салат оливье с колбасой без майонеза, 500 г",
     "price": "353",
@@ -20,6 +27,20 @@
     "discount": "41",
     "link": "https://vkusvill.ru/goods/kefir-detskiy-3-271/"
   },
+  "39535": {
+    "name": "Чиабатта с курицей, 205 г",
+    "price": "174",
+    "old_price": "290",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/chiabatta-s-kuritsey-39535/"
+  },
+  "96522": {
+    "name": "Десерт \"Морковный на двоих\" с сырно-сливочным кремом",
+    "price": "299",
+    "old_price": "498",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/desert-morkovnyy-na-dvoikh-s-syrno-slivochnym-kremom-96522/"
+  },
   "109046": {
     "name": "Картофель жареный с грибами, 200 г",
     "price": "150",
@@ -27,12 +48,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-zharenyy-s-gribami-109046/"
   },
-  "74314": {
-    "name": "Сырники творожные с клубничной начинкой",
-    "price": "132",
-    "old_price": "220",
+  "123558": {
+    "name": "Флан \"Классический\" карамельный",
+    "price": "121",
+    "old_price": "201",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/syrniki-tvorozhnye-s-klubnichnoy-nachinkoy-74314/"
+    "link": "https://vkusvill.ru/goods/flan-klassicheskiy-karamelnyy-123558/"
   },
   "126605": {
     "name": "Гренки Фишка мясо по-тайски 110 г",
@@ -68,13 +89,6 @@
     "old_price": "103",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-tostovyy-s-lnom-i-kunzhutom-49979/"
-  },
-  "84065": {
-    "name": "Лепешка \"Иранская\", 3 шт",
-    "price": "54",
-    "old_price": "90",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lepeshka-iranskaya-84065/"
   },
   "113851": {
     "name": "Капуста очищенная половинка, шт",
