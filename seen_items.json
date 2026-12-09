@@ -1,25 +1,4 @@
 {
-  "97355": {
-    "name": "Картофель Астрахань",
-    "price": "63",
-    "old_price": "105",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kartofel-astrakhan-97355/"
-  },
-  "30560": {
-    "name": "Халва подсолнечная, 50 г",
-    "price": "24",
-    "old_price": "40",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khalva-podsolnechnaya-30560/"
-  },
-  "121308": {
-    "name": "Морс детский Агуша из винограда ежевики и черной смородины с 12 месяцев 200 мл",
-    "price": "32",
-    "old_price": "54",
-    "discount": "41",
-    "link": "https://vkusvill.ru/goods/mors-detskiy-agusha-iz-vinograda-ezheviki-i-chernoy-smorodiny-s-12-mesyatsev-200-ml-121308/"
-  },
   "15433": {
     "name": "Молоко 2,5% в бутылке, 450 мл",
     "price": "49",
@@ -33,6 +12,13 @@
     "old_price": "95",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-ochishchennaya-polovinka-113851/"
+  },
+  "22870": {
+    "name": "Базилик зеленый, 30 г",
+    "price": "104",
+    "old_price": "174",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bazilik-zelenyy-22870/"
   },
   "118985": {
     "name": "Грибы свежие Майтаке, 150 г",
