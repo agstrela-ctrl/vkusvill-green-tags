@@ -13,20 +13,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-olive-s-kolbasoy-bez-mayoneza-41152/"
   },
-  "23954": {
-    "name": "Сэндвич ролл с курицей и соусом \"Дор-Блю\"",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-s-kuritsey-i-sousom-dor-blyu-23954/"
-  },
-  "43269": {
-    "name": "Желе фруктово-ягодное голубика, банан, клубника, яблоко",
-    "price": "138",
-    "old_price": "230",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zhele-fruktovo-yagodnoe-golubika-43269/"
-  },
   "271": {
     "name": "Кефир детский 3,2%, 210 г",
     "price": "32",
@@ -40,13 +26,6 @@
     "old_price": "250",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-zharenyy-s-gribami-109046/"
-  },
-  "67686": {
-    "name": "Сало копченое, нарезка",
-    "price": "157",
-    "old_price": "262",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salo-kopchenoe-67686/"
   },
   "74314": {
     "name": "Сырники творожные с клубничной начинкой",
@@ -103,13 +82,6 @@
     "old_price": "95",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-ochishchennaya-polovinka-113851/"
-  },
-  "110364": {
-    "name": "Кефир Чабан 2,5% 900 г",
-    "price": "92",
-    "old_price": "154",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kefir-chaban-2-110364/"
   },
   "118985": {
     "name": "Грибы свежие Майтаке, 150 г",
