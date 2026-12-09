@@ -1,25 +1,4 @@
 {
-  "32931": {
-    "name": "Тартин пшенично-ржаной, половинка",
-    "price": "50",
-    "old_price": "84",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tartin-pshenichno-rzhanoy-32931/"
-  },
-  "95811": {
-    "name": "Сэндвич ролл с тигровыми креветками",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-s-tigrovymi-krevetkami-95811/"
-  },
-  "62798": {
-    "name": "Фарш из говядины \"Постный по стандарту ВВ\", 360 г",
-    "price": "249",
-    "old_price": "415",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/farsh-iz-govyadiny-postnyy-po-standartu-vv-62798/"
-  },
   "44309": {
     "name": "Капуста белокочанная резаная \"Свежая капуста\"",
     "price": "75",
@@ -62,20 +41,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bekon-iz-svininy-dlya-zharki-115074/"
   },
-  "117805": {
-    "name": "Фарш из филе цыпленка-бройлера на зерновом откорме",
-    "price": "287",
-    "old_price": "479",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/farsh-iz-file-tsyplenka-broylera-na-zernovom-otkorme-117805/"
-  },
-  "127869": {
-    "name": "Два салата: \"Оливье с колбасой\" и \"Салат с курицей и ананасами\"",
-    "price": "311",
-    "old_price": "518",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/dva-salata-olive-s-kolbasoy-i-salat-s-kuritsey-i-ananasami-127869/"
-  },
   "29587": {
     "name": "Котлеты из цыпленка-бройлера со сливочным маслом и укропом",
     "price": "324",
@@ -83,26 +48,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotlety-iz-tsyplenka-broylera-so-slivochnym-maslom-i-ukropom-29587/"
   },
-  "127084": {
-    "name": "Тарт \"Мандариновый\" со сливочно-сырным кремом",
-    "price": "519",
-    "old_price": "865",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tart-mandarinovyy-so-slivochno-syrnym-kremom-127084/"
-  },
   "81642": {
     "name": "Тостовый круассан с курицей и соусом цезарь, кафе",
     "price": "161",
     "old_price": "268",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tostovyy-kruassan-s-kuritsey-i-sousom-tsezar-81642/"
-  },
-  "54133": {
-    "name": "Спаржа с морковью по-корейски",
-    "price": "86",
-    "old_price": "143",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sparzha-s-morkovyu-po-koreyski-54133/"
   },
   "62637": {
     "name": "Шницель куриный в яйце с картофельным пюре",
@@ -145,13 +96,6 @@
     "old_price": "175",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-tvorozhnyy-na-finikovom-sirope-12-124492/"
-  },
-  "70755": {
-    "name": "Творог с малиной 5%",
-    "price": "94",
-    "old_price": "156",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-s-malinoy-5-70755/"
   },
   "104525": {
     "name": "Бедро индейки бескостное \"По-Домашнему\"",
