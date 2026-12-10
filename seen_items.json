@@ -1,10 +1,17 @@
 {
-  "603": {
-    "name": "Картофель красный",
-    "price": "51",
-    "old_price": "85",
+  "122327": {
+    "name": "Томаты черри \"Цветное трио\", 350 г",
+    "price": "287",
+    "old_price": "478",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kartofel-krasnyy-603/"
+    "link": "https://vkusvill.ru/goods/tomaty-cherri-tsvetnoe-trio-122327/"
+  },
+  "124819": {
+    "name": "Напиток чайный \"Мята, имбирь\", в пакетиках",
+    "price": "84",
+    "old_price": "140",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/napitok-chaynyy-myata-124819/"
   },
   "31276": {
     "name": "Лук зеленый, 100 г",
@@ -13,12 +20,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/luk-zelenyy-31276/"
   },
+  "31681": {
+    "name": "Губки кухонные, 5 шт",
+    "price": "53",
+    "old_price": "88",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/gubki-kukhonnye-31681/"
+  },
   "127056": {
     "name": "Гречка отварная, зам",
     "price": "42",
     "old_price": "70",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grechka-otvarnaya-127056/"
+  },
+  "55102": {
+    "name": "Компот ФрутоНяня с яблоком изюмом и курагой без сахара с 6 месяцев 200 мл",
+    "price": "42",
+    "old_price": "70",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kompot-frutonyanya-s-yablokom-izyumom-i-kuragoy-bez-sakhara-s-6-mesyatsev-200-ml-55102/"
   },
   "126842": {
     "name": "Рис с овощами, зам.",
