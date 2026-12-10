@@ -13,19 +13,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
   },
-  "59422": {
-    "name": "Яйцо куриное С0, 20 шт",
-    "price": "188",
-    "old_price": "314",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yaytso-kurinoe-s0-59422/"
-  },
   "110197": {
     "name": "Тофу \"Классический\", 250 г",
     "price": "103",
     "old_price": "172",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tofu-klassicheskiy-110197/"
+  },
+  "31277": {
+    "name": "Петрушка, 100 г",
+    "price": "60",
+    "old_price": "100",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/petrushka-31277/"
+  },
+  "118202": {
+    "name": "Микрозелень (ростки) брокколи, 30 г",
+    "price": "99",
+    "old_price": "165",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/mikrozelen-rostki-brokkoli-118202/"
   },
   "61604": {
     "name": "Блинчики с капустой и яйцом",
