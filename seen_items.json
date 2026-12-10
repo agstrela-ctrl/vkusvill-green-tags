@@ -6,19 +6,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-krasnyy-603/"
   },
-  "37147": {
-    "name": "Масло подсолнечное рафинированное",
-    "price": "99",
-    "old_price": "165",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/maslo-podsolnechnoe-rafinirovannoe-37147/"
-  },
   "31276": {
     "name": "Лук зеленый, 100 г",
     "price": "72",
     "old_price": "120",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/luk-zelenyy-31276/"
+  },
+  "53044": {
+    "name": "Шоколад карамельный",
+    "price": "190",
+    "old_price": "317",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shokolad-karamelnyy-53044/"
   },
   "127056": {
     "name": "Гречка отварная, зам",
