@@ -50,8 +50,8 @@
   },
   "34100": {
     "name": "Грудка цыплят-бройлеров",
-    "price": "355",
-    "old_price": "592",
+    "price": "342",
+    "old_price": "570",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grudka-tsyplyat-broylerov-34100/"
   },
@@ -104,26 +104,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/napitok-kompot-iz-sukhofruktov-33849/"
   },
-  "14844": {
-    "name": "Котлеты \"Домашние\"",
-    "price": "222",
-    "old_price": "370",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-domashnie-14844/"
-  },
   "65170": {
     "name": "Мойва жареная, 200 г",
     "price": "214",
     "old_price": "356",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/moyva-zharenaya-65170/"
-  },
-  "63583": {
-    "name": "Семга стейк охл., 450 г",
-    "price": "960",
-    "old_price": "1600",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/semga-steyk-okhl-63583/"
   },
   "22540": {
     "name": "Пирог осетинский с картофелем и сыром, 500 г",
@@ -264,12 +250,5 @@
     "old_price": "166",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lepeshka-yeka-kartofel-s-syrom-i-petrushkoy-107783/"
-  },
-  "92216": {
-    "name": "Йогурт питьевой безлактозный с клубникой и маракуйей 2,5%",
-    "price": "62",
-    "old_price": "104",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yogurt-pitevoy-bezlaktoznyy-s-klubnikoy-i-marakuyey-2-92216/"
   }
 }
