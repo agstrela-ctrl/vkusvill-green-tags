@@ -1,11 +1,4 @@
 {
-  "114890": {
-    "name": "Мини-чиабатта с курицей, сыром \"Гауда\" и соусом барбекю",
-    "price": "191",
-    "old_price": "318",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/mini-chiabatta-s-kuritsey-114890/"
-  },
   "58728": {
     "name": "Хлеб цельнозерновой с отрубями",
     "price": "180",
@@ -26,13 +19,6 @@
     "old_price": "226",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-s-frikadelkami-iz-indeyki-16416/"
-  },
-  "127305": {
-    "name": "Блинчики шоколадные \"Шоколадный крем - соленая карамель\"",
-    "price": "156",
-    "old_price": "260",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/blinchiki-shokoladnye-shokoladnyy-krem-solenaya-karamel-127305/"
   },
   "125600": {
     "name": "Хлеб для брускетт \"Спельта\" с отрубями, на закваске",
@@ -76,13 +62,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/mintay-zharenyy-file-63774/"
   },
-  "121045": {
-    "name": "Трубочки с курицей и шпинатом, 4 шт",
-    "price": "220",
-    "old_price": "367",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/trubochki-s-kuritsey-i-shpinatom-121045/"
-  },
   "127586": {
     "name": "Говядина для запекания в винном маринаде с клюквой",
     "price": "1230",
@@ -104,13 +83,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
   },
-  "114372": {
-    "name": "Фетучини с курицей и лисичками",
-    "price": "198",
-    "old_price": "330",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/fetuchini-s-kuritsey-i-lisichkami-114372/"
-  },
   "63572": {
     "name": "Йогурт \"Лесные ягоды\" с гранолой и изюмом",
     "price": "74",
@@ -131,13 +103,6 @@
     "old_price": "135",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/napitok-kompot-iz-sukhofruktov-33849/"
-  },
-  "106625": {
-    "name": "Рулет бисквитный \"Шоколад-карамель-арахис\", 140 г",
-    "price": "172",
-    "old_price": "286",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/rulet-biskvitnyy-shokolad-karamel-arakhis-106625/"
   },
   "14844": {
     "name": "Котлеты \"Домашние\"",
@@ -180,13 +145,6 @@
     "old_price": "580",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/krevetki-zharenye-65425/"
-  },
-  "69753": {
-    "name": "Шаурма грузинская",
-    "price": "204",
-    "old_price": "340",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shaurma-gruzinskaya-69753/"
   },
   "120903": {
     "name": "Творог Экомилк натуральный рассыпчатый обезжиренный 0,5% 280 г",
