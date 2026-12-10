@@ -13,19 +13,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grechka-otvarnaya-127056/"
   },
-  "126842": {
-    "name": "Рис с овощами, зам.",
-    "price": "68",
-    "old_price": "113",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ris-s-ovoshchami-126842/"
-  },
   "127105": {
     "name": "Котлета говяжья для бургера, зам",
     "price": "165",
     "old_price": "275",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-govyazhya-dlya-burgera-127105/"
+  },
+  "126842": {
+    "name": "Рис с овощами, зам.",
+    "price": "68",
+    "old_price": "113",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ris-s-ovoshchami-126842/"
   },
   "111167": {
     "name": "Конфеты вафельные \"Кокобелло\" в белом шоколаде",
