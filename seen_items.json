@@ -1,4 +1,11 @@
 {
+  "31276": {
+    "name": "Лук зеленый, 100 г",
+    "price": "72",
+    "old_price": "120",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/luk-zelenyy-31276/"
+  },
   "127055": {
     "name": "Булгур отварной, зам",
     "price": "42",
@@ -20,18 +27,18 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-govyazhya-dlya-burgera-127105/"
   },
+  "67188": {
+    "name": "Лук зеленый, 50 г",
+    "price": "54",
+    "old_price": "90",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/luk-zelenyy-67188/"
+  },
   "126842": {
     "name": "Рис с овощами, зам.",
     "price": "68",
     "old_price": "113",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ris-s-ovoshchami-126842/"
-  },
-  "111167": {
-    "name": "Конфеты вафельные \"Кокобелло\" в белом шоколаде",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/konfety-vafelnye-kokobello-v-belom-shokolade-111167/"
   }
 }
