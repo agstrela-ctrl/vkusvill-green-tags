@@ -1,4 +1,11 @@
 {
+  "60272": {
+    "name": "Лаваш \"Армянский\" тандырный, нарезка, 200 г",
+    "price": "58",
+    "old_price": "96",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/lavash-armyanskiy-tandyrnyy-60272/"
+  },
   "127056": {
     "name": "Гречка отварная, зам",
     "price": "42",
@@ -6,12 +13,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grechka-otvarnaya-127056/"
   },
-  "129908": {
-    "name": "Хурма Шарон, 650 г",
-    "price": "239",
-    "old_price": "398",
+  "104841": {
+    "name": "Бумага для офисной техники Илим (А4 марка C 80 г/кв.м 500 листов)",
+    "price": "348",
+    "old_price": "580",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/khurma-sharon-129908/"
+    "link": "https://vkusvill.ru/goods/bumaga-dlya-ofisnoy-tekhniki-ilim-a4-marka-c-80-g-kv-m-500-listov-104841/"
+  },
+  "603": {
+    "name": "Картофель красный",
+    "price": "51",
+    "old_price": "85",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kartofel-krasnyy-603/"
+  },
+  "111167": {
+    "name": "Конфеты вафельные \"Кокобелло\" в белом шоколаде",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/konfety-vafelnye-kokobello-v-belom-shokolade-111167/"
   },
   "126842": {
     "name": "Рис с овощами, зам.",
