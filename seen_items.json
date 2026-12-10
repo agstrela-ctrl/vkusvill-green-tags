@@ -1,18 +1,4 @@
 {
-  "128032": {
-    "name": "Слойка \"Татен\" с яблоком и корицей",
-    "price": "149",
-    "old_price": "248",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sloyka-taten-s-yablokom-i-koritsey-128032/"
-  },
-  "96067": {
-    "name": "Конвертики с яйцом и луком",
-    "price": "137",
-    "old_price": "229",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/konvertiki-s-yaytsom-i-lukom-96067/"
-  },
   "17525": {
     "name": "Молоко 3,2% в бутылке, 900 мл",
     "price": "62",
@@ -40,5 +26,47 @@
     "old_price": "218",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pirozhnoe-cheremukhovoe-so-smetannym-kremom-123299/"
+  },
+  "127058": {
+    "name": "Рис отварной со сливочным маслом, зам",
+    "price": "45",
+    "old_price": "75",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ris-otvarnoy-so-slivochnym-maslom-127058/"
+  },
+  "127055": {
+    "name": "Булгур отварной, зам",
+    "price": "42",
+    "old_price": "70",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bulgur-otvarnoy-127055/"
+  },
+  "127056": {
+    "name": "Гречка отварная, зам",
+    "price": "42",
+    "old_price": "70",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/grechka-otvarnaya-127056/"
+  },
+  "126842": {
+    "name": "Рис с овощами, зам.",
+    "price": "68",
+    "old_price": "113",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ris-s-ovoshchami-126842/"
+  },
+  "127105": {
+    "name": "Котлета говяжья для бургера, зам",
+    "price": "165",
+    "old_price": "275",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kotleta-govyazhya-dlya-burgera-127105/"
+  },
+  "111167": {
+    "name": "Конфеты вафельные \"Кокобелло\" в белом шоколаде",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/konfety-vafelnye-kokobello-v-belom-shokolade-111167/"
   }
 }
