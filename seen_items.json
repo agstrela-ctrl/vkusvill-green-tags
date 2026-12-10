@@ -1,44 +1,86 @@
 {
-  "17525": {
-    "name": "Молоко 3,2% в бутылке, 900 мл",
-    "price": "62",
-    "old_price": "104",
+  "61602": {
+    "name": "Суп с куриными фрикадельками и пастой \"Звездочки\"",
+    "price": "136",
+    "old_price": "226",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/moloko-3-17525/"
+    "link": "https://vkusvill.ru/goods/sup-s-kurinymi-frikadelkami-i-pastoy-zvezdochki-61602/"
   },
-  "44309": {
-    "name": "Капуста белокочанная резаная \"Свежая капуста\"",
-    "price": "75",
-    "old_price": "125",
+  "72834": {
+    "name": "Торт \"Светлые ночи\" с сырным кремом, 500 г",
+    "price": "490",
+    "old_price": "817",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
+    "link": "https://vkusvill.ru/goods/tort-svetlye-nochi-s-syrnym-kremom-72834/"
   },
-  "110197": {
-    "name": "Тофу \"Классический\", 250 г",
-    "price": "103",
-    "old_price": "172",
+  "113571": {
+    "name": "Батон \"Молодежная классика\", нарезка",
+    "price": "38",
+    "old_price": "63",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/tofu-klassicheskiy-110197/"
+    "link": "https://vkusvill.ru/goods/baton-molodezhnaya-klassika-113571/"
   },
-  "31277": {
-    "name": "Петрушка, 100 г",
-    "price": "60",
-    "old_price": "100",
+  "128141": {
+    "name": "Булочка \"Маритоццо\" с воздушным кремом и начинкой манго-маракуйя",
+    "price": "130",
+    "old_price": "217",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/petrushka-31277/"
+    "link": "https://vkusvill.ru/goods/bulochka-maritotstso-s-vozdushnym-kremom-i-nachinkoy-mango-marakuyya-128141/"
   },
-  "118202": {
-    "name": "Микрозелень (ростки) брокколи, 30 г",
-    "price": "99",
-    "old_price": "165",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/mikrozelen-rostki-brokkoli-118202/"
+  "34217": {
+    "name": "Батон нарезной, половинка",
+    "price": "28",
+    "old_price": "46",
+    "discount": "39",
+    "link": "https://vkusvill.ru/goods/baton-nareznoy-34217/"
   },
-  "118781": {
-    "name": "Брокколи по-сычуаньски",
-    "price": "179",
-    "old_price": "298",
+  "25291": {
+    "name": "Салат \"Мимоза\", 180 г",
+    "price": "143",
+    "old_price": "238",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/brokkoli-po-sychuanski-118781/"
+    "link": "https://vkusvill.ru/goods/salat-mimoza-25291/"
+  },
+  "123606": {
+    "name": "Пирожное \"Фисташка\" в шоколаде",
+    "price": "222",
+    "old_price": "370",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pirozhnoe-fistashka-v-shokolade-123606/"
+  },
+  "112310": {
+    "name": "Мясо по-французски \"Традиционное\"",
+    "price": "222",
+    "old_price": "370",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/myaso-po-frantsuzski-traditsionnoe-112310/"
+  },
+  "65192": {
+    "name": "Изделие х/б \"Цельнозерновой\" полбяной с семенами льна",
+    "price": "89",
+    "old_price": "149",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/izdelie-kh-b-tselnozernovoy-polbyanoy-s-semenami-lna-65192/"
+  },
+  "97075": {
+    "name": "Оладьи куриные с кабачком, 130 г",
+    "price": "132",
+    "old_price": "220",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/oladi-kurinye-s-kabachkom-97075/"
+  },
+  "102738": {
+    "name": "Пирог блинный с курицей и грибами",
+    "price": "204",
+    "old_price": "340",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pirog-blinnyy-s-kuritsey-i-gribami-102738/"
+  },
+  "115131": {
+    "name": "Хлеб \"Двухсолодовый\" с пророщенным зерном, нарезка",
+    "price": "93",
+    "old_price": "155",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-dvukhsolodovyy-s-proroshchennym-zernom-115131/"
   }
 }
