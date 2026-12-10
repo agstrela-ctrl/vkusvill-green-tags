@@ -1,86 +1,65 @@
 {
-  "61602": {
-    "name": "Суп с куриными фрикадельками и пастой \"Звездочки\"",
-    "price": "136",
-    "old_price": "226",
+  "96067": {
+    "name": "Конвертики с яйцом и луком",
+    "price": "137",
+    "old_price": "229",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-s-kurinymi-frikadelkami-i-pastoy-zvezdochki-61602/"
+    "link": "https://vkusvill.ru/goods/konvertiki-s-yaytsom-i-lukom-96067/"
   },
-  "72834": {
-    "name": "Торт \"Светлые ночи\" с сырным кремом, 500 г",
-    "price": "490",
-    "old_price": "817",
+  "17525": {
+    "name": "Молоко 3,2% в бутылке, 900 мл",
+    "price": "62",
+    "old_price": "104",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-svetlye-nochi-s-syrnym-kremom-72834/"
+    "link": "https://vkusvill.ru/goods/moloko-3-17525/"
   },
-  "113571": {
-    "name": "Батон \"Молодежная классика\", нарезка",
-    "price": "38",
-    "old_price": "63",
+  "53516": {
+    "name": "Курица в сливочном соусе с гречкой",
+    "price": "179",
+    "old_price": "298",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/baton-molodezhnaya-klassika-113571/"
+    "link": "https://vkusvill.ru/goods/kuritsa-v-slivochnom-souse-s-grechkoy-53516/"
   },
-  "128141": {
-    "name": "Булочка \"Маритоццо\" с воздушным кремом и начинкой манго-маракуйя",
-    "price": "130",
-    "old_price": "217",
+  "127568": {
+    "name": "Окорочок утиный в маринаде Хойсин",
+    "price": "677",
+    "old_price": "1128",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/bulochka-maritotstso-s-vozdushnym-kremom-i-nachinkoy-mango-marakuyya-128141/"
+    "link": "https://vkusvill.ru/goods/okorochok-utinyy-v-marinade-khoysin-127568/"
   },
-  "34217": {
-    "name": "Батон нарезной, половинка",
-    "price": "28",
-    "old_price": "46",
-    "discount": "39",
-    "link": "https://vkusvill.ru/goods/baton-nareznoy-34217/"
-  },
-  "25291": {
-    "name": "Салат \"Мимоза\", 180 г",
-    "price": "143",
-    "old_price": "238",
+  "44309": {
+    "name": "Капуста белокочанная резаная \"Свежая капуста\"",
+    "price": "75",
+    "old_price": "125",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-mimoza-25291/"
+    "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
   },
-  "123606": {
-    "name": "Пирожное \"Фисташка\" в шоколаде",
+  "65395": {
+    "name": "Сочники с творогом (набор 250 г)",
     "price": "222",
     "old_price": "370",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhnoe-fistashka-v-shokolade-123606/"
+    "link": "https://vkusvill.ru/goods/sochniki-s-tvorogom-nabor-250-g-65395/"
   },
-  "112310": {
-    "name": "Мясо по-французски \"Традиционное\"",
-    "price": "222",
-    "old_price": "370",
+  "110197": {
+    "name": "Тофу \"Классический\", 250 г",
+    "price": "103",
+    "old_price": "172",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/myaso-po-frantsuzski-traditsionnoe-112310/"
+    "link": "https://vkusvill.ru/goods/tofu-klassicheskiy-110197/"
   },
-  "65192": {
-    "name": "Изделие х/б \"Цельнозерновой\" полбяной с семенами льна",
-    "price": "89",
-    "old_price": "149",
+  "43060": {
+    "name": "Творог с изюмом без доб. сахара 9%, 90 г",
+    "price": "53",
+    "old_price": "88",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-tselnozernovoy-polbyanoy-s-semenami-lna-65192/"
+    "link": "https://vkusvill.ru/goods/tvorog-s-izyumom-bez-dob-sakhara-9-43060/"
   },
-  "97075": {
-    "name": "Оладьи куриные с кабачком, 130 г",
-    "price": "132",
-    "old_price": "220",
+  "117805": {
+    "name": "Фарш из филе цыпленка-бройлера на зерновом откорме",
+    "price": "287",
+    "old_price": "479",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/oladi-kurinye-s-kabachkom-97075/"
-  },
-  "102738": {
-    "name": "Пирог блинный с курицей и грибами",
-    "price": "204",
-    "old_price": "340",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirog-blinnyy-s-kuritsey-i-gribami-102738/"
-  },
-  "115131": {
-    "name": "Хлеб \"Двухсолодовый\" с пророщенным зерном, нарезка",
-    "price": "93",
-    "old_price": "155",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-dvukhsolodovyy-s-proroshchennym-zernom-115131/"
+    "link": "https://vkusvill.ru/goods/farsh-iz-file-tsyplenka-broylera-na-zernovom-otkorme-117805/"
   }
 }
