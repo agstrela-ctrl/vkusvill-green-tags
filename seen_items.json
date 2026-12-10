@@ -6,6 +6,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
   },
+  "110197": {
+    "name": "Тофу \"Классический\", 250 г",
+    "price": "103",
+    "old_price": "172",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tofu-klassicheskiy-110197/"
+  },
   "61604": {
     "name": "Блинчики с капустой и яйцом",
     "price": "113",
@@ -13,18 +20,18 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/blinchiki-s-kapustoy-i-yaytsom-61604/"
   },
-  "118781": {
-    "name": "Брокколи по-сычуаньски",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/brokkoli-po-sychuanski-118781/"
-  },
   "124492": {
     "name": "Десерт творожный на финиковом сиропе 12%",
     "price": "105",
     "old_price": "175",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-tvorozhnyy-na-finikovom-sirope-12-124492/"
+  },
+  "118781": {
+    "name": "Брокколи по-сычуаньски",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/brokkoli-po-sychuanski-118781/"
   }
 }
