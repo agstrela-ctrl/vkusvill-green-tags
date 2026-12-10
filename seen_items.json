@@ -1,10 +1,24 @@
 {
+  "17525": {
+    "name": "Молоко 3,2% в бутылке, 900 мл",
+    "price": "62",
+    "old_price": "104",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/moloko-3-17525/"
+  },
   "44309": {
     "name": "Капуста белокочанная резаная \"Свежая капуста\"",
     "price": "75",
     "old_price": "125",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
+  },
+  "59422": {
+    "name": "Яйцо куриное С0, 20 шт",
+    "price": "188",
+    "old_price": "314",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/yaytso-kurinoe-s0-59422/"
   },
   "110197": {
     "name": "Тофу \"Классический\", 250 г",
