@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/luk-repchatyy-605/"
   },
-  "117137": {
-    "name": "Суп с машем",
-    "price": "107",
-    "old_price": "178",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-s-mashem-117137/"
-  },
   "37314": {
     "name": "Изделие х/б \"Бриошь\", нарезка",
     "price": "80",
@@ -20,40 +13,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-briosh-37314/"
   },
-  "14684": {
-    "name": "Вода родниковая, 6 л",
-    "price": "102",
-    "old_price": "170",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/voda-rodnikovaya-14684/"
-  },
   "22809": {
     "name": "Вода родниковая газированная, 1,5 л",
     "price": "38",
     "old_price": "64",
     "discount": "41",
     "link": "https://vkusvill.ru/goods/voda-rodnikovaya-gazirovannaya-22809/"
-  },
-  "33138": {
-    "name": "Вода минеральная Borjomi газированная пэт 1,25 л",
-    "price": "125",
-    "old_price": "209",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/voda-mineralnaya-borjomi-gazirovannaya-pet-1-33138/"
-  },
-  "98014": {
-    "name": "Улитка с творогом и изюмом",
-    "price": "90",
-    "old_price": "150",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ulitka-s-tvorogom-i-izyumom-98014/"
-  },
-  "47959": {
-    "name": "Тортилья с томатом и паприкой",
-    "price": "53",
-    "old_price": "89",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tortilya-s-tomatom-i-paprikoy-47959/"
   },
   "33244": {
     "name": "Вода горная природная питьевая Vita Архыз для детей старше 3-х лет негазированная пэт 1,5 л",
@@ -82,6 +47,13 @@
     "old_price": "85",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-krasnyy-603/"
+  },
+  "117137": {
+    "name": "Суп с машем",
+    "price": "107",
+    "old_price": "178",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sup-s-mashem-117137/"
   },
   "111167": {
     "name": "Конфеты вафельные \"Кокобелло\" в белом шоколаде",
