@@ -1,11 +1,4 @@
 {
-  "123910": {
-    "name": "Сэндвич \"Вкусмаффин\" с яйцом и беконом",
-    "price": "144",
-    "old_price": "240",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-vkusmaffin-s-yaytsom-i-bekonom-123910/"
-  },
   "127051": {
     "name": "Картофельное пюре на молоке, зам.",
     "price": "88",
@@ -34,13 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-medovik-traditsionnyy-39886/"
   },
-  "113684": {
-    "name": "Опята маринованные по-корейски",
-    "price": "149",
-    "old_price": "248",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/opyata-marinovannye-po-koreyski-113684/"
-  },
   "123037": {
     "name": "Йогурт \"Ананас-кокос\" 5,3%",
     "price": "59",
@@ -54,13 +40,6 @@
     "old_price": "210",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/keks-tvorozhnyy-122232/"
-  },
-  "54224": {
-    "name": "Шоколад молочный \"Капучино\"",
-    "price": "191",
-    "old_price": "319",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shokolad-molochnyy-kapuchino-54224/"
   },
   "125469": {
     "name": "Мойва неразделанная холодного копчения, 200 г",
