@@ -5,5 +5,40 @@
     "old_price": "105",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-astrakhan-97355/"
+  },
+  "1713": {
+    "name": "Картофель",
+    "price": "36",
+    "old_price": "60",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kartofel-1713/"
+  },
+  "113684": {
+    "name": "Опята маринованные по-корейски",
+    "price": "149",
+    "old_price": "248",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/opyata-marinovannye-po-koreyski-113684/"
+  },
+  "75938": {
+    "name": "Круассан с малиной, кафе",
+    "price": "100",
+    "old_price": "166",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kruassan-s-malinoy-75938/"
+  },
+  "123037": {
+    "name": "Йогурт \"Ананас-кокос\" 5,3%",
+    "price": "59",
+    "old_price": "99",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/yogurt-ananas-kokos-5-123037/"
+  },
+  "122232": {
+    "name": "Кекс \"Творожный\", 250 г",
+    "price": "126",
+    "old_price": "210",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/keks-tvorozhnyy-122232/"
   }
 }
