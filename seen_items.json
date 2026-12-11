@@ -6,12 +6,68 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-1713/"
   },
+  "111618": {
+    "name": "Лазанья с курицей",
+    "price": "233",
+    "old_price": "388",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/lazanya-s-kuritsey-111618/"
+  },
   "29450": {
     "name": "Яблоко Медовый хруст",
     "price": "135",
     "old_price": "225",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/yabloko-medovyy-khrust-29450/"
+  },
+  "128321": {
+    "name": "Хлеб \"Солнечный\" со льном, на закваске",
+    "price": "71",
+    "old_price": "118",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-solnechnyy-so-lnom-128321/"
+  },
+  "39886": {
+    "name": "Торт Медовик традиционный, 500 гр",
+    "price": "455",
+    "old_price": "758",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-medovik-traditsionnyy-39886/"
+  },
+  "123037": {
+    "name": "Йогурт \"Ананас-кокос\" 5,3%",
+    "price": "59",
+    "old_price": "99",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/yogurt-ananas-kokos-5-123037/"
+  },
+  "61604": {
+    "name": "Блинчики с капустой и яйцом",
+    "price": "113",
+    "old_price": "188",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/blinchiki-s-kapustoy-i-yaytsom-61604/"
+  },
+  "41672": {
+    "name": "Эклеры \"Шоколад и ваниль\"",
+    "price": "178",
+    "old_price": "297",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/eklery-shokolad-i-vanil-41672/"
+  },
+  "118102": {
+    "name": "Шашлык из свиного окорока с аджапсандали",
+    "price": "498",
+    "old_price": "830",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shashlyk-iz-svinogo-okoroka-s-adzhapsandali-118102/"
+  },
+  "54224": {
+    "name": "Шоколад молочный \"Капучино\"",
+    "price": "191",
+    "old_price": "319",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shokolad-molochnyy-kapuchino-54224/"
   },
   "127051": {
     "name": "Картофельное пюре на молоке, зам.",
