@@ -1,17 +1,73 @@
 {
-  "127586": {
-    "name": "Говядина для запекания в винном маринаде с клюквой",
-    "price": "1230",
-    "old_price": "2050",
+  "96067": {
+    "name": "Конвертики с яйцом и луком",
+    "price": "137",
+    "old_price": "229",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-dlya-zapekaniya-v-vinnom-marinade-s-klyukvoy-127586/"
+    "link": "https://vkusvill.ru/goods/konvertiki-s-yaytsom-i-lukom-96067/"
   },
-  "54224": {
-    "name": "Шоколад молочный \"Капучино\"",
-    "price": "191",
-    "old_price": "319",
+  "101898": {
+    "name": "Лепешки картофельные с гаудой и пармезаном",
+    "price": "155",
+    "old_price": "258",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/shokolad-molochnyy-kapuchino-54224/"
+    "link": "https://vkusvill.ru/goods/lepeshki-kartofelnye-s-gaudoy-i-parmezanom-101898/"
+  },
+  "92807": {
+    "name": "Паста Тортильони с сыром фета и ароматными травами",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pasta-tortiloni-s-syrom-feta-i-aromatnymi-travami-92807/"
+  },
+  "37319": {
+    "name": "Сэндвич ролл с лососем и шпинатом",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sendvich-roll-s-lososem-i-shpinatom-37319/"
+  },
+  "19435": {
+    "name": "Суп-пюре с грибами",
+    "price": "132",
+    "old_price": "220",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sup-pyure-s-gribami-19435/"
+  },
+  "123910": {
+    "name": "Сэндвич \"Вкусмаффин\" с яйцом и беконом",
+    "price": "144",
+    "old_price": "240",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sendvich-vkusmaffin-s-yaytsom-i-bekonom-123910/"
+  },
+  "27161": {
+    "name": "Сырники из творога, кафе",
+    "price": "132",
+    "old_price": "220",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/syrniki-iz-tvoroga-27161/"
+  },
+  "103754": {
+    "name": "Сосиски куриные с картофельным пюре и салат винегрет, 390 г",
+    "price": "228",
+    "old_price": "380",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sosiski-kurinye-s-kartofelnym-pyure-i-salat-vinegret-103754/"
+  },
+  "75938": {
+    "name": "Круассан с малиной, кафе",
+    "price": "100",
+    "old_price": "166",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kruassan-s-malinoy-75938/"
+  },
+  "124452": {
+    "name": "Сэндвич ролл с курицей, огурцом и азиатским соусом",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sendvich-roll-s-kuritsey-124452/"
   },
   "127051": {
     "name": "Картофельное пюре на молоке, зам.",
@@ -26,6 +82,13 @@
     "old_price": "149",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-ekomilk-naturalnyy-rassypchatyy-obezzhirennyy-0-120903/"
+  },
+  "111618": {
+    "name": "Лазанья с курицей",
+    "price": "233",
+    "old_price": "388",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/lazanya-s-kuritsey-111618/"
   },
   "128321": {
     "name": "Хлеб \"Солнечный\" со льном, на закваске",
@@ -89,6 +152,13 @@
     "old_price": "210",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/keks-tvorozhnyy-122232/"
+  },
+  "54224": {
+    "name": "Шоколад молочный \"Капучино\"",
+    "price": "191",
+    "old_price": "319",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shokolad-molochnyy-kapuchino-54224/"
   },
   "125469": {
     "name": "Мойва неразделанная холодного копчения, 200 г",
