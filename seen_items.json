@@ -1,86 +1,107 @@
 {
-  "127412": {
-    "name": "Пирог \"Яблочный пай\" с крамблом",
-    "price": "211",
-    "old_price": "352",
+  "127586": {
+    "name": "Говядина для запекания в винном маринаде с клюквой",
+    "price": "1230",
+    "old_price": "2050",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirog-yablochnyy-pay-s-kramblom-127412/"
+    "link": "https://vkusvill.ru/goods/govyadina-dlya-zapekaniya-v-vinnom-marinade-s-klyukvoy-127586/"
   },
-  "71656": {
-    "name": "Говядина томленая в гранатовом соке с картофельным пюре и фасолью",
-    "price": "216",
-    "old_price": "360",
+  "54224": {
+    "name": "Шоколад молочный \"Капучино\"",
+    "price": "191",
+    "old_price": "319",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-tomlenaya-v-granatovom-soke-s-kartofelnym-pyure-i-fasolyu-71656/"
+    "link": "https://vkusvill.ru/goods/shokolad-molochnyy-kapuchino-54224/"
   },
-  "30084": {
-    "name": "Котлетки рыбные с запеченными овощами",
-    "price": "186",
-    "old_price": "310",
+  "127051": {
+    "name": "Картофельное пюре на молоке, зам.",
+    "price": "88",
+    "old_price": "146",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotletki-rybnye-s-zapechennymi-ovoshchami-30084/"
+    "link": "https://vkusvill.ru/goods/kartofelnoe-pyure-na-moloke-127051/"
   },
-  "126482": {
-    "name": "Торт \"Бонфуа Половинки\" клубника-манго и крем-чиз",
-    "price": "659",
-    "old_price": "1098",
+  "120903": {
+    "name": "Творог Экомилк натуральный рассыпчатый обезжиренный 0,5% 280 г",
+    "price": "89",
+    "old_price": "149",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-bonfua-polovinki-klubnika-mango-i-krem-chiz-126482/"
+    "link": "https://vkusvill.ru/goods/tvorog-ekomilk-naturalnyy-rassypchatyy-obezzhirennyy-0-120903/"
   },
-  "28648": {
-    "name": "Бифштекс из говядины с картофелем",
-    "price": "219",
-    "old_price": "365",
+  "128321": {
+    "name": "Хлеб \"Солнечный\" со льном, на закваске",
+    "price": "71",
+    "old_price": "118",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/bifshteks-iz-govyadiny-s-kartofelem-28648/"
+    "link": "https://vkusvill.ru/goods/khleb-solnechnyy-so-lnom-128321/"
   },
-  "113571": {
-    "name": "Батон \"Молодежная классика\", нарезка",
-    "price": "38",
-    "old_price": "63",
+  "39886": {
+    "name": "Торт Медовик традиционный, 500 гр",
+    "price": "455",
+    "old_price": "758",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/baton-molodezhnaya-klassika-113571/"
+    "link": "https://vkusvill.ru/goods/tort-medovik-traditsionnyy-39886/"
   },
-  "72834": {
-    "name": "Торт \"Светлые ночи\" с сырным кремом, 500 г",
-    "price": "490",
-    "old_price": "817",
+  "105834": {
+    "name": "Налистники \"Конвертики\" с сырным кремом и малиновой начинкой",
+    "price": "141",
+    "old_price": "235",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-svetlye-nochi-s-syrnym-kremom-72834/"
+    "link": "https://vkusvill.ru/goods/nalistniki-konvertiki-s-syrnym-kremom-i-malinovoy-nachinkoy-105834/"
   },
-  "120265": {
-    "name": "Корзиночки \"Крем-брюле\" с крем-чиз, 2 шт.",
-    "price": "158",
-    "old_price": "264",
+  "59848": {
+    "name": "Рулет бисквитный \"Малиновый\" с рикоттой",
+    "price": "239",
+    "old_price": "398",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/korzinochki-krem-bryule-s-krem-chiz-120265/"
+    "link": "https://vkusvill.ru/goods/rulet-biskvitnyy-malinovyy-s-rikottoy-59848/"
   },
-  "34385": {
-    "name": "Салат \"Оливье\" с колбасой",
-    "price": "123",
-    "old_price": "205",
+  "113684": {
+    "name": "Опята маринованные по-корейски",
+    "price": "149",
+    "old_price": "248",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-olive-s-kolbasoy-34385/"
+    "link": "https://vkusvill.ru/goods/opyata-marinovannye-po-koreyski-113684/"
   },
-  "61688": {
-    "name": "Котлета рыбная с картофельным пюре",
-    "price": "173",
-    "old_price": "288",
+  "119124": {
+    "name": "Креветки \"Королевские\" очищ. с хвостом вареные подкопченные 41/50 охл., 150 г",
+    "price": "273",
+    "old_price": "455",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotleta-rybnaya-s-kartofelnym-pyure-61688/"
+    "link": "https://vkusvill.ru/goods/krevetki-korolevskie-ochishch-s-khvostom-varenye-podkopchennye-41-50-okhl-119124/"
   },
-  "126313": {
-    "name": "Торт \"Мумуа\" со сливочно-шоколадным кремом",
-    "price": "589",
-    "old_price": "982",
+  "126076": {
+    "name": "Равиоли с сыром и шпинатом в сливочно-сырном соусе",
+    "price": "185",
+    "old_price": "308",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-mumua-so-slivochno-shokoladnym-kremom-126313/"
+    "link": "https://vkusvill.ru/goods/ravioli-s-syrom-i-shpinatom-v-slivochno-syrnom-souse-126076/"
   },
-  "115539": {
-    "name": "Торт \"Рикейк\" с черносливом и грецким орехом",
-    "price": "584",
-    "old_price": "974",
+  "123037": {
+    "name": "Йогурт \"Ананас-кокос\" 5,3%",
+    "price": "59",
+    "old_price": "99",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-rikeyk-s-chernoslivom-i-gretskim-orekhom-115539/"
+    "link": "https://vkusvill.ru/goods/yogurt-ananas-kokos-5-123037/"
+  },
+  "122232": {
+    "name": "Кекс \"Творожный\", 250 г",
+    "price": "126",
+    "old_price": "210",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/keks-tvorozhnyy-122232/"
+  },
+  "125469": {
+    "name": "Мойва неразделанная холодного копчения, 200 г",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/moyva-nerazdelannaya-kholodnogo-kopcheniya-125469/"
+  },
+  "115074": {
+    "name": "Бекон из свинины для жарки, охлажденный",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bekon-iz-svininy-dlya-zharki-115074/"
   }
 }
