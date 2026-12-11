@@ -1,11 +1,4 @@
 {
-  "101898": {
-    "name": "Лепешки картофельные с гаудой и пармезаном",
-    "price": "155",
-    "old_price": "258",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lepeshki-kartofelnye-s-gaudoy-i-parmezanom-101898/"
-  },
   "123910": {
     "name": "Сэндвич \"Вкусмаффин\" с яйцом и беконом",
     "price": "144",
@@ -48,20 +41,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/opyata-marinovannye-po-koreyski-113684/"
   },
-  "119124": {
-    "name": "Креветки \"Королевские\" очищ. с хвостом вареные подкопченные 41/50 охл., 150 г",
-    "price": "273",
-    "old_price": "455",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krevetki-korolevskie-ochishch-s-khvostom-varenye-podkopchennye-41-50-okhl-119124/"
-  },
-  "126076": {
-    "name": "Равиоли с сыром и шпинатом в сливочно-сырном соусе",
-    "price": "185",
-    "old_price": "308",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ravioli-s-syrom-i-shpinatom-v-slivochno-syrnom-souse-126076/"
-  },
   "123037": {
     "name": "Йогурт \"Ананас-кокос\" 5,3%",
     "price": "59",
@@ -89,12 +68,5 @@
     "old_price": "298",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/moyva-nerazdelannaya-kholodnogo-kopcheniya-125469/"
-  },
-  "115074": {
-    "name": "Бекон из свинины для жарки, охлажденный",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bekon-iz-svininy-dlya-zharki-115074/"
   }
 }
