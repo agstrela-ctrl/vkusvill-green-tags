@@ -22,8 +22,8 @@
   },
   "79208": {
     "name": "Салат из свеклы с черносливом и грецкими орехами",
-    "price": "114",
-    "old_price": "190",
+    "price": "106",
+    "old_price": "176",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-iz-svekly-s-chernoslivom-i-gretskimi-orekhami-79208/"
   },
@@ -82,13 +82,6 @@
     "old_price": "383",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/farsh-iz-govyadiny-po-standartu-vkusvill-62809/"
-  },
-  "1680": {
-    "name": "Бифштекс рубленый, 400 г",
-    "price": "274",
-    "old_price": "456",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bifshteks-rublenyy-1680/"
   },
   "34100": {
     "name": "Грудка цыплят-бройлеров",
@@ -166,13 +159,6 @@
     "old_price": "270",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-roll-s-kuritsey-39781/"
-  },
-  "116990": {
-    "name": "Квисо цыпленка-бройлера в цитрусовом маринаде",
-    "price": "326",
-    "old_price": "543",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kviso-tsyplenka-broylera-v-tsitrusovom-marinade-116990/"
   },
   "125578": {
     "name": "\"Просто шаурма\" с курицей и морковкой по-корейски",
@@ -267,15 +253,15 @@
   },
   "125444": {
     "name": "Салат винегрет с маринованными лисичками",
-    "price": "125",
-    "old_price": "208",
+    "price": "123",
+    "old_price": "205",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-vinegret-s-marinovannymi-lisichkami-125444/"
   },
   "90938": {
     "name": "Фарфалле с креветками под сливочным соусом",
-    "price": "258",
-    "old_price": "430",
+    "price": "260",
+    "old_price": "434",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/farfalle-s-krevetkami-pod-slivochnym-sousom-90938/"
   },
