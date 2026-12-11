@@ -1,11 +1,4 @@
 {
-  "65012": {
-    "name": "Томаты сливка красные Фламенко",
-    "price": "213",
-    "old_price": "355",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tomaty-slivka-krasnye-flamenko-65012/"
-  },
   "1713": {
     "name": "Картофель",
     "price": "36",
@@ -26,13 +19,6 @@
     "old_price": "118",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-solnechnyy-so-lnom-128321/"
-  },
-  "123037": {
-    "name": "Йогурт \"Ананас-кокос\" 5,3%",
-    "price": "59",
-    "old_price": "99",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yogurt-ananas-kokos-5-123037/"
   },
   "61604": {
     "name": "Блинчики с капустой и яйцом",
