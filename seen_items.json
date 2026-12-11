@@ -1,11 +1,4 @@
 {
-  "125099": {
-    "name": "Паста Кампанелле с курицей и грибным соусом",
-    "price": "221",
-    "old_price": "368",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pasta-kampanelle-s-kuritsey-i-gribnym-sousom-125099/"
-  },
   "94218": {
     "name": "Зефир кокосовый в молочном шоколаде, ВЕС",
     "price": "1251",
@@ -20,18 +13,11 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/marmelad-zheleynyy-s-kivi-124699/"
   },
-  "128321": {
-    "name": "Хлеб \"Солнечный\" со льном, на закваске",
-    "price": "71",
-    "old_price": "118",
+  "125099": {
+    "name": "Паста Кампанелле с курицей и грибным соусом",
+    "price": "221",
+    "old_price": "368",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-solnechnyy-so-lnom-128321/"
-  },
-  "63414": {
-    "name": "\"Кебаб\" из мраморной говядины, 400 г",
-    "price": "379",
-    "old_price": "632",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kebab-iz-mramornoy-govyadiny-63414/"
+    "link": "https://vkusvill.ru/goods/pasta-kampanelle-s-kuritsey-i-gribnym-sousom-125099/"
   }
 }
