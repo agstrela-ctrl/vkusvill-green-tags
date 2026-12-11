@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-tselnozernovoy-s-otrubyami-58728/"
   },
-  "105270": {
-    "name": "Комбо-набор: Котлета куриная с картофельным пюре и Салат \"Витаминный\" с лимонной заправкой",
-    "price": "240",
-    "old_price": "400",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kombo-nabor-kotleta-kurinaya-s-kartofelnym-pyure-i-salat-vitaminnyy-s-limonnoy-zapravkoy-105270/"
-  },
   "16416": {
     "name": "Суп с фрикадельками из индейки",
     "price": "136",
@@ -41,26 +34,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grudka-tsyplyat-broylerov-34100/"
   },
-  "63774": {
-    "name": "Минтай жареный филе, 200 г",
-    "price": "244",
-    "old_price": "407",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/mintay-zharenyy-file-63774/"
-  },
   "127586": {
     "name": "Говядина для запекания в винном маринаде с клюквой",
     "price": "1230",
     "old_price": "2050",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/govyadina-dlya-zapekaniya-v-vinnom-marinade-s-klyukvoy-127586/"
-  },
-  "126776": {
-    "name": "Лапша Пад Тай с курицей",
-    "price": "221",
-    "old_price": "368",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lapsha-pad-tay-s-kuritsey-126776/"
   },
   "125477": {
     "name": "Салат с фасолью и куриной ветчиной",
@@ -75,20 +54,6 @@
     "old_price": "569",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/steyk-machete-v-marinade-47946/"
-  },
-  "33849": {
-    "name": "Напиток \"Компот из сухофруктов\", 0,5 л",
-    "price": "81",
-    "old_price": "135",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/napitok-kompot-iz-sukhofruktov-33849/"
-  },
-  "22540": {
-    "name": "Пирог осетинский с картофелем и сыром, 500 г",
-    "price": "234",
-    "old_price": "390",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirog-osetinskiy-s-kartofelem-i-syrom-22540/"
   },
   "99757": {
     "name": "Минтай филе в пивном кляре, 200 г",
