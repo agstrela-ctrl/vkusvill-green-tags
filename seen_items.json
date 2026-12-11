@@ -1,11 +1,4 @@
 {
-  "58728": {
-    "name": "Хлеб цельнозерновой с отрубями",
-    "price": "180",
-    "old_price": "300",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-tselnozernovoy-s-otrubyami-58728/"
-  },
   "127586": {
     "name": "Говядина для запекания в винном маринаде с клюквой",
     "price": "1230",
@@ -20,6 +13,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-tykvennyy-s-semechkami-125687/"
   },
+  "1696": {
+    "name": "Йогурт греческий 4%",
+    "price": "46",
+    "old_price": "76",
+    "discount": "39",
+    "link": "https://vkusvill.ru/goods/yogurt-grecheskiy-4-1696/"
+  },
   "125477": {
     "name": "Салат с фасолью и куриной ветчиной",
     "price": "159",
@@ -27,12 +27,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
   },
+  "117891": {
+    "name": "Запеканка творожная с топпингом манго-маракуйя",
+    "price": "118",
+    "old_price": "196",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/zapekanka-tvorozhnaya-s-toppingom-mango-marakuyya-117891/"
+  },
   "61604": {
     "name": "Блинчики с капустой и яйцом",
     "price": "113",
     "old_price": "188",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/blinchiki-s-kapustoy-i-yaytsom-61604/"
+  },
+  "86535": {
+    "name": "Булочка с курагой (постная)",
+    "price": "88",
+    "old_price": "147",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bulochka-s-kuragoy-postnaya-86535/"
   },
   "128321": {
     "name": "Хлеб \"Солнечный\" со льном, на закваске",
@@ -97,13 +111,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/keks-tvorozhnyy-122232/"
   },
-  "117119": {
-    "name": "Шашлычки куриные в беконе с печеными овощами и сырным соусом",
-    "price": "426",
-    "old_price": "710",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shashlychki-kurinye-v-bekone-s-pechenymi-ovoshchami-i-syrnym-sousom-117119/"
-  },
   "125469": {
     "name": "Мойва неразделанная холодного копчения, 200 г",
     "price": "179",
@@ -117,5 +124,12 @@
     "old_price": "298",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bekon-iz-svininy-dlya-zharki-115074/"
+  },
+  "117119": {
+    "name": "Шашлычки куриные в беконе с печеными овощами и сырным соусом",
+    "price": "426",
+    "old_price": "710",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shashlychki-kurinye-v-bekone-s-pechenymi-ovoshchami-i-syrnym-sousom-117119/"
   }
 }
