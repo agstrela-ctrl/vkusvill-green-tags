@@ -27,13 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-dlya-bruskett-spelta-s-otrubyami-125600/"
   },
-  "24293": {
-    "name": "Фрикадельки мини из телятины",
-    "price": "299",
-    "old_price": "499",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/frikadelki-mini-iz-telyatiny-24293/"
-  },
   "63121": {
     "name": "Форель стейк охл., 450 г",
     "price": "774",
@@ -117,13 +110,6 @@
     "old_price": "580",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/krevetki-zharenye-65425/"
-  },
-  "120903": {
-    "name": "Творог Экомилк натуральный рассыпчатый обезжиренный 0,5% 280 г",
-    "price": "89",
-    "old_price": "149",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-ekomilk-naturalnyy-rassypchatyy-obezzhirennyy-0-120903/"
   },
   "39886": {
     "name": "Торт Медовик традиционный, 500 гр",
@@ -229,12 +215,5 @@
     "old_price": "717",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/semga-slabosolenaya-file-kusok-63514/"
-  },
-  "107783": {
-    "name": "Лепешка Ёка \"Картофель с сыром и петрушкой\"",
-    "price": "100",
-    "old_price": "166",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lepeshka-yeka-kartofel-s-syrom-i-petrushkoy-107783/"
   }
 }
