@@ -1,37 +1,30 @@
 {
-  "97355": {
-    "name": "Картофель Астрахань",
-    "price": "63",
-    "old_price": "105",
+  "94218": {
+    "name": "Зефир кокосовый в молочном шоколаде, ВЕС",
+    "price": "1251",
+    "old_price": "2085",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kartofel-astrakhan-97355/"
+    "link": "https://vkusvill.ru/goods/zefir-kokosovyy-v-molochnom-shokolade-94218/"
   },
-  "605": {
-    "name": "Лук репчатый",
-    "price": "44",
-    "old_price": "74",
-    "discount": "41",
-    "link": "https://vkusvill.ru/goods/luk-repchatyy-605/"
-  },
-  "1713": {
-    "name": "Картофель",
-    "price": "36",
-    "old_price": "60",
+  "124699": {
+    "name": "Мармелад желейный \"С киви\", ВЕС",
+    "price": "840",
+    "old_price": "1400",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kartofel-1713/"
+    "link": "https://vkusvill.ru/goods/marmelad-zheleynyy-s-kivi-124699/"
   },
-  "36205": {
-    "name": "Мандарины Новый урожай",
-    "price": "159",
-    "old_price": "265",
+  "128321": {
+    "name": "Хлеб \"Солнечный\" со льном, на закваске",
+    "price": "71",
+    "old_price": "118",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/mandariny-novyy-urozhay-36205/"
+    "link": "https://vkusvill.ru/goods/khleb-solnechnyy-so-lnom-128321/"
   },
-  "125469": {
-    "name": "Мойва неразделанная холодного копчения, 200 г",
-    "price": "179",
-    "old_price": "298",
+  "63414": {
+    "name": "\"Кебаб\" из мраморной говядины, 400 г",
+    "price": "379",
+    "old_price": "632",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/moyva-nerazdelannaya-kholodnogo-kopcheniya-125469/"
+    "link": "https://vkusvill.ru/goods/kebab-iz-mramornoy-govyadiny-63414/"
   }
 }
