@@ -13,19 +13,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tushka-tsyplenka-broylera-khalyal-24949/"
   },
-  "125687": {
-    "name": "Хлеб \"Тыквенный\" с семечками",
-    "price": "80",
-    "old_price": "133",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-tykvennyy-s-semechkami-125687/"
-  },
   "127586": {
     "name": "Говядина для запекания в винном маринаде с клюквой",
     "price": "1230",
     "old_price": "2050",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/govyadina-dlya-zapekaniya-v-vinnom-marinade-s-klyukvoy-127586/"
+  },
+  "125687": {
+    "name": "Хлеб \"Тыквенный\" с семечками",
+    "price": "80",
+    "old_price": "133",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-tykvennyy-s-semechkami-125687/"
   },
   "125477": {
     "name": "Салат с фасолью и куриной ветчиной",
@@ -34,19 +34,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
   },
-  "123603": {
-    "name": "Колбаски \"Шашлычные\" (из мяса цыпленка-бройлера)",
-    "price": "191",
-    "old_price": "318",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kolbaski-shashlychnye-iz-myasa-tsyplenka-broylera-123603/"
-  },
   "47946": {
     "name": "Стейк Мачете в маринаде",
     "price": "341",
     "old_price": "569",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/steyk-machete-v-marinade-47946/"
+  },
+  "123603": {
+    "name": "Колбаски \"Шашлычные\" (из мяса цыпленка-бройлера)",
+    "price": "191",
+    "old_price": "318",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kolbaski-shashlychnye-iz-myasa-tsyplenka-broylera-123603/"
   },
   "61604": {
     "name": "Блинчики с капустой и яйцом",
@@ -55,33 +55,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/blinchiki-s-kapustoy-i-yaytsom-61604/"
   },
-  "99757": {
-    "name": "Минтай филе в пивном кляре, 200 г",
-    "price": "230",
-    "old_price": "383",
+  "128321": {
+    "name": "Хлеб \"Солнечный\" со льном, на закваске",
+    "price": "71",
+    "old_price": "118",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/mintay-file-v-pivnom-klyare-99757/"
-  },
-  "84218": {
-    "name": "Лепешка с чесноком и зеленью 3 шт",
-    "price": "63",
-    "old_price": "105",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lepeshka-s-chesnokom-i-zelenyu-3-sht-84218/"
-  },
-  "117805": {
-    "name": "Фарш из филе цыпленка-бройлера на зерновом откорме",
-    "price": "287",
-    "old_price": "479",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/farsh-iz-file-tsyplenka-broylera-na-zernovom-otkorme-117805/"
-  },
-  "65425": {
-    "name": "Креветки жареные, 150 г",
-    "price": "348",
-    "old_price": "580",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krevetki-zharenye-65425/"
+    "link": "https://vkusvill.ru/goods/khleb-solnechnyy-so-lnom-128321/"
   },
   "39886": {
     "name": "Торт Медовик традиционный, 500 гр",
@@ -111,19 +90,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/opyata-marinovannye-po-koreyski-113684/"
   },
-  "126076": {
-    "name": "Равиоли с сыром и шпинатом в сливочно-сырном соусе",
-    "price": "185",
-    "old_price": "308",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ravioli-s-syrom-i-shpinatom-v-slivochno-syrnom-souse-126076/"
-  },
   "119124": {
     "name": "Креветки \"Королевские\" очищ. с хвостом вареные подкопченные 41/50 охл., 150 г",
     "price": "273",
     "old_price": "455",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/krevetki-korolevskie-ochishch-s-khvostom-varenye-podkopchennye-41-50-okhl-119124/"
+  },
+  "126076": {
+    "name": "Равиоли с сыром и шпинатом в сливочно-сырном соусе",
+    "price": "185",
+    "old_price": "308",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ravioli-s-syrom-i-shpinatom-v-slivochno-syrnom-souse-126076/"
   },
   "123037": {
     "name": "Йогурт \"Ананас-кокос\" 5,3%",
@@ -132,19 +111,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/yogurt-ananas-kokos-5-123037/"
   },
-  "128321": {
-    "name": "Хлеб \"Солнечный\" со льном, на закваске",
-    "price": "71",
-    "old_price": "118",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-solnechnyy-so-lnom-128321/"
-  },
   "122232": {
     "name": "Кекс \"Творожный\", 250 г",
     "price": "126",
     "old_price": "210",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/keks-tvorozhnyy-122232/"
+  },
+  "117119": {
+    "name": "Шашлычки куриные в беконе с печеными овощами и сырным соусом",
+    "price": "426",
+    "old_price": "710",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shashlychki-kurinye-v-bekone-s-pechenymi-ovoshchami-i-syrnym-sousom-117119/"
   },
   "125469": {
     "name": "Мойва неразделанная холодного копчения, 200 г",
@@ -159,12 +138,5 @@
     "old_price": "298",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bekon-iz-svininy-dlya-zharki-115074/"
-  },
-  "117119": {
-    "name": "Шашлычки куриные в беконе с печеными овощами и сырным соусом",
-    "price": "426",
-    "old_price": "710",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shashlychki-kurinye-v-bekone-s-pechenymi-ovoshchami-i-syrnym-sousom-117119/"
   }
 }
