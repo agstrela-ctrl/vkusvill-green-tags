@@ -34,19 +34,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-roll-seld-pod-shuboy-68412/"
   },
-  "107823": {
-    "name": "Брецель на сливочном масле с кунжутом",
-    "price": "91",
-    "old_price": "152",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bretsel-na-slivochnom-masle-s-kunzhutom-107823/"
-  },
   "20751": {
     "name": "Стейк Рибай из говядины",
     "price": "508",
     "old_price": "846",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/steyk-ribay-iz-govyadiny-20751/"
+  },
+  "107823": {
+    "name": "Брецель на сливочном масле с кунжутом",
+    "price": "91",
+    "old_price": "152",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bretsel-na-slivochnom-masle-s-kunzhutom-107823/"
   },
   "23073": {
     "name": "Салат Кобб с имбирным соусом",
