@@ -1,18 +1,4 @@
 {
-  "115477": {
-    "name": "Батон без добавления сахара нарезанный, половинка",
-    "price": "35",
-    "old_price": "58",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/baton-bez-dobavleniya-sakhara-narezannyy-115477/"
-  },
-  "127147": {
-    "name": "Булочки солодовые, 2 шт",
-    "price": "53",
-    "old_price": "88",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bulochki-solodovye-127147/"
-  },
   "109601": {
     "name": "Конвертики с курицей, шпинатом и сыром",
     "price": "183",
@@ -27,12 +13,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
   },
-  "69649": {
-    "name": "Оладьи печеночные, 300 г",
-    "price": "282",
-    "old_price": "470",
+  "126728": {
+    "name": "Запеканка творожная \"Тирамису\"",
+    "price": "125",
+    "old_price": "208",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/oladi-pechenochnye-69649/"
+    "link": "https://vkusvill.ru/goods/zapekanka-tvorozhnaya-tiramisu-126728/"
   },
   "81642": {
     "name": "Тостовый круассан с курицей и соусом цезарь, кафе",
@@ -41,12 +27,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tostovyy-kruassan-s-kuritsey-i-sousom-tsezar-81642/"
   },
-  "65170": {
-    "name": "Мойва жареная, 200 г",
-    "price": "214",
-    "old_price": "356",
+  "26904": {
+    "name": "Сэндвич с форелью.",
+    "price": "180",
+    "old_price": "300",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/moyva-zharenaya-65170/"
+    "link": "https://vkusvill.ru/goods/sendvich-s-forelyu-26904/"
+  },
+  "127332": {
+    "name": "Сырники из творога классические",
+    "price": "125",
+    "old_price": "208",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/syrniki-iz-tvoroga-klassicheskie-127332/"
   },
   "86212": {
     "name": "Печенье овсяное с шоколадом, безглютеновое",
@@ -55,12 +48,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pechene-ovsyanoe-s-shokoladom-86212/"
   },
-  "115752": {
-    "name": "Кольцо песочное с вареной сгущенкой и арахисом",
-    "price": "80",
-    "old_price": "133",
+  "125081": {
+    "name": "Крокеты по-французски с грибами и творожным сыром",
+    "price": "279",
+    "old_price": "465",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/koltso-pesochnoe-s-varenoy-sgushchenkoy-i-arakhisom-115752/"
+    "link": "https://vkusvill.ru/goods/krokety-po-frantsuzski-s-gribami-i-tvorozhnym-syrom-125081/"
   },
   "123818": {
     "name": "Крем-суп сырный в бутылке",
@@ -69,13 +62,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/krem-sup-syrnyy-v-butylke-123818/"
   },
-  "125448": {
-    "name": "Хлеб “Медово-солодовый”, на закваске",
-    "price": "64",
-    "old_price": "107",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-medovo-solodovyy-125448/"
-  },
   "25023": {
     "name": "Блинчики \"Цезарь\"",
     "price": "154",
@@ -83,12 +69,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/blinchiki-tsezar-25023/"
   },
-  "124790": {
-    "name": "Безе \"Клубника-лайм\" с мятой",
-    "price": "95",
-    "old_price": "158",
+  "69753": {
+    "name": "Шаурма грузинская",
+    "price": "204",
+    "old_price": "340",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/beze-klubnika-laym-s-myatoy-124790/"
+    "link": "https://vkusvill.ru/goods/shaurma-gruzinskaya-69753/"
   },
   "125188": {
     "name": "Рулька \"Калининградская\" с квашеной капустой и брусникой",
