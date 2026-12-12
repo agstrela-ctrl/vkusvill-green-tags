@@ -20,12 +20,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
   },
-  "90938": {
-    "name": "Фарфалле с креветками под сливочным соусом",
-    "price": "260",
-    "old_price": "434",
+  "86212": {
+    "name": "Печенье овсяное с шоколадом, безглютеновое",
+    "price": "194",
+    "old_price": "324",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/farfalle-s-krevetkami-pod-slivochnym-sousom-90938/"
+    "link": "https://vkusvill.ru/goods/pechene-ovsyanoe-s-shokoladom-86212/"
+  },
+  "115752": {
+    "name": "Кольцо песочное с вареной сгущенкой и арахисом",
+    "price": "80",
+    "old_price": "133",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/koltso-pesochnoe-s-varenoy-sgushchenkoy-i-arakhisom-115752/"
+  },
+  "124790": {
+    "name": "Безе \"Клубника-лайм\" с мятой",
+    "price": "95",
+    "old_price": "158",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/beze-klubnika-laym-s-myatoy-124790/"
   },
   "125188": {
     "name": "Рулька \"Калининградская\" с квашеной капустой и брусникой",
