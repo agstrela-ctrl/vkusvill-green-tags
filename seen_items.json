@@ -1,9 +1,30 @@
 {
-  "29357": {
-    "name": "Котлеты \"Мамины\" (жареные), зам.",
-    "price": "297",
-    "old_price": "495",
+  "62809": {
+    "name": "Фарш из говядины \"по стандарту ВкусВилл\", 360 г",
+    "price": "230",
+    "old_price": "383",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-maminy-zharenye-29357/"
+    "link": "https://vkusvill.ru/goods/farsh-iz-govyadiny-po-standartu-vkusvill-62809/"
+  },
+  "81642": {
+    "name": "Тостовый круассан с курицей и соусом цезарь, кафе",
+    "price": "161",
+    "old_price": "268",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tostovyy-kruassan-s-kuritsey-i-sousom-tsezar-81642/"
+  },
+  "19844": {
+    "name": "Сливки питьевые 10% порционные",
+    "price": "51",
+    "old_price": "85",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/slivki-pitevye-10-portsionnye-19844/"
+  },
+  "34100": {
+    "name": "Грудка цыплят-бройлеров",
+    "price": "342",
+    "old_price": "570",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/grudka-tsyplyat-broylerov-34100/"
   }
 }
