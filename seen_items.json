@@ -1,11 +1,4 @@
 {
-  "70323": {
-    "name": "Форель малосоленая ломтики с укропом, 100 г",
-    "price": "218",
-    "old_price": "363",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/forel-malosolenaya-lomtiki-s-ukropom-70323/"
-  },
   "115477": {
     "name": "Батон без добавления сахара нарезанный, половинка",
     "price": "35",
@@ -19,20 +12,6 @@
     "old_price": "400",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kombo-nabor-kotleta-kurinaya-s-kartofelnym-pyure-i-salat-vitaminnyy-s-limonnoy-zapravkoy-105270/"
-  },
-  "79208": {
-    "name": "Салат из свеклы с черносливом и грецкими орехами",
-    "price": "106",
-    "old_price": "176",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-iz-svekly-s-chernoslivom-i-gretskimi-orekhami-79208/"
-  },
-  "36801": {
-    "name": "Биточки курин. с цукини с пюре из батата",
-    "price": "170",
-    "old_price": "283",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bitochki-kurin-s-tsukini-s-pyure-iz-batata-36801/"
   },
   "89186": {
     "name": "Хлеб \"На кефире с сывороткой\", нарезка",
@@ -111,13 +90,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
   },
-  "74054": {
-    "name": "Соте из индейки",
-    "price": "198",
-    "old_price": "330",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sote-iz-indeyki-74054/"
-  },
   "21626": {
     "name": "Фарш из цыпленка-бройлера \"Премиум\"",
     "price": "216",
@@ -138,13 +110,6 @@
     "old_price": "298",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-roll-s-kuritsey-teriyaki-93909/"
-  },
-  "110403": {
-    "name": "Вкусмаффин с ветчиной, сыром и яйцом",
-    "price": "144",
-    "old_price": "240",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/vkusmaffin-s-vetchinoy-110403/"
   },
   "83302": {
     "name": "Суп по-деревенски с курицей",
@@ -181,26 +146,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bretsel-na-slivochnom-masle-s-kunzhutom-107823/"
   },
-  "123819": {
-    "name": "Крем-суп тыквенный в бутылке",
-    "price": "131",
-    "old_price": "218",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krem-sup-tykvennyy-v-butylke-123819/"
-  },
   "20751": {
     "name": "Стейк Рибай из говядины",
     "price": "508",
     "old_price": "846",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/steyk-ribay-iz-govyadiny-20751/"
-  },
-  "112189": {
-    "name": "Шоколад молочный Аленка 75 г",
-    "price": "93",
-    "old_price": "155",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shokolad-molochnyy-alenka-75-g-112189/"
   },
   "102738": {
     "name": "Пирог блинный с курицей и грибами",
@@ -215,13 +166,6 @@
     "old_price": "640",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/krylo-indeyki-v-marinade-s-limonom-i-pertsem-122034/"
-  },
-  "120570": {
-    "name": "Бедро бескостное цыпленка-бройлера в грибном маринаде",
-    "price": "405",
-    "old_price": "675",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bedro-beskostnoe-tsyplenka-broylera-v-gribnom-marinade-120570/"
   },
   "23073": {
     "name": "Салат Кобб с имбирным соусом",
@@ -251,13 +195,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/semga-steyk-okhl-63583/"
   },
-  "125444": {
-    "name": "Салат винегрет с маринованными лисичками",
-    "price": "123",
-    "old_price": "205",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-vinegret-s-marinovannymi-lisichkami-125444/"
-  },
   "90938": {
     "name": "Фарфалле с креветками под сливочным соусом",
     "price": "260",
@@ -272,26 +209,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/farsh-iz-file-tsyplenka-broylera-na-zernovom-otkorme-117805/"
   },
-  "78933": {
-    "name": "Котлетки из грудки цыпленка-бройлера с маслом",
-    "price": "301",
-    "old_price": "502",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotletki-iz-grudki-tsyplenka-broylera-s-maslom-78933/"
-  },
   "125188": {
     "name": "Рулька \"Калининградская\" с квашеной капустой и брусникой",
     "price": "407",
     "old_price": "678",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/rulka-kaliningradskaya-s-kvashenoy-kapustoy-i-brusnikoy-125188/"
-  },
-  "125801": {
-    "name": "Сырок глазированный Советские традиции с карамелью 26% 45г",
-    "price": "39",
-    "old_price": "65",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/syrok-glazirovannyy-sovetskie-traditsii-s-karamelyu-26-45g-125801/"
   },
   "125731": {
     "name": "Шаурма с курицей \"Два сыра\"",
