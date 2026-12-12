@@ -13,13 +13,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/makarony-s-tushyenoy-govyadinoy-106904/"
   },
-  "78288": {
-    "name": "Каша пшенно-рисовая на молоке, 270 г",
-    "price": "120",
-    "old_price": "200",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kasha-pshenno-risovaya-na-moloke-78288/"
-  },
   "109601": {
     "name": "Конвертики с курицей, шпинатом и сыром",
     "price": "183",
@@ -48,33 +41,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
   },
-  "62809": {
-    "name": "Фарш из говядины \"по стандарту ВкусВилл\", 360 г",
-    "price": "230",
-    "old_price": "383",
+  "124699": {
+    "name": "Мармелад желейный \"С киви\", ВЕС",
+    "price": "840",
+    "old_price": "1400",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/farsh-iz-govyadiny-po-standartu-vkusvill-62809/"
-  },
-  "21626": {
-    "name": "Фарш из цыпленка-бройлера \"Премиум\"",
-    "price": "216",
-    "old_price": "360",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/farsh-iz-tsyplenka-broylera-premium-21626/"
-  },
-  "125081": {
-    "name": "Крокеты по-французски с грибами и творожным сыром",
-    "price": "279",
-    "old_price": "465",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krokety-po-frantsuzski-s-gribami-i-tvorozhnym-syrom-125081/"
-  },
-  "94218": {
-    "name": "Зефир кокосовый в молочном шоколаде, ВЕС",
-    "price": "1251",
-    "old_price": "2085",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zefir-kokosovyy-v-molochnom-shokolade-94218/"
+    "link": "https://vkusvill.ru/goods/marmelad-zheleynyy-s-kivi-124699/"
   },
   "125188": {
     "name": "Рулька \"Калининградская\" с квашеной капустой и брусникой",
@@ -83,11 +55,11 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/rulka-kaliningradskaya-s-kvashenoy-kapustoy-i-brusnikoy-125188/"
   },
-  "124699": {
-    "name": "Мармелад желейный \"С киви\", ВЕС",
-    "price": "840",
-    "old_price": "1400",
+  "94218": {
+    "name": "Зефир кокосовый в молочном шоколаде, ВЕС",
+    "price": "1251",
+    "old_price": "2085",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/marmelad-zheleynyy-s-kivi-124699/"
+    "link": "https://vkusvill.ru/goods/zefir-kokosovyy-v-molochnom-shokolade-94218/"
   }
 }
