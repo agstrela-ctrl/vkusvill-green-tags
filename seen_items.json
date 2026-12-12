@@ -1,51 +1,9 @@
 {
-  "106904": {
-    "name": "Макароны с тушёной говядиной",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/makarony-s-tushyenoy-govyadinoy-106904/"
-  },
-  "109601": {
-    "name": "Конвертики с курицей, шпинатом и сыром",
-    "price": "183",
-    "old_price": "305",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/konvertiki-s-kuritsey-109601/"
-  },
-  "128477": {
-    "name": "Блины со сметаной",
-    "price": "113",
-    "old_price": "188",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-so-smetanoy-128477/"
-  },
-  "74272": {
-    "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
-    "price": "77",
-    "old_price": "128",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
-  },
-  "124699": {
-    "name": "Мармелад желейный \"С киви\", ВЕС",
-    "price": "840",
-    "old_price": "1400",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/marmelad-zheleynyy-s-kivi-124699/"
-  },
   "125188": {
     "name": "Рулька \"Калининградская\" с квашеной капустой и брусникой",
     "price": "407",
     "old_price": "678",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/rulka-kaliningradskaya-s-kvashenoy-kapustoy-i-brusnikoy-125188/"
-  },
-  "94218": {
-    "name": "Зефир кокосовый в молочном шоколаде, ВЕС",
-    "price": "1251",
-    "old_price": "2085",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zefir-kokosovyy-v-molochnom-shokolade-94218/"
   }
 }
