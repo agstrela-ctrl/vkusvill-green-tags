@@ -1,11 +1,4 @@
 {
-  "19363": {
-    "name": "Салат \"Цезарь\"",
-    "price": "205",
-    "old_price": "342",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-tsezar-19363/"
-  },
   "106904": {
     "name": "Макароны с тушёной говядиной",
     "price": "174",
@@ -19,13 +12,6 @@
     "old_price": "305",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/konvertiki-s-kuritsey-109601/"
-  },
-  "65549": {
-    "name": "Семга слабосоленая ломтики, 100 г",
-    "price": "288",
-    "old_price": "480",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/semga-slabosolenaya-lomtiki-65549/"
   },
   "128477": {
     "name": "Блины со сметаной",
