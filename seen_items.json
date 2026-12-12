@@ -1,4 +1,25 @@
 {
+  "60022": {
+    "name": "Чиабатта ржаная с индейкой и соусом песто, кафе",
+    "price": "173",
+    "old_price": "288",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/chiabatta-rzhanaya-s-indeykoy-i-sousom-pesto-60022/"
+  },
+  "53885": {
+    "name": "Пирожное \"Корзиночки с белковым кремом\", 2 шт.",
+    "price": "89",
+    "old_price": "148",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pirozhnoe-korzinochki-s-belkovym-kremom-53885/"
+  },
+  "114789": {
+    "name": "Икра кижуча из охлажденного сырья соленая ст/б охл., 100 г",
+    "price": "2040",
+    "old_price": "3400",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ikra-kizhucha-iz-okhlazhdennogo-syrya-solenaya-st-b-okhl-114789/"
+  },
   "125188": {
     "name": "Рулька \"Калининградская\" с квашеной капустой и брусникой",
     "price": "407",
