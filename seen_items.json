@@ -1,45 +1,10 @@
 {
-  "127122": {
-    "name": "Фрикасе с курицей, зам",
-    "price": "178",
-    "old_price": "296",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/frikase-s-kuritsey-127122/"
-  },
-  "127054": {
-    "name": "Соус по - итальянски с курицей, зам.",
-    "price": "171",
-    "old_price": "285",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sous-po-italyanski-s-kuritsey-127054/"
-  },
-  "126838": {
-    "name": "Соус ягодный, зам.",
-    "price": "99",
-    "old_price": "165",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sous-yagodnyy-126838/"
-  },
   "126677": {
     "name": "Соус по-мексикански с говядиной, зам.",
     "price": "153",
     "old_price": "255",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sous-po-meksikanski-s-govyadinoy-126677/"
-  },
-  "126666": {
-    "name": "Котлета куриная паровая, зам.",
-    "price": "128",
-    "old_price": "213",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-parovaya-126666/"
-  },
-  "126668": {
-    "name": "Тефтели домашние из говядины и свинины, зам.",
-    "price": "158",
-    "old_price": "263",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tefteli-domashnie-iz-govyadiny-i-svininy-126668/"
   },
   "126721": {
     "name": "Котлета куриная для бургера, зам.",
@@ -48,11 +13,18 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-kurinaya-dlya-burgera-126721/"
   },
-  "127422": {
-    "name": "Соус томатный, зам.",
-    "price": "85",
-    "old_price": "142",
+  "29450": {
+    "name": "Яблоко Медовый хруст",
+    "price": "135",
+    "old_price": "225",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/sous-tomatnyy-127422/"
+    "link": "https://vkusvill.ru/goods/yabloko-medovyy-khrust-29450/"
+  },
+  "126666": {
+    "name": "Котлета куриная паровая, зам.",
+    "price": "128",
+    "old_price": "213",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-parovaya-126666/"
   }
 }
