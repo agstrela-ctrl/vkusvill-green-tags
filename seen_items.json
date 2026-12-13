@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sous-po-meksikanski-s-govyadinoy-126677/"
   },
-  "126721": {
-    "name": "Котлета куриная для бургера, зам.",
-    "price": "114",
-    "old_price": "190",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-dlya-burgera-126721/"
-  },
   "29450": {
     "name": "Яблоко Медовый хруст",
     "price": "135",
@@ -26,5 +19,12 @@
     "old_price": "213",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-kurinaya-parovaya-126666/"
+  },
+  "126721": {
+    "name": "Котлета куриная для бургера, зам.",
+    "price": "114",
+    "old_price": "190",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-dlya-burgera-126721/"
   }
 }
