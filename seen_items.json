@@ -6,6 +6,27 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/frikase-s-kuritsey-127122/"
   },
+  "126668": {
+    "name": "Тефтели домашние из говядины и свинины, зам.",
+    "price": "158",
+    "old_price": "263",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tefteli-domashnie-iz-govyadiny-i-svininy-126668/"
+  },
+  "127054": {
+    "name": "Соус по - итальянски с курицей, зам.",
+    "price": "171",
+    "old_price": "285",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sous-po-italyanski-s-kuritsey-127054/"
+  },
+  "126838": {
+    "name": "Соус ягодный, зам.",
+    "price": "99",
+    "old_price": "165",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sous-yagodnyy-126838/"
+  },
   "126677": {
     "name": "Соус по-мексикански с говядиной, зам.",
     "price": "153",
@@ -27,18 +48,11 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-kurinaya-dlya-burgera-126721/"
   },
-  "127054": {
-    "name": "Соус по - итальянски с курицей, зам.",
-    "price": "171",
-    "old_price": "285",
+  "127422": {
+    "name": "Соус томатный, зам.",
+    "price": "85",
+    "old_price": "142",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/sous-po-italyanski-s-kuritsey-127054/"
-  },
-  "126838": {
-    "name": "Соус ягодный, зам.",
-    "price": "99",
-    "old_price": "165",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sous-yagodnyy-126838/"
+    "link": "https://vkusvill.ru/goods/sous-tomatnyy-127422/"
   }
 }
