@@ -48,13 +48,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ovoshchnoy-miks-vitaminnoe-trio-105788/"
   },
-  "22664": {
-    "name": "Сэндвич ролл с горбушей и яйцом",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-s-gorbushey-i-yaytsom-22664/"
-  },
   "24293": {
     "name": "Фрикадельки мини из телятины",
     "price": "299",
@@ -83,20 +76,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-gribnym-zhyulenom-i-parmezanom-127274/"
   },
-  "126591": {
-    "name": "Сэндвич-ролл по-итальянски с колбасой \"Фелино\" и моцареллой",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-po-italyanski-s-kolbasoy-felino-i-motsarelloy-126591/"
-  },
-  "55261": {
-    "name": "Утенок в ягодном соусе",
-    "price": "465",
-    "old_price": "775",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/utenok-v-yagodnom-souse-55261/"
-  },
   "119016": {
     "name": "Микс из капусты краснокочанной, капусты белокочанной и моркови, нарезка",
     "price": "66",
@@ -110,13 +89,6 @@
     "old_price": "272",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/file-maloe-tsyplenka-broylera-v-khrustyashchikh-khlopyakh-101935/"
-  },
-  "125684": {
-    "name": "Азу из молодого барашка",
-    "price": "577",
-    "old_price": "962",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/azu-iz-molodogo-barashka-125684/"
   },
   "126281": {
     "name": "Салат руккола с креветкой, 450 г",
@@ -153,13 +125,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
   },
-  "15433": {
-    "name": "Молоко 2,5% в бутылке, 450 мл",
-    "price": "49",
-    "old_price": "82",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/moloko-2-15433/"
-  },
   "113057": {
     "name": "Дыня резаная полукольца, 300 г",
     "price": "293",
@@ -173,13 +138,6 @@
     "old_price": "326",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kuritsa-teriyaki-s-risom-po-singapurski-22639/"
-  },
-  "80788": {
-    "name": "Йогурт питьевой с бананом 3%",
-    "price": "56",
-    "old_price": "94",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yogurt-pitevoy-s-bananom-3-80788/"
   },
   "67710": {
     "name": "Напиток кисломолочный Exponenta High-pro Соленая карамель 250 г",
