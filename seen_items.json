@@ -48,13 +48,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kombo-nabor-kotleta-kurinaya-s-kartofelnym-pyure-i-salat-vitaminnyy-s-limonnoy-zapravkoy-105270/"
   },
-  "24951": {
-    "name": "Бескостное мясо бедра цыплят-бройлеров Халяль",
-    "price": "478",
-    "old_price": "796",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/beskostnoe-myaso-bedra-tsyplyat-broylerov-khalyal-24951/"
-  },
   "22459": {
     "name": "Хлебцы \"Зерновые\"",
     "price": "89",
@@ -103,13 +96,6 @@
     "old_price": "298",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-roll-po-italyanski-s-kolbasoy-felino-i-motsarelloy-126591/"
-  },
-  "102214": {
-    "name": "Бедро цыпленка-бройлера Халяль",
-    "price": "325",
-    "old_price": "542",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bedro-tsyplenka-broylera-khalyal-102214/"
   },
   "119016": {
     "name": "Микс из капусты краснокочанной, капусты белокочанной и моркови, нарезка",
@@ -160,13 +146,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-gribnym-zhyulenom-i-parmezanom-127274/"
   },
-  "127143": {
-    "name": "Круассан миндальный с яблоком и корицей",
-    "price": "135",
-    "old_price": "225",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kruassan-mindalnyy-s-yablokom-i-koritsey-127143/"
-  },
   "101935": {
     "name": "Филе малое цыпленка-бройлера в хрустящих хлопьях",
     "price": "163",
@@ -180,20 +159,6 @@
     "old_price": "962",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/azu-iz-molodogo-barashka-125684/"
-  },
-  "33452": {
-    "name": "Конфеты \"Сливочная помадка\"",
-    "price": "180",
-    "old_price": "300",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/konfety-slivochnaya-pomadka-33452/"
-  },
-  "18920": {
-    "name": "Омуль подкопченный ломтики, 100 г",
-    "price": "237",
-    "old_price": "395",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/omul-podkopchennyy-lomtiki-18920/"
   },
   "126281": {
     "name": "Салат руккола с креветкой, 450 г",
@@ -257,13 +222,6 @@
     "old_price": "488",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/dynya-rezanaya-polukoltsa-113057/"
-  },
-  "125027": {
-    "name": "Сэндвич ролл с уткой по-пекински и соусом Хойсин",
-    "price": "185",
-    "old_price": "308",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-s-utkoy-po-pekinski-i-sousom-khoysin-125027/"
   },
   "125214": {
     "name": "Сэндвич ролл \"Греческий\"",
