@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-vitaminnyy-s-limonnoy-zapravkoy-34835/"
   },
-  "67492": {
-    "name": "Рис с куриной бризолью",
-    "price": "192",
-    "old_price": "320",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ris-s-kurinoy-brizolyu-67492/"
-  },
   "95582": {
     "name": "Мини-чиабатта с куриной ветчиной, омлетом и сыром (2 шт)",
     "price": "180",
@@ -20,19 +13,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/mini-chiabatta-s-kurinoy-vetchinoy-95582/"
   },
+  "67492": {
+    "name": "Рис с куриной бризолью",
+    "price": "192",
+    "old_price": "320",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ris-s-kurinoy-brizolyu-67492/"
+  },
   "114976": {
     "name": "Сырники классические жареные",
     "price": "185",
     "old_price": "308",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/syrniki-klassicheskie-zharenye-114976/"
-  },
-  "22664": {
-    "name": "Сэндвич ролл с горбушей и яйцом",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-s-gorbushey-i-yaytsom-22664/"
   },
   "22459": {
     "name": "Хлебцы \"Зерновые\"",
@@ -48,6 +41,20 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
   },
+  "105788": {
+    "name": "Овощной микс \"Витаминное трио\", 250 г",
+    "price": "77",
+    "old_price": "128",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ovoshchnoy-miks-vitaminnoe-trio-105788/"
+  },
+  "22664": {
+    "name": "Сэндвич ролл с горбушей и яйцом",
+    "price": "161",
+    "old_price": "268",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sendvich-roll-s-gorbushey-i-yaytsom-22664/"
+  },
   "24293": {
     "name": "Фрикадельки мини из телятины",
     "price": "299",
@@ -62,19 +69,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-vitaminnyy-s-limonnoy-zapravkoy-65409/"
   },
-  "105788": {
-    "name": "Овощной микс \"Витаминное трио\", 250 г",
-    "price": "77",
-    "old_price": "128",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ovoshchnoy-miks-vitaminnoe-trio-105788/"
-  },
   "123169": {
     "name": "Кнели из мяса цыплёнка-бройлера с овощами",
     "price": "173",
     "old_price": "288",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kneli-iz-myasa-tsyplyenka-broylera-s-ovoshchami-123169/"
+  },
+  "127274": {
+    "name": "Профитроли открытые с грибным жюльеном и пармезаном",
+    "price": "461",
+    "old_price": "768",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-gribnym-zhyulenom-i-parmezanom-127274/"
   },
   "126591": {
     "name": "Сэндвич-ролл по-итальянски с колбасой \"Фелино\" и моцареллой",
@@ -83,13 +90,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-roll-po-italyanski-s-kolbasoy-felino-i-motsarelloy-126591/"
   },
-  "119016": {
-    "name": "Микс из капусты краснокочанной, капусты белокочанной и моркови, нарезка",
-    "price": "66",
-    "old_price": "110",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-krasnokochannoy-119016/"
-  },
   "55261": {
     "name": "Утенок в ягодном соусе",
     "price": "465",
@@ -97,12 +97,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/utenok-v-yagodnom-souse-55261/"
   },
-  "127274": {
-    "name": "Профитроли открытые с грибным жюльеном и пармезаном",
-    "price": "461",
-    "old_price": "768",
+  "119016": {
+    "name": "Микс из капусты краснокочанной, капусты белокочанной и моркови, нарезка",
+    "price": "66",
+    "old_price": "110",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-gribnym-zhyulenom-i-parmezanom-127274/"
+    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-krasnokochannoy-119016/"
   },
   "101935": {
     "name": "Филе малое цыпленка-бройлера в хрустящих хлопьях",
@@ -132,6 +132,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grechka-otvarnaya-s-ovoshchami-61751/"
   },
+  "125214": {
+    "name": "Сэндвич ролл \"Греческий\"",
+    "price": "160",
+    "old_price": "267",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sendvich-roll-grecheskiy-125214/"
+  },
   "68412": {
     "name": "Сэндвич ролл \"Сельдь под шубой\"",
     "price": "179",
@@ -145,13 +152,6 @@
     "old_price": "265",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
-  },
-  "22639": {
-    "name": "Курица \"Терияки\" с рисом по-сингапурски",
-    "price": "196",
-    "old_price": "326",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kuritsa-teriyaki-s-risom-po-singapurski-22639/"
   },
   "15433": {
     "name": "Молоко 2,5% в бутылке, 450 мл",
@@ -167,12 +167,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/dynya-rezanaya-polukoltsa-113057/"
   },
-  "125214": {
-    "name": "Сэндвич ролл \"Греческий\"",
-    "price": "160",
-    "old_price": "267",
+  "22639": {
+    "name": "Курица \"Терияки\" с рисом по-сингапурски",
+    "price": "196",
+    "old_price": "326",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-grecheskiy-125214/"
+    "link": "https://vkusvill.ru/goods/kuritsa-teriyaki-s-risom-po-singapurski-22639/"
   },
   "80788": {
     "name": "Йогурт питьевой с бананом 3%",
