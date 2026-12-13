@@ -1,86 +1,44 @@
 {
-  "34835": {
-    "name": "Салат \"Витаминный\" с лимонной заправкой",
-    "price": "126",
-    "old_price": "210",
+  "127122": {
+    "name": "Фрикасе с курицей, зам",
+    "price": "178",
+    "old_price": "296",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-vitaminnyy-s-limonnoy-zapravkoy-34835/"
+    "link": "https://vkusvill.ru/goods/frikase-s-kuritsey-127122/"
   },
-  "95582": {
-    "name": "Мини-чиабатта с куриной ветчиной, омлетом и сыром (2 шт)",
-    "price": "180",
-    "old_price": "300",
+  "126677": {
+    "name": "Соус по-мексикански с говядиной, зам.",
+    "price": "153",
+    "old_price": "255",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/mini-chiabatta-s-kurinoy-vetchinoy-95582/"
+    "link": "https://vkusvill.ru/goods/sous-po-meksikanski-s-govyadinoy-126677/"
   },
-  "24934": {
-    "name": "Ряженка детская 3,2%",
-    "price": "38",
-    "old_price": "64",
-    "discount": "41",
-    "link": "https://vkusvill.ru/goods/ryazhenka-detskaya-3-24934/"
-  },
-  "127274": {
-    "name": "Профитроли открытые с грибным жюльеном и пармезаном",
-    "price": "461",
-    "old_price": "768",
+  "126666": {
+    "name": "Котлета куриная паровая, зам.",
+    "price": "128",
+    "old_price": "213",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-gribnym-zhyulenom-i-parmezanom-127274/"
+    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-parovaya-126666/"
   },
-  "98527": {
-    "name": "Овощи микс на пару",
-    "price": "138",
-    "old_price": "230",
+  "126721": {
+    "name": "Котлета куриная для бургера, зам.",
+    "price": "114",
+    "old_price": "190",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/ovoshchi-miks-na-paru-98527/"
+    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-dlya-burgera-126721/"
   },
-  "119016": {
-    "name": "Микс из капусты краснокочанной, капусты белокочанной и моркови, нарезка",
-    "price": "66",
-    "old_price": "110",
+  "127054": {
+    "name": "Соус по - итальянски с курицей, зам.",
+    "price": "171",
+    "old_price": "285",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-krasnokochannoy-119016/"
+    "link": "https://vkusvill.ru/goods/sous-po-italyanski-s-kuritsey-127054/"
   },
-  "63793": {
-    "name": "Печенье песочное \"Тающее удовольствие\"",
-    "price": "179",
-    "old_price": "298",
+  "126838": {
+    "name": "Соус ягодный, зам.",
+    "price": "99",
+    "old_price": "165",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/pechene-pesochnoe-tayushchee-udovolstvie-63793/"
-  },
-  "93909": {
-    "name": "Сэндвич ролл с курицей “Терияки”",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-s-kuritsey-teriyaki-93909/"
-  },
-  "126281": {
-    "name": "Салат руккола с креветкой, 450 г",
-    "price": "521",
-    "old_price": "868",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-rukkola-s-krevetkoy-126281/"
-  },
-  "61604": {
-    "name": "Блинчики с капустой и яйцом",
-    "price": "113",
-    "old_price": "188",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/blinchiki-s-kapustoy-i-yaytsom-61604/"
-  },
-  "125738": {
-    "name": "Пахлава с миндалем и апельсин. соком на аллюлозе",
-    "price": "176",
-    "old_price": "294",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pakhlava-s-mindalem-i-apelsin-sokom-na-allyuloze-125738/"
-  },
-  "67710": {
-    "name": "Напиток кисломолочный Exponenta High-pro Соленая карамель 250 г",
-    "price": "133",
-    "old_price": "222",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/napitok-kislomolochnyy-exponenta-high-pro-solenaya-karamel-250-g-67710/"
+    "link": "https://vkusvill.ru/goods/sous-yagodnyy-126838/"
   }
 }
