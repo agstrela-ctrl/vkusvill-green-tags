@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/frikase-s-kuritsey-127122/"
   },
-  "126668": {
-    "name": "Тефтели домашние из говядины и свинины, зам.",
-    "price": "158",
-    "old_price": "263",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tefteli-domashnie-iz-govyadiny-i-svininy-126668/"
-  },
   "127054": {
     "name": "Соус по - итальянски с курицей, зам.",
     "price": "171",
@@ -40,6 +33,13 @@
     "old_price": "213",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-kurinaya-parovaya-126666/"
+  },
+  "126668": {
+    "name": "Тефтели домашние из говядины и свинины, зам.",
+    "price": "158",
+    "old_price": "263",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tefteli-domashnie-iz-govyadiny-i-svininy-126668/"
   },
   "126721": {
     "name": "Котлета куриная для бургера, зам.",
