@@ -111,13 +111,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/utenok-v-yagodnom-souse-55261/"
   },
-  "100348": {
-    "name": "Каша овсяная на безлактозном молоке без добавления сахара",
-    "price": "108",
-    "old_price": "180",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kasha-ovsyanaya-na-bezlaktoznom-moloke-bez-dobavleniya-sakhara-100348/"
-  },
   "35710": {
     "name": "Набор: Салат Витаминный + Плов с курицей",
     "price": "242",
@@ -215,12 +208,5 @@
     "old_price": "222",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/napitok-kislomolochnyy-exponenta-high-pro-solenaya-karamel-250-g-67710/"
-  },
-  "83788": {
-    "name": "Форель малосоленая \"опаленная\" филе-кусок, 150 г",
-    "price": "310",
-    "old_price": "517",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/forel-malosolenaya-opalennaya-file-kusok-83788/"
   }
 }
