@@ -13,26 +13,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/mini-chiabatta-s-kurinoy-vetchinoy-95582/"
   },
-  "32931": {
-    "name": "Тартин пшенично-ржаной, половинка",
-    "price": "50",
-    "old_price": "84",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tartin-pshenichno-rzhanoy-32931/"
-  },
   "24934": {
     "name": "Ряженка детская 3,2%",
     "price": "38",
     "old_price": "64",
     "discount": "41",
     "link": "https://vkusvill.ru/goods/ryazhenka-detskaya-3-24934/"
-  },
-  "44309": {
-    "name": "Капуста белокочанная резаная \"Свежая капуста\"",
-    "price": "75",
-    "old_price": "125",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
   },
   "127274": {
     "name": "Профитроли открытые с грибным жюльеном и пармезаном",
@@ -55,6 +41,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-iz-kapusty-krasnokochannoy-119016/"
   },
+  "63793": {
+    "name": "Печенье песочное \"Тающее удовольствие\"",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pechene-pesochnoe-tayushchee-udovolstvie-63793/"
+  },
   "93909": {
     "name": "Сэндвич ролл с курицей “Терияки”",
     "price": "179",
@@ -75,6 +68,13 @@
     "old_price": "188",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/blinchiki-s-kapustoy-i-yaytsom-61604/"
+  },
+  "125738": {
+    "name": "Пахлава с миндалем и апельсин. соком на аллюлозе",
+    "price": "176",
+    "old_price": "294",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pakhlava-s-mindalem-i-apelsin-sokom-na-allyuloze-125738/"
   },
   "67710": {
     "name": "Напиток кисломолочный Exponenta High-pro Соленая карамель 250 г",
