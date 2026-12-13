@@ -111,13 +111,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/utenok-v-yagodnom-souse-55261/"
   },
-  "67171": {
-    "name": "Крыло цыпленка-бройлера, плечевая часть, 750 г",
-    "price": "235",
-    "old_price": "392",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krylo-tsyplenka-broylera-67171/"
-  },
   "100348": {
     "name": "Каша овсяная на безлактозном молоке без добавления сахара",
     "price": "108",
@@ -174,13 +167,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grechka-otvarnaya-s-ovoshchami-61751/"
   },
-  "84664": {
-    "name": "Торт \"Наполеон\" 740г",
-    "price": "692",
-    "old_price": "1153",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-napoleon-740g-84664/"
-  },
   "68412": {
     "name": "Сэндвич ролл \"Сельдь под шубой\"",
     "price": "179",
@@ -230,13 +216,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-roll-grecheskiy-125214/"
   },
-  "126028": {
-    "name": "Биойогурт питьевой ПРОБИОТИК + \"Малина\" на сиропе топинамбура, 1,5%",
-    "price": "68",
-    "old_price": "114",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bioyogurt-pitevoy-probiotik-malina-na-sirope-topinambura-126028/"
-  },
   "80788": {
     "name": "Йогурт питьевой с бананом 3%",
     "price": "56",
@@ -250,20 +229,6 @@
     "old_price": "222",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/napitok-kislomolochnyy-exponenta-high-pro-solenaya-karamel-250-g-67710/"
-  },
-  "124802": {
-    "name": "Лодочка \"Сытная\" с сыром",
-    "price": "143",
-    "old_price": "238",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lodochka-sytnaya-s-syrom-124802/"
-  },
-  "95691": {
-    "name": "Филе грудки утенка",
-    "price": "761",
-    "old_price": "1269",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-grudki-utenka-95691/"
   },
   "83788": {
     "name": "Форель малосоленая \"опаленная\" филе-кусок, 150 г",
