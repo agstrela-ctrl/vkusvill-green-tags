@@ -6,26 +6,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-belye-nochi-s-syrnym-kremom-82232/"
   },
-  "25053": {
-    "name": "Лаваш \"Армянский\", 160 г",
-    "price": "43",
-    "old_price": "72",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lavash-armyanskiy-25053/"
-  },
-  "126281": {
-    "name": "Салат руккола с креветкой, 450 г",
-    "price": "521",
-    "old_price": "868",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-rukkola-s-krevetkoy-126281/"
-  },
   "121599": {
     "name": "Булочки для хот-дога, 3 шт",
     "price": "58",
     "old_price": "96",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bulochki-dlya-khot-doga-121599/"
+  },
+  "92691": {
+    "name": "Молоки сельди в масле с маринованным луком, 200 г",
+    "price": "87",
+    "old_price": "145",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/moloki-seldi-v-masle-s-marinovannym-lukom-92691/"
   },
   "120802": {
     "name": "Яйца отварные, 2 шт",
