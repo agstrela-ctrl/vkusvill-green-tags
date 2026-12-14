@@ -1,11 +1,4 @@
 {
-  "19417": {
-    "name": "Вырезка из свинины",
-    "price": "484",
-    "old_price": "807",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/vyrezka-iz-svininy-19417/"
-  },
   "63575": {
     "name": "Форель филе-кусок на коже охл., 350 г",
     "price": "594",
@@ -41,6 +34,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bedryshki-tabaka-tsyplyat-broylerov-96885/"
   },
+  "69824": {
+    "name": "Скумбрия холодного копчения кусочки (отборные), 250 г",
+    "price": "306",
+    "old_price": "510",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/skumbriya-kholodnogo-kopcheniya-kusochki-otbornye-69824/"
+  },
   "63899": {
     "name": "Котлеты из свинины и говядины, 300 г",
     "price": "282",
@@ -55,19 +55,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/assorti-iz-indeyki-118988/"
   },
-  "69824": {
-    "name": "Скумбрия холодного копчения кусочки (отборные), 250 г",
-    "price": "306",
-    "old_price": "510",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/skumbriya-kholodnogo-kopcheniya-kusochki-otbornye-69824/"
-  },
   "103988": {
     "name": "Кета холодного копчения ломтики, 100 г",
     "price": "214",
     "old_price": "357",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/keta-kholodnogo-kopcheniya-lomtiki-103988/"
+  },
+  "67834": {
+    "name": "Кнели куриные с тыквой и картофельным пюре",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kneli-kurinye-s-tykvoy-i-kartofelnym-pyure-67834/"
   },
   "126773": {
     "name": "Ряженка \"Клюква\", 280 г",
@@ -96,12 +96,5 @@
     "old_price": "337",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/file-kurinoy-grudki-po-indiyski-116924/"
-  },
-  "67834": {
-    "name": "Кнели куриные с тыквой и картофельным пюре",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kneli-kurinye-s-tykvoy-i-kartofelnym-pyure-67834/"
   }
 }
