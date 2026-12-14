@@ -1,9 +1,30 @@
 {
+  "64567": {
+    "name": "Полутушка цыпленка-бройлера на зерновом откорме",
+    "price": "341",
+    "old_price": "568",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/polutushka-tsyplenka-broylera-na-zernovom-otkorme-64567/"
+  },
+  "127274": {
+    "name": "Профитроли открытые с грибным жюльеном и пармезаном",
+    "price": "438",
+    "old_price": "730",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-gribnym-zhyulenom-i-parmezanom-127274/"
+  },
   "78365": {
     "name": "Фарш говяжий Халяль",
     "price": "266",
     "old_price": "444",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/farsh-govyazhiy-khalyal-78365/"
+  },
+  "123819": {
+    "name": "Крем-суп тыквенный в бутылке",
+    "price": "131",
+    "old_price": "218",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/krem-sup-tykvennyy-v-butylke-123819/"
   }
 }
