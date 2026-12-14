@@ -1,17 +1,10 @@
 {
-  "58201": {
-    "name": "Кефир 1%, 290 г",
-    "price": "42",
-    "old_price": "70",
+  "82232": {
+    "name": "Торт \"Белые ночи\" с сырным кремом, 1,1 кг",
+    "price": "696",
+    "old_price": "1160",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kefir-1-58201/"
-  },
-  "86669": {
-    "name": "Корюшка жареная, 200 г",
-    "price": "286",
-    "old_price": "477",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/koryushka-zharenaya-86669/"
+    "link": "https://vkusvill.ru/goods/tort-belye-nochi-s-syrnym-kremom-82232/"
   },
   "127586": {
     "name": "Говядина для запекания в винном маринаде с клюквой",
@@ -20,12 +13,54 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/govyadina-dlya-zapekaniya-v-vinnom-marinade-s-klyukvoy-127586/"
   },
+  "81274": {
+    "name": "Шаурма классическая",
+    "price": "204",
+    "old_price": "340",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shaurma-klassicheskaya-81274/"
+  },
+  "121045": {
+    "name": "Трубочки с курицей и шпинатом, 4 шт",
+    "price": "220",
+    "old_price": "367",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/trubochki-s-kuritsey-i-shpinatom-121045/"
+  },
   "1045": {
     "name": "Биойогурт из козьего молока 3-4,5%",
     "price": "50",
     "old_price": "84",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bioyogurt-iz-kozego-moloka-3-4-1045/"
+  },
+  "86669": {
+    "name": "Корюшка жареная, 200 г",
+    "price": "286",
+    "old_price": "477",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/koryushka-zharenaya-86669/"
+  },
+  "115492": {
+    "name": "Говядина для запекания в ягодном маринаде",
+    "price": "1287",
+    "old_price": "2145",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/govyadina-dlya-zapekaniya-v-yagodnom-marinade-115492/"
+  },
+  "121599": {
+    "name": "Булочки для хот-дога, 3 шт",
+    "price": "58",
+    "old_price": "96",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bulochki-dlya-khot-doga-121599/"
+  },
+  "127332": {
+    "name": "Сырники из творога классические",
+    "price": "125",
+    "old_price": "208",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/syrniki-iz-tvoroga-klassicheskie-127332/"
   },
   "113775": {
     "name": "Мякоть ягненка без кости Халяль",
@@ -34,13 +69,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/myakot-yagnenka-bez-kosti-khalyal-113775/"
   },
-  "120802": {
-    "name": "Яйца отварные, 2 шт",
-    "price": "58",
-    "old_price": "96",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yaytsa-otvarnye-120802/"
-  },
   "118200": {
     "name": "Торт Город \"М\"",
     "price": "839",
@@ -48,11 +76,53 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-gorod-m-118200/"
   },
-  "93006": {
-    "name": "Кефир ЭкоНива 1% 1 л",
-    "price": "83",
-    "old_price": "139",
+  "126281": {
+    "name": "Салат руккола с креветкой, 450 г",
+    "price": "521",
+    "old_price": "868",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kefir-ekoniva-1-1-l-93006/"
+    "link": "https://vkusvill.ru/goods/salat-rukkola-s-krevetkoy-126281/"
+  },
+  "92691": {
+    "name": "Молоки сельди в масле с маринованным луком, 200 г",
+    "price": "87",
+    "old_price": "145",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/moloki-seldi-v-masle-s-marinovannym-lukom-92691/"
+  },
+  "113787": {
+    "name": "Жаркое из ягненка Халяль",
+    "price": "456",
+    "old_price": "760",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/zharkoe-iz-yagnenka-khalyal-113787/"
+  },
+  "124452": {
+    "name": "Сэндвич ролл с курицей, огурцом и азиатским соусом",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sendvich-roll-s-kuritsey-124452/"
+  },
+  "120802": {
+    "name": "Яйца отварные, 2 шт",
+    "price": "58",
+    "old_price": "96",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/yaytsa-otvarnye-120802/"
+  },
+  "127810": {
+    "name": "Конвертики с форелью и сыром",
+    "price": "241",
+    "old_price": "402",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/konvertiki-s-forelyu-i-syrom-127810/"
+  },
+  "17398": {
+    "name": "Проростки Фасоли (маш)",
+    "price": "96",
+    "old_price": "160",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/prorostki-fasoli-mash-17398/"
   }
 }
