@@ -1,86 +1,79 @@
 {
-  "20542": {
-    "name": "Сэндвич ролл \"Цезарь\"",
-    "price": "137",
-    "old_price": "229",
+  "82232": {
+    "name": "Торт \"Белые ночи\" с сырным кремом, 1,1 кг",
+    "price": "696",
+    "old_price": "1160",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-tsezar-20542/"
+    "link": "https://vkusvill.ru/goods/tort-belye-nochi-s-syrnym-kremom-82232/"
   },
-  "34217": {
-    "name": "Батон нарезной, половинка",
-    "price": "28",
-    "old_price": "46",
-    "discount": "39",
-    "link": "https://vkusvill.ru/goods/baton-nareznoy-34217/"
-  },
-  "58728": {
-    "name": "Хлеб цельнозерновой с отрубями",
-    "price": "180",
-    "old_price": "300",
+  "67679": {
+    "name": "Карпаччо из курицы сырокопченое, 100 г",
+    "price": "156",
+    "old_price": "260",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-tselnozernovoy-s-otrubyami-58728/"
+    "link": "https://vkusvill.ru/goods/karpachcho-iz-kuritsy-syrokopchenoe-67679/"
   },
-  "119677": {
-    "name": "Торт \"Банан-карамель\" с вареной сгущенкой",
-    "price": "512",
-    "old_price": "854",
+  "25053": {
+    "name": "Лаваш \"Армянский\", 160 г",
+    "price": "43",
+    "old_price": "72",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-banan-karamel-s-varenoy-sgushchenkoy-119677/"
+    "link": "https://vkusvill.ru/goods/lavash-armyanskiy-25053/"
   },
-  "127586": {
-    "name": "Говядина для запекания в винном маринаде с клюквой",
-    "price": "1230",
-    "old_price": "2050",
+  "43060": {
+    "name": "Творог с изюмом без доб. сахара 9%, 90 г",
+    "price": "53",
+    "old_price": "88",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-dlya-zapekaniya-v-vinnom-marinade-s-klyukvoy-127586/"
+    "link": "https://vkusvill.ru/goods/tvorog-s-izyumom-bez-dob-sakhara-9-43060/"
   },
-  "128321": {
-    "name": "Хлеб \"Солнечный\" со льном, на закваске",
-    "price": "71",
-    "old_price": "118",
+  "126281": {
+    "name": "Салат руккола с креветкой, 450 г",
+    "price": "521",
+    "old_price": "868",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-solnechnyy-so-lnom-128321/"
+    "link": "https://vkusvill.ru/goods/salat-rukkola-s-krevetkoy-126281/"
   },
-  "128477": {
-    "name": "Блины со сметаной",
-    "price": "113",
-    "old_price": "188",
+  "72682": {
+    "name": "Беляши с мясом, 320 г",
+    "price": "250",
+    "old_price": "416",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-so-smetanoy-128477/"
+    "link": "https://vkusvill.ru/goods/belyashi-s-myasom-72682/"
   },
-  "33233": {
-    "name": "Хлеб \"Заварной с клюквой\", нарезка",
-    "price": "73",
-    "old_price": "122",
+  "17398": {
+    "name": "Проростки Фасоли (маш)",
+    "price": "96",
+    "old_price": "160",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-zavarnoy-s-klyukvoy-33233/"
+    "link": "https://vkusvill.ru/goods/prorostki-fasoli-mash-17398/"
   },
-  "22664": {
-    "name": "Сэндвич ролл с горбушей и яйцом",
-    "price": "161",
-    "old_price": "268",
+  "121599": {
+    "name": "Булочки для хот-дога, 3 шт",
+    "price": "58",
+    "old_price": "96",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-s-gorbushey-i-yaytsom-22664/"
+    "link": "https://vkusvill.ru/goods/bulochki-dlya-khot-doga-121599/"
   },
-  "19080": {
-    "name": "Хлеб \"Донской\", нарезка",
-    "price": "30",
-    "old_price": "50",
+  "113775": {
+    "name": "Мякоть ягненка без кости Халяль",
+    "price": "599",
+    "old_price": "998",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
+    "link": "https://vkusvill.ru/goods/myakot-yagnenka-bez-kosti-khalyal-113775/"
   },
-  "112773": {
-    "name": "Хлеб \"Гречневый\" на закваске",
-    "price": "77",
-    "old_price": "128",
+  "120802": {
+    "name": "Яйца отварные, 2 шт",
+    "price": "58",
+    "old_price": "96",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-grechnevyy-na-zakvaske-112773/"
+    "link": "https://vkusvill.ru/goods/yaytsa-otvarnye-120802/"
   },
-  "71035": {
-    "name": "Круассан \"Классический\", 35 г (2 шт)",
-    "price": "75",
-    "old_price": "125",
+  "118200": {
+    "name": "Торт Город \"М\"",
+    "price": "839",
+    "old_price": "1398",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kruassan-klassicheskiy-71035/"
+    "link": "https://vkusvill.ru/goods/tort-gorod-m-118200/"
   }
 }
