@@ -1,11 +1,4 @@
 {
-  "63575": {
-    "name": "Форель филе-кусок на коже охл., 350 г",
-    "price": "594",
-    "old_price": "990",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/forel-file-kusok-na-kozhe-okhl-63575/"
-  },
   "99757": {
     "name": "Минтай филе в пивном кляре, 200 г",
     "price": "230",
@@ -62,13 +55,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/keta-kholodnogo-kopcheniya-lomtiki-103988/"
   },
-  "67834": {
-    "name": "Кнели куриные с тыквой и картофельным пюре",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kneli-kurinye-s-tykvoy-i-kartofelnym-pyure-67834/"
-  },
   "126773": {
     "name": "Ряженка \"Клюква\", 280 г",
     "price": "58",
@@ -83,18 +69,18 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/syr-chechil-lapsha-113172/"
   },
+  "67834": {
+    "name": "Кнели куриные с тыквой и картофельным пюре",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kneli-kurinye-s-tykvoy-i-kartofelnym-pyure-67834/"
+  },
   "121816": {
     "name": "Ветчина из цыпленка-бройлера со сливочно-сырным соусом",
     "price": "277",
     "old_price": "462",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/vetchina-iz-tsyplenka-broylera-so-slivochno-syrnym-sousom-121816/"
-  },
-  "116924": {
-    "name": "Филе куриной грудки \"По-индийски\"",
-    "price": "202",
-    "old_price": "337",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-kurinoy-grudki-po-indiyski-116924/"
   }
 }
