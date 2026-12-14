@@ -6,26 +6,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-belye-nochi-s-syrnym-kremom-82232/"
   },
-  "67679": {
-    "name": "Карпаччо из курицы сырокопченое, 100 г",
-    "price": "156",
-    "old_price": "260",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/karpachcho-iz-kuritsy-syrokopchenoe-67679/"
-  },
   "25053": {
     "name": "Лаваш \"Армянский\", 160 г",
     "price": "43",
     "old_price": "72",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lavash-armyanskiy-25053/"
-  },
-  "43060": {
-    "name": "Творог с изюмом без доб. сахара 9%, 90 г",
-    "price": "53",
-    "old_price": "88",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-s-izyumom-bez-dob-sakhara-9-43060/"
   },
   "126281": {
     "name": "Салат руккола с креветкой, 450 г",
@@ -34,20 +20,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-rukkola-s-krevetkoy-126281/"
   },
-  "72682": {
-    "name": "Беляши с мясом, 320 г",
-    "price": "250",
-    "old_price": "416",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/belyashi-s-myasom-72682/"
-  },
-  "17398": {
-    "name": "Проростки Фасоли (маш)",
-    "price": "96",
-    "old_price": "160",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/prorostki-fasoli-mash-17398/"
-  },
   "121599": {
     "name": "Булочки для хот-дога, 3 шт",
     "price": "58",
@@ -55,25 +27,11 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bulochki-dlya-khot-doga-121599/"
   },
-  "113775": {
-    "name": "Мякоть ягненка без кости Халяль",
-    "price": "599",
-    "old_price": "998",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/myakot-yagnenka-bez-kosti-khalyal-113775/"
-  },
   "120802": {
     "name": "Яйца отварные, 2 шт",
     "price": "58",
     "old_price": "96",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/yaytsa-otvarnye-120802/"
-  },
-  "118200": {
-    "name": "Торт Город \"М\"",
-    "price": "839",
-    "old_price": "1398",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-gorod-m-118200/"
   }
 }
