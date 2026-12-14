@@ -34,19 +34,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/myakot-yagnenka-bez-kosti-khalyal-113775/"
   },
-  "118200": {
-    "name": "Торт Город \"М\"",
-    "price": "839",
-    "old_price": "1398",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-gorod-m-118200/"
-  },
   "120802": {
     "name": "Яйца отварные, 2 шт",
     "price": "58",
     "old_price": "96",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/yaytsa-otvarnye-120802/"
+  },
+  "118200": {
+    "name": "Торт Город \"М\"",
+    "price": "839",
+    "old_price": "1398",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-gorod-m-118200/"
   },
   "93006": {
     "name": "Кефир ЭкоНива 1% 1 л",
