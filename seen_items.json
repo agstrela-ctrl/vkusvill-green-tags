@@ -1,11 +1,4 @@
 {
-  "19347": {
-    "name": "Блины с мясом",
-    "price": "162",
-    "old_price": "270",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-s-myasom-19347/"
-  },
   "127069": {
     "name": "Боул \"50/25/25\" с булгуром, киноа и куриным филе су-вид",
     "price": "222",
@@ -19,20 +12,6 @@
     "old_price": "71",
     "discount": "39",
     "link": "https://vkusvill.ru/goods/kefir-2-58202/"
-  },
-  "24293": {
-    "name": "Фрикадельки мини из телятины",
-    "price": "299",
-    "old_price": "499",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/frikadelki-mini-iz-telyatiny-24293/"
-  },
-  "47848": {
-    "name": "Колбаски из индейки с сыром",
-    "price": "342",
-    "old_price": "570",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kolbaski-iz-indeyki-s-syrom-47848/"
   },
   "65193": {
     "name": "Лепешка с сыром и зеленью",
@@ -76,33 +55,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/koryushka-zharenaya-86669/"
   },
-  "127143": {
-    "name": "Круассан миндальный с яблоком и корицей",
-    "price": "135",
-    "old_price": "225",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kruassan-mindalnyy-s-yablokom-i-koritsey-127143/"
-  },
   "30211": {
     "name": "Омлет с сыром и шпинатом",
     "price": "142",
     "old_price": "236",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/omlet-s-syrom-i-shpinatom-30211/"
-  },
-  "99884": {
-    "name": "Шаурма с рваной говядиной и горчичным соусом",
-    "price": "213",
-    "old_price": "355",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shaurma-s-rvanoy-govyadinoy-i-gorchichnym-sousom-99884/"
-  },
-  "43088": {
-    "name": "Блины с грушей и мягким сыром",
-    "price": "137",
-    "old_price": "228",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-s-grushey-i-myagkim-syrom-43088/"
   },
   "79681": {
     "name": "Кейс-торт \"Манго-маракуйя\"",
@@ -146,13 +104,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-medovo-smetannyy-s-chernoslivom-117310/"
   },
-  "15433": {
-    "name": "Молоко 2,5% в бутылке, 450 мл",
-    "price": "49",
-    "old_price": "82",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/moloko-2-15433/"
-  },
   "99883": {
     "name": "Манты с тыквенной начинкой",
     "price": "174",
@@ -194,12 +145,5 @@
     "old_price": "139",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kefir-ekoniva-1-1-l-93006/"
-  },
-  "125212": {
-    "name": "Шарики рисовые по-корейски \"Чумокпаб\" с копченой форелью и творожным сыром",
-    "price": "197",
-    "old_price": "328",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shariki-risovye-po-koreyski-chumokpab-s-kopchenoy-forelyu-i-tvorozhnym-syrom-125212/"
   }
 }
