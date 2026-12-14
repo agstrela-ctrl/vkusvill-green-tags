@@ -1,11 +1,4 @@
 {
-  "99757": {
-    "name": "Минтай филе в пивном кляре, 200 г",
-    "price": "230",
-    "old_price": "383",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/mintay-file-v-pivnom-klyare-99757/"
-  },
   "116189": {
     "name": "\"Буженина\" из куриной грудки по-домашнему",
     "price": "299",
@@ -69,18 +62,18 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/syr-chechil-lapsha-113172/"
   },
-  "67834": {
-    "name": "Кнели куриные с тыквой и картофельным пюре",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kneli-kurinye-s-tykvoy-i-kartofelnym-pyure-67834/"
-  },
   "121816": {
     "name": "Ветчина из цыпленка-бройлера со сливочно-сырным соусом",
     "price": "277",
     "old_price": "462",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/vetchina-iz-tsyplenka-broylera-so-slivochno-syrnym-sousom-121816/"
+  },
+  "67834": {
+    "name": "Кнели куриные с тыквой и картофельным пюре",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kneli-kurinye-s-tykvoy-i-kartofelnym-pyure-67834/"
   }
 }
