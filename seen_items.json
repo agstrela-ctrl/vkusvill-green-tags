@@ -13,47 +13,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/forel-file-kusok-na-kozhe-okhl-63575/"
   },
-  "14501": {
-    "name": "Наггетсы куриные, 250 г",
-    "price": "171",
-    "old_price": "285",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/naggetsy-kurinye-14501/"
-  },
-  "33477": {
-    "name": "Биойогурт детский с манго без добавления сахара 2,5%",
-    "price": "38",
-    "old_price": "64",
-    "discount": "41",
-    "link": "https://vkusvill.ru/goods/bioyogurt-detskiy-s-mango-bez-dobavleniya-sakhara-2-33477/"
-  },
-  "72335": {
-    "name": "Колбаса сервелат \"Европейский\"",
-    "price": "265",
-    "old_price": "442",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kolbasa-servelat-evropeyskiy-72335/"
-  },
-  "127152": {
-    "name": "Пирог-мини \"Сметанник\" с грушей и корицей",
-    "price": "118",
-    "old_price": "196",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirog-mini-smetannik-s-grushey-i-koritsey-127152/"
-  },
   "99757": {
     "name": "Минтай филе в пивном кляре, 200 г",
     "price": "230",
     "old_price": "383",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/mintay-file-v-pivnom-klyare-99757/"
-  },
-  "116923": {
-    "name": "Филе куриной грудки \"Кимчи\"",
-    "price": "209",
-    "old_price": "348",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-kurinoy-grudki-kimchi-116923/"
   },
   "116189": {
     "name": "\"Буженина\" из куриной грудки по-домашнему",
@@ -83,20 +48,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotlety-iz-svininy-i-govyadiny-63899/"
   },
-  "115541": {
-    "name": "Флан \"Классический\" со стручковой ванилью",
-    "price": "112",
-    "old_price": "186",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/flan-klassicheskiy-so-struchkovoy-vanilyu-115541/"
-  },
-  "45875": {
-    "name": "Колбаса растительная \"Оливье\"",
-    "price": "220",
-    "old_price": "366",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kolbasa-rastitelnaya-olive-45875/"
-  },
   "118988": {
     "name": "Ассорти из индейки, нарезка",
     "price": "234",
@@ -125,13 +76,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ryazhenka-klyukva-126773/"
   },
-  "126994": {
-    "name": "Филе грудки утки с апельсинами",
-    "price": "432",
-    "old_price": "720",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-grudki-utki-s-apelsinami-126994/"
-  },
   "113172": {
     "name": "Сыр \"Чечил\" (лапша), 150 г",
     "price": "174",
@@ -159,12 +103,5 @@
     "old_price": "298",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kneli-kurinye-s-tykvoy-i-kartofelnym-pyure-67834/"
-  },
-  "23994": {
-    "name": "Сыр козий \"Валансе\" с белой плесенью в золе, 150 г",
-    "price": "322",
-    "old_price": "537",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/syr-koziy-valanse-s-beloy-plesenyu-v-zole-23994/"
   }
 }
