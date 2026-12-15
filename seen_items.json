@@ -1,9 +1,23 @@
 {
+  "19417": {
+    "name": "Вырезка из свинины",
+    "price": "484",
+    "old_price": "807",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/vyrezka-iz-svininy-19417/"
+  },
   "31277": {
     "name": "Петрушка, 100 г",
     "price": "60",
     "old_price": "100",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/petrushka-31277/"
+  },
+  "125081": {
+    "name": "Крокеты по-французски с грибами и творожным сыром",
+    "price": "279",
+    "old_price": "465",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/krokety-po-frantsuzski-s-gribami-i-tvorozhnym-syrom-125081/"
   }
 }
