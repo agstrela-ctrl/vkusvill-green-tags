@@ -1,9 +1,23 @@
 {
+  "125981": {
+    "name": "Кукис \"Балу\" с вишневой начинкой, кафе",
+    "price": "107",
+    "old_price": "178",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kukis-balu-s-vishnevoy-nachinkoy-125981/"
+  },
   "122736": {
     "name": "Филе индейки гриль с кускусом и брокколи",
     "price": "234",
     "old_price": "390",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/file-indeyki-gril-s-kuskusom-i-brokkoli-122736/"
+  },
+  "112906": {
+    "name": "Рулет \"Классический\" с рикоттой, 250 г",
+    "price": "191",
+    "old_price": "318",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/rulet-klassicheskiy-s-rikottoy-112906/"
   }
 }
