@@ -6,20 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-gribnym-zhyulenom-i-parmezanom-127274/"
   },
-  "19080": {
-    "name": "Хлеб \"Донской\", нарезка",
-    "price": "30",
-    "old_price": "50",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
-  },
-  "352": {
-    "name": "Творог детский \"Клубника\" 4,2%",
-    "price": "31",
-    "old_price": "52",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-detskiy-klubnika-4-352/"
-  },
   "271": {
     "name": "Кефир детский 3,2%, 210 г",
     "price": "32",
@@ -48,13 +34,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/steyki-iz-kuritsy-v-souse-iz-mango-i-layma-114975/"
   },
-  "127147": {
-    "name": "Булочки солодовые, 2 шт",
-    "price": "53",
-    "old_price": "88",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bulochki-solodovye-127147/"
-  },
   "127586": {
     "name": "Говядина для запекания в винном маринаде с клюквой",
     "price": "1230",
@@ -62,33 +41,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/govyadina-dlya-zapekaniya-v-vinnom-marinade-s-klyukvoy-127586/"
   },
-  "127720": {
-    "name": "Полутушка утенка в цитрусовом маринаде с корицей",
-    "price": "479",
-    "old_price": "798",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/polutushka-utenka-v-tsitrusovom-marinade-s-koritsey-127720/"
-  },
-  "110547": {
-    "name": "Масса творожная с ванилью обезжиренная",
-    "price": "62",
-    "old_price": "103",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/massa-tvorozhnaya-s-vanilyu-obezzhirennaya-110547/"
-  },
   "20751": {
     "name": "Стейк Рибай из говядины",
     "price": "508",
     "old_price": "846",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/steyk-ribay-iz-govyadiny-20751/"
-  },
-  "115246": {
-    "name": "Фрикадельки из индейки и говядины",
-    "price": "220",
-    "old_price": "366",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/frikadelki-iz-indeyki-i-govyadiny-115246/"
   },
   "115663": {
     "name": "Желе \"Шарики\" мандарин",
