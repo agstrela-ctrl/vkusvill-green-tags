@@ -6,12 +6,40 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/banany-731/"
   },
+  "112976": {
+    "name": "Пирожное \"Безе\" с кремом и курагой, 2 шт",
+    "price": "142",
+    "old_price": "236",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pirozhnoe-beze-s-kremom-i-kuragoy-112976/"
+  },
   "127053": {
     "name": "Спагетти отварные, зам",
     "price": "42",
     "old_price": "70",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/spagetti-otvarnye-127053/"
+  },
+  "127051": {
+    "name": "Картофельное пюре на молоке, зам.",
+    "price": "88",
+    "old_price": "146",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kartofelnoe-pyure-na-moloke-127051/"
+  },
+  "127050": {
+    "name": "Буженина свиная гриль, зам",
+    "price": "134",
+    "old_price": "224",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/buzhenina-svinaya-gril-127050/"
+  },
+  "127513": {
+    "name": "Мороженое Талосто Классическая Венеция шок.пломбир и сорбет тирамису с прослойками шок.глазури",
+    "price": "250",
+    "old_price": "417",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/morozhenoe-talosto-klassicheskaya-venetsiya-shok-plombir-i-sorbet-tiramisu-s-prosloykami-shok-glazur-127513/"
   },
   "110730": {
     "name": "Нерка филе с кожей зам., вес",
