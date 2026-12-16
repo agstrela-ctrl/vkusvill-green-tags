@@ -1,4 +1,11 @@
 {
+  "74272": {
+    "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
+    "price": "77",
+    "old_price": "128",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
+  },
   "113057": {
     "name": "Дыня резаная полукольца, 300 г",
     "price": "293",
@@ -6,12 +13,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/dynya-rezanaya-polukoltsa-113057/"
   },
+  "31276": {
+    "name": "Лук зеленый, 100 г",
+    "price": "72",
+    "old_price": "120",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/luk-zelenyy-31276/"
+  },
   "118102": {
     "name": "Шашлык из свиного окорока с аджапсандали",
     "price": "498",
     "old_price": "830",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shashlyk-iz-svinogo-okoroka-s-adzhapsandali-118102/"
+  },
+  "23151": {
+    "name": "Шницель куриный с сыром, 480 г",
+    "price": "251",
+    "old_price": "418",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shnitsel-kurinyy-s-syrom-23151/"
   },
   "122743": {
     "name": "Вырезка из ягненка Халяль",
