@@ -1,10 +1,24 @@
 {
+  "116187": {
+    "name": "Печенье овсяное с яблоком, брусникой, грецким орехом, веган",
+    "price": "154",
+    "old_price": "257",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pechene-ovsyanoe-s-yablokom-116187/"
+  },
   "123171": {
     "name": "Клаб-сэндвич с бужениной и Коул Слоу",
     "price": "191",
     "old_price": "318",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/klab-sendvich-s-buzheninoy-i-koul-slou-123171/"
+  },
+  "110730": {
+    "name": "Нерка филе с кожей зам., вес",
+    "price": "1593",
+    "old_price": "2655",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/nerka-file-s-kozhey-zam-110730/"
   },
   "122743": {
     "name": "Вырезка из ягненка Халяль",
