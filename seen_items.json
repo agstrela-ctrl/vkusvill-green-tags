@@ -1,44 +1,86 @@
 {
-  "116187": {
-    "name": "Печенье овсяное с яблоком, брусникой, грецким орехом, веган",
-    "price": "154",
-    "old_price": "257",
+  "61602": {
+    "name": "Суп с куриными фрикадельками и пастой \"Звездочки\"",
+    "price": "136",
+    "old_price": "226",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/pechene-ovsyanoe-s-yablokom-116187/"
+    "link": "https://vkusvill.ru/goods/sup-s-kurinymi-frikadelkami-i-pastoy-zvezdochki-61602/"
   },
-  "122743": {
-    "name": "Вырезка из ягненка Халяль",
-    "price": "660",
-    "old_price": "1100",
+  "113571": {
+    "name": "Батон \"Молодежная классика\", нарезка",
+    "price": "38",
+    "old_price": "63",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/vyrezka-iz-yagnenka-khalyal-122743/"
+    "link": "https://vkusvill.ru/goods/baton-molodezhnaya-klassika-113571/"
   },
-  "103649": {
-    "name": "Клубника Крым, 250 г",
-    "price": "419",
-    "old_price": "698",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/klubnika-krym-103649/"
+  "34217": {
+    "name": "Батон нарезной, половинка",
+    "price": "28",
+    "old_price": "46",
+    "discount": "39",
+    "link": "https://vkusvill.ru/goods/baton-nareznoy-34217/"
   },
-  "44277": {
-    "name": "Клубника \"Сердце\", 170 г",
-    "price": "291",
-    "old_price": "485",
+  "66659": {
+    "name": "Горбуша слабосоленая ломтики, 100 г",
+    "price": "237",
+    "old_price": "395",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/klubnika-serdtse-44277/"
+    "link": "https://vkusvill.ru/goods/gorbusha-slabosolenaya-lomtiki-66659/"
   },
-  "112431": {
-    "name": "Ежевика Крым, 125 г",
-    "price": "366",
-    "old_price": "610",
+  "58728": {
+    "name": "Хлеб цельнозерновой с отрубями",
+    "price": "180",
+    "old_price": "300",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/ezhevika-krym-112431/"
+    "link": "https://vkusvill.ru/goods/khleb-tselnozernovoy-s-otrubyami-58728/"
   },
-  "110730": {
-    "name": "Нерка филе с кожей зам., вес",
-    "price": "1593",
-    "old_price": "2655",
+  "126313": {
+    "name": "Торт \"Мумуа\" со сливочно-шоколадным кремом",
+    "price": "589",
+    "old_price": "982",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/nerka-file-s-kozhey-zam-110730/"
+    "link": "https://vkusvill.ru/goods/tort-mumua-so-slivochno-shokoladnym-kremom-126313/"
+  },
+  "112775": {
+    "name": "Изделие х/б \"Зерновой\" с куркумой",
+    "price": "67",
+    "old_price": "112",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/izdelie-kh-b-zernovoy-s-kurkumoy-112775/"
+  },
+  "127069": {
+    "name": "Боул \"50/25/25\" с булгуром, киноа и куриным филе су-вид",
+    "price": "222",
+    "old_price": "370",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/boul-50-25-25-s-bulgurom-127069/"
+  },
+  "116207": {
+    "name": "Утка конфи с картофельным пюре и сливовым соусом",
+    "price": "377",
+    "old_price": "628",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/utka-konfi-s-kartofelnym-pyure-i-slivovym-sousom-116207/"
+  },
+  "128321": {
+    "name": "Хлеб \"Солнечный\" со льном, на закваске",
+    "price": "71",
+    "old_price": "118",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-solnechnyy-so-lnom-128321/"
+  },
+  "125622": {
+    "name": "Чиабатта с оливками",
+    "price": "71",
+    "old_price": "118",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/chiabatta-s-olivkami-125622/"
+  },
+  "127274": {
+    "name": "Профитроли открытые с грибным жюльеном и пармезаном",
+    "price": "438",
+    "old_price": "730",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-gribnym-zhyulenom-i-parmezanom-127274/"
   }
 }
