@@ -1,17 +1,10 @@
 {
-  "731": {
-    "name": "Бананы",
-    "price": "103",
-    "old_price": "172",
+  "29450": {
+    "name": "Яблоко Медовый хруст",
+    "price": "135",
+    "old_price": "225",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/banany-731/"
-  },
-  "112976": {
-    "name": "Пирожное \"Безе\" с кремом и курагой, 2 шт",
-    "price": "142",
-    "old_price": "236",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhnoe-beze-s-kremom-i-kuragoy-112976/"
+    "link": "https://vkusvill.ru/goods/yabloko-medovyy-khrust-29450/"
   },
   "127053": {
     "name": "Спагетти отварные, зам",
@@ -34,12 +27,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/buzhenina-svinaya-gril-127050/"
   },
-  "127513": {
-    "name": "Мороженое Талосто Классическая Венеция шок.пломбир и сорбет тирамису с прослойками шок.глазури",
-    "price": "250",
-    "old_price": "417",
+  "112976": {
+    "name": "Пирожное \"Безе\" с кремом и курагой, 2 шт",
+    "price": "142",
+    "old_price": "236",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/morozhenoe-talosto-klassicheskaya-venetsiya-shok-plombir-i-sorbet-tiramisu-s-prosloykami-shok-glazur-127513/"
+    "link": "https://vkusvill.ru/goods/pirozhnoe-beze-s-kremom-i-kuragoy-112976/"
   },
   "110730": {
     "name": "Нерка филе с кожей зам., вес",
