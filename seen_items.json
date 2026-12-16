@@ -27,13 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/klubnika-krym-103649/"
   },
-  "110730": {
-    "name": "Нерка филе с кожей зам., вес",
-    "price": "1593",
-    "old_price": "2655",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/nerka-file-s-kozhey-zam-110730/"
-  },
   "44277": {
     "name": "Клубника \"Сердце\", 170 г",
     "price": "291",
@@ -47,5 +40,12 @@
     "old_price": "610",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ezhevika-krym-112431/"
+  },
+  "110730": {
+    "name": "Нерка филе с кожей зам., вес",
+    "price": "1593",
+    "old_price": "2655",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/nerka-file-s-kozhey-zam-110730/"
   }
 }
