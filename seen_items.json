@@ -1,31 +1,10 @@
 {
-  "74272": {
-    "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
-    "price": "77",
-    "old_price": "128",
+  "731": {
+    "name": "Бананы",
+    "price": "103",
+    "old_price": "172",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
-  },
-  "118102": {
-    "name": "Шашлык из свиного окорока с аджапсандали",
-    "price": "498",
-    "old_price": "830",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shashlyk-iz-svinogo-okoroka-s-adzhapsandali-118102/"
-  },
-  "103649": {
-    "name": "Клубника Крым, 250 г",
-    "price": "419",
-    "old_price": "698",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/klubnika-krym-103649/"
-  },
-  "112431": {
-    "name": "Ежевика Крым, 125 г",
-    "price": "366",
-    "old_price": "610",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ezhevika-krym-112431/"
+    "link": "https://vkusvill.ru/goods/banany-731/"
   },
   "110730": {
     "name": "Нерка филе с кожей зам., вес",
