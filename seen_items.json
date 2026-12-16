@@ -1,4 +1,11 @@
 {
+  "605": {
+    "name": "Лук репчатый",
+    "price": "44",
+    "old_price": "74",
+    "discount": "41",
+    "link": "https://vkusvill.ru/goods/luk-repchatyy-605/"
+  },
   "29450": {
     "name": "Яблоко Медовый хруст",
     "price": "135",
@@ -26,13 +33,6 @@
     "old_price": "224",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/buzhenina-svinaya-gril-127050/"
-  },
-  "112976": {
-    "name": "Пирожное \"Безе\" с кремом и курагой, 2 шт",
-    "price": "142",
-    "old_price": "236",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhnoe-beze-s-kremom-i-kuragoy-112976/"
   },
   "110730": {
     "name": "Нерка филе с кожей зам., вес",
