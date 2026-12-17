@@ -1,23 +1,86 @@
 {
-  "271": {
-    "name": "Кефир детский 3,2%, 210 г",
-    "price": "32",
-    "old_price": "54",
-    "discount": "41",
-    "link": "https://vkusvill.ru/goods/kefir-detskiy-3-271/"
-  },
-  "127047": {
-    "name": "Курица рваное мясо, зам.",
-    "price": "153",
-    "old_price": "255",
+  "42530": {
+    "name": "Борщ с говядиной",
+    "price": "143",
+    "old_price": "238",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kuritsa-rvanoe-myaso-127047/"
+    "link": "https://vkusvill.ru/goods/borshch-s-govyadinoy-42530/"
   },
-  "127114": {
-    "name": "Курица кусочками, зам.",
-    "price": "168",
-    "old_price": "280",
+  "28648": {
+    "name": "Бифштекс из говядины с картофелем",
+    "price": "219",
+    "old_price": "365",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kuritsa-kusochkami-127114/"
+    "link": "https://vkusvill.ru/goods/bifshteks-iz-govyadiny-s-kartofelem-28648/"
+  },
+  "25292": {
+    "name": "Салат \"Сельдь под шубой\", 180 г",
+    "price": "139",
+    "old_price": "231",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-seld-pod-shuboy-25292/"
+  },
+  "113571": {
+    "name": "Батон \"Молодежная классика\", нарезка",
+    "price": "38",
+    "old_price": "63",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/baton-molodezhnaya-klassika-113571/"
+  },
+  "58728": {
+    "name": "Хлеб цельнозерновой с отрубями",
+    "price": "180",
+    "old_price": "300",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-tselnozernovoy-s-otrubyami-58728/"
+  },
+  "117172": {
+    "name": "Торт \"Шоколадный вулкан\" с арахисом, безе и карамелью",
+    "price": "635",
+    "old_price": "1058",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-shokoladnyy-vulkan-s-arakhisom-117172/"
+  },
+  "65192": {
+    "name": "Изделие х/б \"Цельнозерновой\" полбяной с семенами льна",
+    "price": "89",
+    "old_price": "149",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/izdelie-kh-b-tselnozernovoy-polbyanoy-s-semenami-lna-65192/"
+  },
+  "112775": {
+    "name": "Изделие х/б \"Зерновой\" с куркумой",
+    "price": "67",
+    "old_price": "112",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/izdelie-kh-b-zernovoy-s-kurkumoy-112775/"
+  },
+  "16943": {
+    "name": "Блины с творогом, 210 г",
+    "price": "132",
+    "old_price": "220",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bliny-s-tvorogom-16943/"
+  },
+  "16417": {
+    "name": "Суп \"Гороховый\" с копчёностями",
+    "price": "155",
+    "old_price": "258",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sup-gorokhovyy-s-kopchyenostyami-16417/"
+  },
+  "79208": {
+    "name": "Салат из свеклы с черносливом и грецкими орехами",
+    "price": "118",
+    "old_price": "197",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-iz-svekly-s-chernoslivom-i-gretskimi-orekhami-79208/"
+  },
+  "127274": {
+    "name": "Профитроли открытые с грибным жюльеном и пармезаном",
+    "price": "438",
+    "old_price": "730",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-gribnym-zhyulenom-i-parmezanom-127274/"
   }
 }
