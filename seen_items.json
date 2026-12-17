@@ -1,25 +1,4 @@
 {
-  "15310": {
-    "name": "Кинза, 50 г",
-    "price": "72",
-    "old_price": "120",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kinza-15310/"
-  },
-  "20215": {
-    "name": "Паштет из мяса индейки 90 г",
-    "price": "135",
-    "old_price": "225",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pashtet-iz-myasa-indeyki-90-g-20215/"
-  },
-  "119124": {
-    "name": "Креветки \"Королевские\" очищ. с хвостом вареные подкопченные 41/50 охл., 150 г",
-    "price": "273",
-    "old_price": "455",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krevetki-korolevskie-ochishch-s-khvostom-varenye-podkopchennye-41-50-okhl-119124/"
-  },
   "127047": {
     "name": "Курица рваное мясо, зам.",
     "price": "153",
@@ -33,6 +12,13 @@
     "old_price": "78",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-solodovyy-s-grechnevoy-mukoy-123009/"
+  },
+  "15310": {
+    "name": "Кинза, 50 г",
+    "price": "72",
+    "old_price": "120",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kinza-15310/"
   },
   "128477": {
     "name": "Блины со сметаной",
