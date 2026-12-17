@@ -1,4 +1,32 @@
 {
+  "606": {
+    "name": "Морковь",
+    "price": "41",
+    "old_price": "68",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/morkov-606/"
+  },
+  "18735": {
+    "name": "Морковь мытая",
+    "price": "59",
+    "old_price": "98",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/morkov-mytaya-18735/"
+  },
+  "44309": {
+    "name": "Капуста белокочанная резаная \"Свежая капуста\"",
+    "price": "75",
+    "old_price": "125",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
+  },
+  "113851": {
+    "name": "Капуста очищенная половинка, шт",
+    "price": "57",
+    "old_price": "95",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kapusta-ochishchennaya-polovinka-113851/"
+  },
   "127047": {
     "name": "Курица рваное мясо, зам.",
     "price": "153",
