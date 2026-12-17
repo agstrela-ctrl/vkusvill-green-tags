@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/borshch-s-govyadinoy-42530/"
   },
-  "28648": {
-    "name": "Бифштекс из говядины с картофелем",
-    "price": "219",
-    "old_price": "365",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bifshteks-iz-govyadiny-s-kartofelem-28648/"
-  },
   "25292": {
     "name": "Салат \"Сельдь под шубой\", 180 г",
     "price": "139",
@@ -82,5 +75,12 @@
     "old_price": "730",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-gribnym-zhyulenom-i-parmezanom-127274/"
+  },
+  "89186": {
+    "name": "Хлеб \"На кефире с сывороткой\", нарезка",
+    "price": "60",
+    "old_price": "100",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-na-kefire-s-syvorotkoy-89186/"
   }
 }
