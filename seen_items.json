@@ -13,19 +13,19 @@
     "discount": "41",
     "link": "https://vkusvill.ru/goods/kefir-detskiy-3-271/"
   },
-  "84710": {
-    "name": "Гранат зерна, 100 г",
-    "price": "150",
-    "old_price": "250",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/granat-zerna-84710/"
-  },
   "127147": {
     "name": "Булочки солодовые, 2 шт",
     "price": "53",
     "old_price": "88",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bulochki-solodovye-127147/"
+  },
+  "84710": {
+    "name": "Гранат зерна, 100 г",
+    "price": "150",
+    "old_price": "250",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/granat-zerna-84710/"
   },
   "127586": {
     "name": "Говядина для запекания в винном маринаде с клюквой",
