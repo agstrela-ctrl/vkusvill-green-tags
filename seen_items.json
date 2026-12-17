@@ -1,10 +1,17 @@
 {
-  "86669": {
-    "name": "Корюшка жареная, 200 г",
-    "price": "286",
-    "old_price": "477",
+  "15310": {
+    "name": "Кинза, 50 г",
+    "price": "72",
+    "old_price": "120",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/koryushka-zharenaya-86669/"
+    "link": "https://vkusvill.ru/goods/kinza-15310/"
+  },
+  "20215": {
+    "name": "Паштет из мяса индейки 90 г",
+    "price": "135",
+    "old_price": "225",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pashtet-iz-myasa-indeyki-90-g-20215/"
   },
   "119124": {
     "name": "Креветки \"Королевские\" очищ. с хвостом вареные подкопченные 41/50 охл., 150 г",
