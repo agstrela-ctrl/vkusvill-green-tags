@@ -1,11 +1,4 @@
 {
-  "100149": {
-    "name": "Каша гречневая \"по-драгомировски\" на бульоне из грибов",
-    "price": "122",
-    "old_price": "203",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kasha-grechnevaya-po-dragomirovski-na-bulone-iz-gribov-100149/"
-  },
   "68461": {
     "name": "Картофель жареный со свининой и грибами в сметанном соусе",
     "price": "216",
@@ -13,26 +6,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-zharenyy-so-svininoy-i-gribami-v-smetannom-souse-68461/"
   },
-  "34100": {
-    "name": "Грудка цыплят-бройлеров",
-    "price": "342",
-    "old_price": "570",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/grudka-tsyplyat-broylerov-34100/"
-  },
   "95045": {
     "name": "Куриные сердечки жареные с луком",
     "price": "191",
     "old_price": "318",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kurinye-serdechki-zharenye-s-lukom-95045/"
-  },
-  "21158": {
-    "name": "Пироги \"По-корейски\" с мясом и капустой",
-    "price": "162",
-    "old_price": "270",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirogi-po-koreyski-s-myasom-i-kapustoy-21158/"
   },
   "125477": {
     "name": "Салат с фасолью и куриной ветчиной",
