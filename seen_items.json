@@ -20,13 +20,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/klab-sendvich-s-vetchinoy-i-syrom-chedder-123710/"
   },
-  "121076": {
-    "name": "Форель филе-кусок в соево-медовом соусе с апельсином зам., 300 г",
-    "price": "468",
-    "old_price": "780",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/forel-file-kusok-v-soevo-medovom-souse-s-apelsinom-zam-121076/"
-  },
   "113603": {
     "name": "Зефир \"Классический\" в темном шоколаде, 50 г",
     "price": "72",
@@ -40,5 +33,12 @@
     "old_price": "375",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/konfety-v-korobke-toffifee-karamel-orekh-i-belyy-shokolad-125-g-123527/"
+  },
+  "121076": {
+    "name": "Форель филе-кусок в соево-медовом соусе с апельсином зам., 300 г",
+    "price": "468",
+    "old_price": "780",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/forel-file-kusok-v-soevo-medovom-souse-s-apelsinom-zam-121076/"
   }
 }
