@@ -1,31 +1,10 @@
 {
-  "75244": {
-    "name": "Котлета куриная с фарфалле",
-    "price": "156",
-    "old_price": "260",
+  "489": {
+    "name": "Голень цыпленка-бройлера",
+    "price": "288",
+    "old_price": "480",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-s-farfalle-75244/"
-  },
-  "92843": {
-    "name": "Биточки из курицы и сыра с запеченным картофелем",
-    "price": "156",
-    "old_price": "260",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bitochki-iz-kuritsy-i-syra-s-zapechennym-kartofelem-92843/"
-  },
-  "118098": {
-    "name": "Паста \"Карбонара\" со сливками",
-    "price": "222",
-    "old_price": "370",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pasta-karbonara-so-slivkami-118098/"
-  },
-  "105270": {
-    "name": "Комбо-набор: Котлета куриная с картофельным пюре и Салат \"Витаминный\" с лимонной заправкой",
-    "price": "240",
-    "old_price": "400",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kombo-nabor-kotleta-kurinaya-s-kartofelnym-pyure-i-salat-vitaminnyy-s-limonnoy-zapravkoy-105270/"
+    "link": "https://vkusvill.ru/goods/golen-tsyplenka-broylera-489/"
   },
   "82233": {
     "name": "Пирожное блинное шоколадное",
@@ -48,19 +27,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-zharenyy-so-svininoy-i-gribami-v-smetannom-souse-68461/"
   },
+  "34100": {
+    "name": "Грудка цыплят-бройлеров",
+    "price": "342",
+    "old_price": "570",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/grudka-tsyplyat-broylerov-34100/"
+  },
   "95045": {
     "name": "Куриные сердечки жареные с луком",
     "price": "191",
     "old_price": "318",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kurinye-serdechki-zharenye-s-lukom-95045/"
-  },
-  "88563": {
-    "name": "Желе \"Шарики\" клубника, яблоко-виноград, апельсин-маракуйя",
-    "price": "168",
-    "old_price": "280",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zhele-shariki-klubnika-88563/"
   },
   "21158": {
     "name": "Пироги \"По-корейски\" с мясом и капустой",
