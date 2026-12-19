@@ -1,32 +1,4 @@
 {
-  "68461": {
-    "name": "Картофель жареный со свининой и грибами в сметанном соусе",
-    "price": "216",
-    "old_price": "360",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kartofel-zharenyy-so-svininoy-i-gribami-v-smetannom-souse-68461/"
-  },
-  "125477": {
-    "name": "Салат с фасолью и куриной ветчиной",
-    "price": "159",
-    "old_price": "265",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
-  },
-  "123710": {
-    "name": "Клаб-сэндвич с ветчиной и сыром Чеддер",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/klab-sendvich-s-vetchinoy-i-syrom-chedder-123710/"
-  },
-  "113603": {
-    "name": "Зефир \"Классический\" в темном шоколаде, 50 г",
-    "price": "72",
-    "old_price": "120",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zefir-klassicheskiy-v-temnom-shokolade-113603/"
-  },
   "123527": {
     "name": "Конфеты в коробке Toffifee карамель орех и белый шоколад 125 г",
     "price": "225",
