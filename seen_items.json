@@ -1,11 +1,4 @@
 {
-  "606": {
-    "name": "Морковь",
-    "price": "41",
-    "old_price": "68",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/morkov-606/"
-  },
   "114890": {
     "name": "Мини-чиабатта с курицей, сыром \"Гауда\" и соусом барбекю",
     "price": "191",
@@ -19,6 +12,13 @@
     "old_price": "186",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pirozhnoe-blinnoe-shokoladnoe-82233/"
+  },
+  "22580": {
+    "name": "Томаты розовые Узбекистан, 430 г",
+    "price": "210",
+    "old_price": "350",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tomaty-rozovye-uzbekistan-22580/"
   },
   "71621": {
     "name": "Картофель запеченный с ветчиной куриной под сыром",
