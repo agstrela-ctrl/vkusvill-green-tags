@@ -13,13 +13,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/plov-uzbekskiy-s-govyadinoy-115261/"
   },
-  "76931": {
-    "name": "Онигири с креветкой",
-    "price": "131",
-    "old_price": "218",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/onigiri-s-krevetkoy-76931/"
-  },
   "58178": {
     "name": "Крем-суп с тыквой и индейкой",
     "price": "137",
@@ -33,13 +26,6 @@
     "old_price": "385",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ogurtsy-s-tsvetochkom-119570/"
-  },
-  "123464": {
-    "name": "Щи из свежей капусты с курицей, 270 г",
-    "price": "137",
-    "old_price": "228",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shchi-iz-svezhey-kapusty-s-kuritsey-123464/"
   },
   "19080": {
     "name": "Хлеб \"Донской\", нарезка",
@@ -68,13 +54,6 @@
     "old_price": "268",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-ukha-s-gorbushey-82086/"
-  },
-  "18968": {
-    "name": "Огурцы Бакинские, 300 г",
-    "price": "210",
-    "old_price": "350",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ogurtsy-bakinskie-18968/"
   },
   "125687": {
     "name": "Хлеб \"Тыквенный\" с семечками",
@@ -111,13 +90,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/griby-ezhoviki-121452/"
   },
-  "114787": {
-    "name": "Комбо-набор: Котлета рыбная с картофельным пюре и Салат \"Коул Слоу\" постный",
-    "price": "240",
-    "old_price": "400",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kombo-nabor-kotleta-rybnaya-s-kartofelnym-pyure-i-salat-koul-slou-postnyy-114787/"
-  },
   "26582": {
     "name": "Стрипсы в панировке",
     "price": "186",
@@ -138,12 +110,5 @@
     "old_price": "78",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-solodovyy-s-grechnevoy-mukoy-123009/"
-  },
-  "128477": {
-    "name": "Блины со сметаной",
-    "price": "113",
-    "old_price": "188",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-so-smetanoy-128477/"
   }
 }
