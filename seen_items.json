@@ -6,12 +6,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morkov-606/"
   },
+  "114890": {
+    "name": "Мини-чиабатта с курицей, сыром \"Гауда\" и соусом барбекю",
+    "price": "191",
+    "old_price": "318",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/mini-chiabatta-s-kuritsey-114890/"
+  },
   "15378": {
     "name": "Томаты розовые",
     "price": "201",
     "old_price": "335",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tomaty-rozovye-15378/"
+  },
+  "82233": {
+    "name": "Пирожное блинное шоколадное",
+    "price": "112",
+    "old_price": "186",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pirozhnoe-blinnoe-shokoladnoe-82233/"
   },
   "65170": {
     "name": "Мойва жареная, 200 г",
@@ -26,12 +40,5 @@
     "old_price": "295",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tomaty-krasnye-15456/"
-  },
-  "123009": {
-    "name": "Хлеб \"Солодовый\" с гречневой мукой, нарезка",
-    "price": "47",
-    "old_price": "78",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-solodovyy-s-grechnevoy-mukoy-123009/"
   }
 }
