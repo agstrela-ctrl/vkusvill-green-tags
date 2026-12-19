@@ -1,4 +1,11 @@
 {
+  "731": {
+    "name": "Бананы",
+    "price": "103",
+    "old_price": "172",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/banany-731/"
+  },
   "40085": {
     "name": "Мандарины с листочком",
     "price": "186",
@@ -20,11 +27,11 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morkov-mytaya-18735/"
   },
-  "123527": {
-    "name": "Конфеты в коробке Toffifee карамель орех и белый шоколад 125 г",
-    "price": "225",
-    "old_price": "375",
+  "16025": {
+    "name": "Яблоко Симиренко",
+    "price": "111",
+    "old_price": "185",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/konfety-v-korobke-toffifee-karamel-orekh-i-belyy-shokolad-125-g-123527/"
+    "link": "https://vkusvill.ru/goods/yabloko-simirenko-16025/"
   }
 }
