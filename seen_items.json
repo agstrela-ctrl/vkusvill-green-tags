@@ -13,19 +13,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/mini-chiabatta-s-kuritsey-114890/"
   },
-  "15378": {
-    "name": "Томаты розовые",
-    "price": "201",
-    "old_price": "335",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tomaty-rozovye-15378/"
-  },
   "82233": {
     "name": "Пирожное блинное шоколадное",
     "price": "112",
     "old_price": "186",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pirozhnoe-blinnoe-shokoladnoe-82233/"
+  },
+  "71621": {
+    "name": "Картофель запеченный с ветчиной куриной под сыром",
+    "price": "198",
+    "old_price": "330",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kartofel-zapechennyy-s-vetchinoy-kurinoy-pod-syrom-71621/"
   },
   "65170": {
     "name": "Мойва жареная, 200 г",
