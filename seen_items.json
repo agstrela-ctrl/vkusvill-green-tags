@@ -26,5 +26,33 @@
     "old_price": "290",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/klab-sendvich-s-vetchinoy-i-syrom-chedder-123710/"
+  },
+  "121076": {
+    "name": "Форель филе-кусок в соево-медовом соусе с апельсином зам., 300 г",
+    "price": "468",
+    "old_price": "780",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/forel-file-kusok-v-soevo-medovom-souse-s-apelsinom-zam-121076/"
+  },
+  "113603": {
+    "name": "Зефир \"Классический\" в темном шоколаде, 50 г",
+    "price": "72",
+    "old_price": "120",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/zefir-klassicheskiy-v-temnom-shokolade-113603/"
+  },
+  "123188": {
+    "name": "Печенье \"Рулетики\" с инжиром на сиропе топинамбура",
+    "price": "209",
+    "old_price": "348",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pechene-ruletiki-s-inzhirom-na-sirope-topinambura-123188/"
+  },
+  "123527": {
+    "name": "Конфеты в коробке Toffifee карамель орех и белый шоколад 125 г",
+    "price": "225",
+    "old_price": "375",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/konfety-v-korobke-toffifee-karamel-orekh-i-belyy-shokolad-125-g-123527/"
   }
 }
