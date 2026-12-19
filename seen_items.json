@@ -1,10 +1,10 @@
 {
-  "15456": {
-    "name": "Томаты красные",
-    "price": "177",
-    "old_price": "295",
+  "15378": {
+    "name": "Томаты розовые",
+    "price": "201",
+    "old_price": "335",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/tomaty-krasnye-15456/"
+    "link": "https://vkusvill.ru/goods/tomaty-rozovye-15378/"
   },
   "65170": {
     "name": "Мойва жареная, 200 г",
@@ -12,6 +12,13 @@
     "old_price": "356",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/moyva-zharenaya-65170/"
+  },
+  "15456": {
+    "name": "Томаты красные",
+    "price": "177",
+    "old_price": "295",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tomaty-krasnye-15456/"
   },
   "123009": {
     "name": "Хлеб \"Солодовый\" с гречневой мукой, нарезка",
