@@ -1,16 +1,16 @@
 {
-  "123527": {
-    "name": "Конфеты в коробке Toffifee карамель орех и белый шоколад 125 г",
-    "price": "225",
-    "old_price": "375",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/konfety-v-korobke-toffifee-karamel-orekh-i-belyy-shokolad-125-g-123527/"
-  },
   "121076": {
     "name": "Форель филе-кусок в соево-медовом соусе с апельсином зам., 300 г",
     "price": "468",
     "old_price": "780",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/forel-file-kusok-v-soevo-medovom-souse-s-apelsinom-zam-121076/"
+  },
+  "123527": {
+    "name": "Конфеты в коробке Toffifee карамель орех и белый шоколад 125 г",
+    "price": "225",
+    "old_price": "375",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/konfety-v-korobke-toffifee-karamel-orekh-i-belyy-shokolad-125-g-123527/"
   }
 }
