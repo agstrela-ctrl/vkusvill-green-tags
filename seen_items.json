@@ -1,23 +1,16 @@
 {
-  "116282": {
-    "name": "Пицца римская \"Маргарита\", зам., 380 г",
-    "price": "283",
-    "old_price": "472",
+  "18735": {
+    "name": "Морковь мытая",
+    "price": "59",
+    "old_price": "98",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/pitstsa-rimskaya-margarita-116282/"
+    "link": "https://vkusvill.ru/goods/morkov-mytaya-18735/"
   },
-  "86551": {
-    "name": "Торт \"Чизкейк Нью-Йорк\" зам. 1,1 кг",
-    "price": "1115",
-    "old_price": "1858",
+  "121045": {
+    "name": "Трубочки с курицей и шпинатом, 4 шт",
+    "price": "220",
+    "old_price": "367",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-chizkeyk-nyu-york-zam-1-86551/"
-  },
-  "110730": {
-    "name": "Нерка филе с кожей зам., вес",
-    "price": "1593",
-    "old_price": "2655",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/nerka-file-s-kozhey-zam-110730/"
+    "link": "https://vkusvill.ru/goods/trubochki-s-kuritsey-i-shpinatom-121045/"
   }
 }
