@@ -139,13 +139,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-iz-kapusty-krasnokochannoy-119016/"
   },
-  "31277": {
-    "name": "Петрушка, 100 г",
-    "price": "60",
-    "old_price": "100",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/petrushka-31277/"
-  },
   "117686": {
     "name": "Котлета куриная \"гриль-сувид\" с черным перцем",
     "price": "110",
@@ -153,26 +146,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-kurinaya-gril-suvid-s-chernym-pertsem-117686/"
   },
-  "126013": {
-    "name": "Булочка \"Пиццабон\" с пепперони и сыром моцарелла",
-    "price": "137",
-    "old_price": "228",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bulochka-pitstsabon-s-pepperoni-i-syrom-motsarella-126013/"
-  },
   "69555": {
     "name": "Батон Хлебный Дом Утренний нарезанный 400 г",
     "price": "59",
     "old_price": "99",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/baton-khlebnyy-dom-utrenniy-narezannyy-400-g-69555/"
-  },
-  "84201": {
-    "name": "Хлебец Хлебный дом Стройный рецепт 350 г",
-    "price": "65",
-    "old_price": "108",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khlebets-khlebnyy-dom-stroynyy-retsept-350-g-84201/"
   },
   "128821": {
     "name": "Профитроли с риетом из тунца",
@@ -215,13 +194,6 @@
     "old_price": "182",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tofu-protein-s-semenami-lna-124798/"
-  },
-  "68740": {
-    "name": "Бекон по-испански, нарезка",
-    "price": "267",
-    "old_price": "445",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bekon-po-ispanski-68740/"
   },
   "114846": {
     "name": "Кальмар стружка сушено-вяленый, 70 г",
