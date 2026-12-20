@@ -13,13 +13,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-vitaminnyy-s-limonnoy-zapravkoy-34835/"
   },
-  "68083": {
-    "name": "Салат с курицей и ананасами, 180 г",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-s-kuritsey-i-ananasami-68083/"
-  },
   "113571": {
     "name": "Батон \"Молодежная классика\", нарезка",
     "price": "38",
@@ -33,13 +26,6 @@
     "old_price": "298",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-konservirovannym-tuntsom-i-yablokom-108186/"
-  },
-  "62804": {
-    "name": "Фарш из телятины, 360 г",
-    "price": "259",
-    "old_price": "432",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/farsh-iz-telyatiny-62804/"
   },
   "101864": {
     "name": "Сэндвич ролл с запеченным тунцом",
@@ -202,13 +188,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-pyure-s-gribami-19435/"
   },
-  "68839": {
-    "name": "Конвертики с творогом и зеленью",
-    "price": "144",
-    "old_price": "240",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/konvertiki-s-tvorogom-i-zelenyu-68839/"
-  },
   "118283": {
     "name": "Салат из моркови с сыром и чесноком",
     "price": "107",
@@ -285,13 +264,6 @@
     "old_price": "362",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/supovoy-nabor-govyazhiy-68168/"
-  },
-  "109574": {
-    "name": "Филе грудки утенка табака",
-    "price": "397",
-    "old_price": "662",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-grudki-utenka-tabaka-109574/"
   },
   "24013": {
     "name": "Кефир обогащенный лактулозой и витаминами 3,2%, 290 г",
@@ -376,13 +348,6 @@
     "old_price": "256",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/file-indeyki-kopcheno-varenoe-16552/"
-  },
-  "122386": {
-    "name": "Салат Шпинат, 65г",
-    "price": "111",
-    "old_price": "185",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-shpinat-122386/"
   },
   "123037": {
     "name": "Йогурт \"Ананас-кокос\" 5,3%",
