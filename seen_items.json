@@ -181,13 +181,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tofu-protein-s-semenami-lna-124798/"
   },
-  "114846": {
-    "name": "Кальмар стружка сушено-вяленый, 70 г",
-    "price": "142",
-    "old_price": "237",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kalmar-struzhka-susheno-vyalenyy-114846/"
-  },
   "125813": {
     "name": "Хлеб ржано-пшеничный \"Калининградский\" с клюквой, нарезка",
     "price": "89",
@@ -201,6 +194,13 @@
     "old_price": "343",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/syr-s-beloy-plesenyu-koziy-bri-125180/"
+  },
+  "114846": {
+    "name": "Кальмар стружка сушено-вяленый, 70 г",
+    "price": "142",
+    "old_price": "237",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kalmar-struzhka-susheno-vyalenyy-114846/"
   },
   "118425": {
     "name": "Колбаса варёная из курицы и кусочками филе индейки",
