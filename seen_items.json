@@ -1,11 +1,4 @@
 {
-  "34835": {
-    "name": "Салат \"Витаминный\" с лимонной заправкой",
-    "price": "134",
-    "old_price": "224",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-vitaminnyy-s-limonnoy-zapravkoy-34835/"
-  },
   "22189": {
     "name": "Микс салатный \"Тоскана\"",
     "price": "129",
@@ -48,26 +41,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-roll-s-tigrovymi-krevetkami-95811/"
   },
-  "122034": {
-    "name": "Крыло индейки в маринаде с лимоном и перцем",
-    "price": "384",
-    "old_price": "640",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krylo-indeyki-v-marinade-s-limonom-i-pertsem-122034/"
-  },
   "23954": {
     "name": "Сэндвич ролл с курицей и соусом \"Дор-Блю\"",
     "price": "161",
     "old_price": "268",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-roll-s-kuritsey-i-sousom-dor-blyu-23954/"
-  },
-  "65409": {
-    "name": "Салат \"Витаминный\" с лимонной заправкой, 500 г",
-    "price": "228",
-    "old_price": "380",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-vitaminnyy-s-limonnoy-zapravkoy-65409/"
   },
   "125600": {
     "name": "Хлеб для брускетт \"Спельта\" с отрубями, на закваске",
@@ -104,13 +83,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/baton-khlebnyy-dom-utrenniy-narezannyy-400-g-69555/"
   },
-  "44311": {
-    "name": "Свекла резаная \"Сладкая свекла\"",
-    "price": "59",
-    "old_price": "98",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/svekla-rezanaya-sladkaya-svekla-44311/"
-  },
   "128821": {
     "name": "Профитроли с риетом из тунца",
     "price": "179",
@@ -132,13 +104,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/file-indeyki-kopcheno-varenoe-16552/"
   },
-  "107822": {
-    "name": "Брецель на сливочном масле с семечками",
-    "price": "91",
-    "old_price": "152",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bretsel-na-slivochnom-masle-s-semechkami-107822/"
-  },
   "124798": {
     "name": "Тофу ПРОТЕИН+ с семенами льна, 250 г",
     "price": "109",
@@ -153,18 +118,18 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-rzhano-pshenichnyy-kaliningradskiy-s-klyukvoy-125813/"
   },
-  "125180": {
-    "name": "Сыр с белой плесенью \"Козий Бри\", 100г",
-    "price": "206",
-    "old_price": "343",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/syr-s-beloy-plesenyu-koziy-bri-125180/"
-  },
   "114846": {
     "name": "Кальмар стружка сушено-вяленый, 70 г",
     "price": "142",
     "old_price": "237",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kalmar-struzhka-susheno-vyalenyy-114846/"
+  },
+  "44311": {
+    "name": "Свекла резаная \"Сладкая свекла\"",
+    "price": "59",
+    "old_price": "98",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/svekla-rezanaya-sladkaya-svekla-44311/"
   }
 }
