@@ -1,9 +1,16 @@
 {
-  "126571": {
-    "name": "Мясо бедра бескостное цыпленка-бройлера Петелинка охл., 800г",
-    "price": "366",
-    "old_price": "610",
+  "116282": {
+    "name": "Пицца римская \"Маргарита\", зам., 380 г",
+    "price": "283",
+    "old_price": "472",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/myaso-bedra-beskostnoe-tsyplenka-broylera-petelinka-okhl-126571/"
+    "link": "https://vkusvill.ru/goods/pitstsa-rimskaya-margarita-116282/"
+  },
+  "86551": {
+    "name": "Торт \"Чизкейк Нью-Йорк\" зам. 1,1 кг",
+    "price": "1115",
+    "old_price": "1858",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-chizkeyk-nyu-york-zam-1-86551/"
   }
 }
