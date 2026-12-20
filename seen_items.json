@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-salatnyy-toskana-22189/"
   },
-  "126451": {
-    "name": "Хлеб для брускетт \"Грано\" с семенами льна",
-    "price": "211",
-    "old_price": "352",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-dlya-bruskett-grano-s-semenami-lna-126451/"
-  },
   "74272": {
     "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
     "price": "77",
@@ -55,26 +48,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bliny-shokoladnye-s-maskarpone-i-vishney-37284/"
   },
-  "65461": {
-    "name": "Изделие х/б \"Скандинавский\" цельнозерн. на закваске",
-    "price": "71",
-    "old_price": "119",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-skandinavskiy-tselnozern-na-zakvaske-65461/"
-  },
   "82440": {
     "name": "Булочки сдобные, 4 шт",
     "price": "84",
     "old_price": "140",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bulochki-sdobnye-82440/"
-  },
-  "115250": {
-    "name": "Перец фаршированный с курицей",
-    "price": "361",
-    "old_price": "602",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/perets-farshirovannyy-s-kuritsey-115250/"
   },
   "69555": {
     "name": "Батон Хлебный Дом Утренний нарезанный 400 г",
@@ -103,20 +82,6 @@
     "old_price": "740",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/profitroli-otkrytye-borodinskie-s-seldyu-127449/"
-  },
-  "26904": {
-    "name": "Сэндвич с форелью.",
-    "price": "180",
-    "old_price": "300",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-s-forelyu-26904/"
-  },
-  "124798": {
-    "name": "Тофу ПРОТЕИН+ с семенами льна, 250 г",
-    "price": "109",
-    "old_price": "182",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tofu-protein-s-semenami-lna-124798/"
   },
   "125813": {
     "name": "Хлеб ржано-пшеничный \"Калининградский\" с клюквой, нарезка",
