@@ -27,13 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-roll-s-zapechennym-tuntsom-101864/"
   },
-  "93666": {
-    "name": "Грудка цыплят-бройлеров без кожи",
-    "price": "354",
-    "old_price": "590",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/grudka-tsyplyat-broylerov-bez-kozhi-93666/"
-  },
   "70074": {
     "name": "Котлеты с сырной начинкой и картофельным пюре",
     "price": "234",
@@ -223,13 +216,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/supovoy-nabor-govyazhiy-68168/"
   },
-  "24013": {
-    "name": "Кефир обогащенный лактулозой и витаминами 3,2%, 290 г",
-    "price": "52",
-    "old_price": "86",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kefir-obogashchennyy-laktulozoy-i-vitaminami-3-24013/"
-  },
   "117686": {
     "name": "Котлета куриная \"гриль-сувид\" с черным перцем",
     "price": "110",
@@ -251,19 +237,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/baton-khlebnyy-dom-utrenniy-narezannyy-400-g-69555/"
   },
-  "126793": {
-    "name": "Кранч \"Калининградский\" с маком",
-    "price": "126",
-    "old_price": "210",
+  "84201": {
+    "name": "Хлебец Хлебный дом Стройный рецепт 350 г",
+    "price": "65",
+    "old_price": "108",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kranch-kaliningradskiy-s-makom-126793/"
-  },
-  "115182": {
-    "name": "Колбаса полукопченая Егорьевская ФКГ Краковская 340 г",
-    "price": "430",
-    "old_price": "717",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kolbasa-polukopchenaya-egorevskaya-fkg-krakovskaya-340-g-115182/"
+    "link": "https://vkusvill.ru/goods/khlebets-khlebnyy-dom-stroynyy-retsept-350-g-84201/"
   },
   "128821": {
     "name": "Профитроли с риетом из тунца",
@@ -285,13 +264,6 @@
     "old_price": "450",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/file-foreli-na-paru-s-ovoshchami-77531/"
-  },
-  "103971": {
-    "name": "Булочка \"Дантель\" с маком",
-    "price": "121",
-    "old_price": "202",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bulochka-dantel-s-makom-103971/"
   },
   "16552": {
     "name": "Филе индейки копчено-вареное, нарезка",
