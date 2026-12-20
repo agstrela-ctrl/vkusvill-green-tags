@@ -1,11 +1,4 @@
 {
-  "19434": {
-    "name": "Суп \"Куриный\" с домашней лапшой",
-    "price": "137",
-    "old_price": "228",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-kurinyy-s-domashney-lapshoy-19434/"
-  },
   "34835": {
     "name": "Салат \"Витаминный\" с лимонной заправкой",
     "price": "134",
@@ -75,13 +68,6 @@
     "old_price": "50",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
-  },
-  "20835": {
-    "name": "Блины с ветчиной (из свинины) и с сыром",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-s-vetchinoy-iz-svininy-i-s-syrom-20835/"
   },
   "95811": {
     "name": "Сэндвич ролл с тигровыми креветками",
@@ -194,13 +180,6 @@
     "old_price": "178",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-iz-morkovi-s-syrom-i-chesnokom-118283/"
-  },
-  "18360": {
-    "name": "Суп \"Харчо\"",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-kharcho-18360/"
   },
   "81131": {
     "name": "Стейк Мачете из говядины, 2 шт",
@@ -349,20 +328,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/file-indeyki-kopcheno-varenoe-16552/"
   },
-  "123037": {
-    "name": "Йогурт \"Ананас-кокос\" 5,3%",
-    "price": "59",
-    "old_price": "99",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yogurt-ananas-kokos-5-123037/"
-  },
-  "39669": {
-    "name": "Пирожное \"Тарт лимонный\"",
-    "price": "139",
-    "old_price": "232",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhnoe-tart-limonnyy-39669/"
-  },
   "107822": {
     "name": "Брецель на сливочном масле с семечками",
     "price": "91",
@@ -412,20 +377,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-rzhano-pshenichnyy-kaliningradskiy-s-klyukvoy-125813/"
   },
-  "120802": {
-    "name": "Яйца отварные, 2 шт",
-    "price": "58",
-    "old_price": "96",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yaytsa-otvarnye-120802/"
-  },
-  "125444": {
-    "name": "Салат винегрет с маринованными лисичками",
-    "price": "129",
-    "old_price": "215",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-vinegret-s-marinovannymi-lisichkami-125444/"
-  },
   "88810": {
     "name": "Кижуч чилийский слабосоленый ломтики, 100 г",
     "price": "297",
@@ -446,13 +397,6 @@
     "old_price": "593",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kolbasa-varyenaya-iz-kuritsy-i-kusochkami-file-indeyki-118425/"
-  },
-  "109196": {
-    "name": "Котлеты куриные 2 шт",
-    "price": "156",
-    "old_price": "260",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-kurinye-2-sht-109196/"
   },
   "110470": {
     "name": "Бифштекс из мраморной говядины",
