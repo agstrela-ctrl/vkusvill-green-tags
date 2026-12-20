@@ -76,13 +76,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lavash-armyanskiy-po-derevenski-18161/"
   },
-  "128477": {
-    "name": "Блины со сметаной",
-    "price": "113",
-    "old_price": "188",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-so-smetanoy-128477/"
-  },
   "16590": {
     "name": "Форель малосоленая филе-кусок, 200 г",
     "price": "378",
@@ -145,20 +138,6 @@
     "old_price": "133",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-dlya-bruskett-spelta-s-otrubyami-125600/"
-  },
-  "65193": {
-    "name": "Лепешка с сыром и зеленью",
-    "price": "172",
-    "old_price": "286",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lepeshka-s-syrom-i-zelenyu-65193/"
-  },
-  "83776": {
-    "name": "Лагман жареный с говядиной",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lagman-zharenyy-s-govyadinoy-83776/"
   },
   "68168": {
     "name": "Суповой набор говяжий, охлажденный",
@@ -292,13 +271,6 @@
     "old_price": "593",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kolbasa-varyenaya-iz-kuritsy-i-kusochkami-file-indeyki-118425/"
-  },
-  "110470": {
-    "name": "Бифштекс из мраморной говядины",
-    "price": "236",
-    "old_price": "394",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bifshteks-iz-mramornoy-govyadiny-110470/"
   },
   "127882": {
     "name": "Сосиски Дымов Баварские 460 г",
