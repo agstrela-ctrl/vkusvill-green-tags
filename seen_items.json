@@ -13,6 +13,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/baton-molodezhnaya-klassika-113571/"
   },
+  "22189": {
+    "name": "Микс салатный \"Тоскана\"",
+    "price": "129",
+    "old_price": "215",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/miks-salatnyy-toskana-22189/"
+  },
   "70074": {
     "name": "Котлеты с сырной начинкой и картофельным пюре",
     "price": "234",
@@ -76,6 +83,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/forel-malosolenaya-file-kusok-16590/"
   },
+  "74272": {
+    "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
+    "price": "77",
+    "old_price": "128",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
+  },
   "122034": {
     "name": "Крыло индейки в маринаде с лимоном и перцем",
     "price": "384",
@@ -117,6 +131,20 @@
     "old_price": "133",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-dlya-bruskett-spelta-s-otrubyami-125600/"
+  },
+  "119016": {
+    "name": "Микс из капусты краснокочанной, капусты белокочанной и моркови, нарезка",
+    "price": "66",
+    "old_price": "110",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-krasnokochannoy-119016/"
+  },
+  "31277": {
+    "name": "Петрушка, 100 г",
+    "price": "60",
+    "old_price": "100",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/petrushka-31277/"
   },
   "117686": {
     "name": "Котлета куриная \"гриль-сувид\" с черным перцем",
@@ -160,13 +188,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/golubika-gigant-89957/"
   },
-  "77531": {
-    "name": "Филе форели на пару с овощами",
-    "price": "270",
-    "old_price": "450",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-foreli-na-paru-s-ovoshchami-77531/"
-  },
   "16552": {
     "name": "Филе индейки копчено-вареное, нарезка",
     "price": "154",
@@ -180,13 +201,6 @@
     "old_price": "152",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bretsel-na-slivochnom-masle-s-semechkami-107822/"
-  },
-  "123191": {
-    "name": "Сыр \"Страчателла\" безлактозный, 150 г",
-    "price": "184",
-    "old_price": "306",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/syr-strachatella-bezlaktoznyy-123191/"
   },
   "127449": {
     "name": "Профитроли открытые бородинские с сельдью",
@@ -222,13 +236,6 @@
     "old_price": "148",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-rzhano-pshenichnyy-kaliningradskiy-s-klyukvoy-125813/"
-  },
-  "88810": {
-    "name": "Кижуч чилийский слабосоленый ломтики, 100 г",
-    "price": "297",
-    "old_price": "495",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kizhuch-chiliyskiy-slabosolenyy-lomtiki-88810/"
   },
   "125180": {
     "name": "Сыр с белой плесенью \"Козий Бри\", 100г",
