@@ -1,24 +1,10 @@
 {
-  "22658": {
-    "name": "Яйцо куриное С0",
-    "price": "95",
-    "old_price": "158",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yaytso-kurinoe-s0-22658/"
-  },
   "113571": {
     "name": "Батон \"Молодежная классика\", нарезка",
     "price": "38",
     "old_price": "63",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/baton-molodezhnaya-klassika-113571/"
-  },
-  "62804": {
-    "name": "Фарш из телятины, 360 г",
-    "price": "259",
-    "old_price": "432",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/farsh-iz-telyatiny-62804/"
   },
   "69824": {
     "name": "Скумбрия холодного копчения кусочки (отборные), 250 г",
@@ -54,13 +40,6 @@
     "old_price": "288",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kneli-iz-myasa-tsyplyenka-broylera-s-ovoshchami-123169/"
-  },
-  "62810": {
-    "name": "Бефстроганов, 360 г",
-    "price": "380",
-    "old_price": "633",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/befstroganov-62810/"
   },
   "109310": {
     "name": "Тушка перепела",
