@@ -13,12 +13,33 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khlebtsy-zernovye-22459/"
   },
+  "15263": {
+    "name": "Грибы Шампиньоны свежие, 400 г",
+    "price": "147",
+    "old_price": "245",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/griby-shampinony-svezhie-15263/"
+  },
+  "73475": {
+    "name": "Торт \"Бенто\" с клубникой (С Днем Рождения)",
+    "price": "332",
+    "old_price": "554",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-bento-s-klubnikoy-s-dnem-rozhdeniya-73475/"
+  },
   "80342": {
     "name": "Рогалик сдобный с вишневой начинкой",
     "price": "64",
     "old_price": "107",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/rogalik-sdobnyy-s-vishnevoy-nachinkoy-80342/"
+  },
+  "53885": {
+    "name": "Пирожное \"Корзиночки с белковым кремом\", 2 шт.",
+    "price": "96",
+    "old_price": "160",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pirozhnoe-korzinochki-s-belkovym-kremom-53885/"
   },
   "125477": {
     "name": "Салат с фасолью и куриной ветчиной",
@@ -27,12 +48,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
   },
+  "78481": {
+    "name": "Чиабатта с куриным филе и соусом \"Песто\"",
+    "price": "186",
+    "old_price": "310",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/chiabatta-s-kurinym-file-i-sousom-pesto-78481/"
+  },
   "118102": {
     "name": "Шашлык из свиного окорока с аджапсандали",
     "price": "498",
     "old_price": "830",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shashlyk-iz-svinogo-okoroka-s-adzhapsandali-118102/"
+  },
+  "38652": {
+    "name": "Шоколад Sweet Bean на сиропе цикория Финик и Малина 45 г",
+    "price": "140",
+    "old_price": "233",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shokolad-sweet-bean-na-sirope-tsikoriya-finik-i-malina-45-g-38652/"
   },
   "116410": {
     "name": "Айран Ростагроэкспорт 1% 1 л",
