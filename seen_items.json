@@ -6,11 +6,32 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/baton-molodezhnaya-klassika-113571/"
   },
+  "126158": {
+    "name": "Сыр \"Буррата черная\" с трюфелем, 150г",
+    "price": "209",
+    "old_price": "348",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/syr-burrata-chernaya-s-tryufelem-126158/"
+  },
+  "114517": {
+    "name": "Йогурт сливочный с яблоком, изюмом и корицей 5%",
+    "price": "65",
+    "old_price": "109",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/yogurt-slivochnyy-s-yablokom-114517/"
+  },
   "126528": {
     "name": "Зефир Старинные Лакомства на сиропе топинамбура со вкусом кофе, 200г",
     "price": "273",
     "old_price": "455",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zefir-starinnye-lakomstva-na-sirope-topinambura-so-vkusom-kofe-126528/"
+  },
+  "125803": {
+    "name": "Масса творожная Ростагроэкспорт Особая с вареным сгущенным молоком и изюмом 23%, 180г",
+    "price": "81",
+    "old_price": "135",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/massa-tvorozhnaya-rostagroeksport-osobaya-s-varenym-sgushchennym-molokom-i-izyumom-23-125803/"
   }
 }
