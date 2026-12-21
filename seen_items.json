@@ -13,18 +13,18 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morkov-mytaya-18735/"
   },
-  "95045": {
-    "name": "Куриные сердечки жареные с луком",
-    "price": "191",
-    "old_price": "318",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kurinye-serdechki-zharenye-s-lukom-95045/"
-  },
   "126528": {
     "name": "Зефир Старинные Лакомства на сиропе топинамбура со вкусом кофе, 200г",
     "price": "273",
     "old_price": "455",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zefir-starinnye-lakomstva-na-sirope-topinambura-so-vkusom-kofe-126528/"
+  },
+  "95045": {
+    "name": "Куриные сердечки жареные с луком",
+    "price": "191",
+    "old_price": "318",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kurinye-serdechki-zharenye-s-lukom-95045/"
   }
 }
