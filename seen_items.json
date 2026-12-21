@@ -48,13 +48,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grudka-tsyplyat-broylerov-bez-kozhi-93666/"
   },
-  "76931": {
-    "name": "Онигири с креветкой",
-    "price": "131",
-    "old_price": "218",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/onigiri-s-krevetkoy-76931/"
-  },
   "20171": {
     "name": "Борщ \"Вегетарианский\"",
     "price": "112",
@@ -75,13 +68,6 @@
     "old_price": "156",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bulochka-sdobnaya-s-izyumom-bez-glyutena-125690/"
-  },
-  "18271": {
-    "name": "Кефир 3,2% в бутылке, 900 г",
-    "price": "71",
-    "old_price": "118",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kefir-3-18271/"
   },
   "118572": {
     "name": "Кекс с лесными ягодами",
@@ -237,13 +223,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/moyva-zharenaya-65170/"
   },
-  "123548": {
-    "name": "Клаб-сэндвич \"Цезарь\" с курицей и беконом, 190 г",
-    "price": "173",
-    "old_price": "288",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/klab-sendvich-tsezar-s-kuritsey-i-bekonom-123548/"
-  },
   "84710": {
     "name": "Гранат зерна, 100 г",
     "price": "150",
@@ -328,13 +307,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-vitaminnyy-s-limonnoy-zapravkoy-65409/"
   },
-  "125706": {
-    "name": "Салат \"Мангал\" из баклажанов",
-    "price": "170",
-    "old_price": "284",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-mangal-iz-baklazhanov-125706/"
-  },
   "124045": {
     "name": "Тарталетка \"Яблоко-корица\", веган",
     "price": "130",
@@ -362,13 +334,6 @@
     "old_price": "465",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/krokety-po-frantsuzski-s-gribami-i-tvorozhnym-syrom-125081/"
-  },
-  "126076": {
-    "name": "Равиоли с сыром и шпинатом в сливочно-сырном соусе",
-    "price": "193",
-    "old_price": "322",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ravioli-s-syrom-i-shpinatom-v-slivochno-syrnom-souse-126076/"
   },
   "75991": {
     "name": "Микс салатный \"Витамикс\" , 150 г",
@@ -411,20 +376,6 @@
     "old_price": "558",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/rulet-kurinyy-s-kuragoy-i-apelsinovym-sousom-128816/"
-  },
-  "112138": {
-    "name": "Йогурт \"Бамбл-кофе\" 5,6%",
-    "price": "59",
-    "old_price": "99",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yogurt-bambl-kofe-5-112138/"
-  },
-  "124493": {
-    "name": "Йогурт \"Вишня-шоколадная крошка\" 6,2%",
-    "price": "64",
-    "old_price": "107",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yogurt-vishnya-shokoladnaya-kroshka-6-124493/"
   },
   "125469": {
     "name": "Мойва неразделанная холодного копчения, 200 г",
