@@ -13,19 +13,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/syr-burrata-chernaya-s-tryufelem-126158/"
   },
-  "114517": {
-    "name": "Йогурт сливочный с яблоком, изюмом и корицей 5%",
-    "price": "65",
-    "old_price": "109",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yogurt-slivochnyy-s-yablokom-114517/"
-  },
   "126528": {
     "name": "Зефир Старинные Лакомства на сиропе топинамбура со вкусом кофе, 200г",
     "price": "273",
     "old_price": "455",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zefir-starinnye-lakomstva-na-sirope-topinambura-so-vkusom-kofe-126528/"
+  },
+  "114517": {
+    "name": "Йогурт сливочный с яблоком, изюмом и корицей 5%",
+    "price": "65",
+    "old_price": "109",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/yogurt-slivochnyy-s-yablokom-114517/"
   },
   "125803": {
     "name": "Масса творожная Ростагроэкспорт Особая с вареным сгущенным молоком и изюмом 23%, 180г",
