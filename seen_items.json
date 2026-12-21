@@ -13,33 +13,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/baton-molodezhnaya-klassika-113571/"
   },
-  "126078": {
-    "name": "Паста Ризони с форелью в сливочном соусе",
-    "price": "232",
-    "old_price": "387",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pasta-rizoni-s-forelyu-v-slivochnom-souse-126078/"
-  },
-  "53516": {
-    "name": "Курица в сливочном соусе с гречкой",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kuritsa-v-slivochnom-souse-s-grechkoy-53516/"
-  },
   "105270": {
     "name": "Комбо-набор: Котлета куриная с картофельным пюре и Салат \"Витаминный\" с лимонной заправкой",
     "price": "240",
     "old_price": "400",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kombo-nabor-kotleta-kurinaya-s-kartofelnym-pyure-i-salat-vitaminnyy-s-limonnoy-zapravkoy-105270/"
-  },
-  "106904": {
-    "name": "Макароны с тушёной говядиной",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/makarony-s-tushyenoy-govyadinoy-106904/"
   },
   "82338": {
     "name": "Наггетсы куриные, 500 г",
@@ -55,13 +34,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/farsh-iz-telyatiny-62804/"
   },
-  "21194": {
-    "name": "Фарш из цыплят-бройлеров, 500 г",
-    "price": "220",
-    "old_price": "366",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/farsh-iz-tsyplyat-broylerov-21194/"
-  },
   "18161": {
     "name": "Лаваш \"Армянский по-деревенски\", 220 г",
     "price": "48",
@@ -69,33 +41,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lavash-armyanskiy-po-derevenski-18161/"
   },
-  "15275": {
-    "name": "Заливное из индейки",
-    "price": "194",
-    "old_price": "324",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zalivnoe-iz-indeyki-15275/"
-  },
-  "99858": {
-    "name": "Оладьи из тыквы",
-    "price": "108",
-    "old_price": "180",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/oladi-iz-tykvy-99858/"
-  },
   "69824": {
     "name": "Скумбрия холодного копчения кусочки (отборные), 250 г",
     "price": "306",
     "old_price": "510",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/skumbriya-kholodnogo-kopcheniya-kusochki-otbornye-69824/"
-  },
-  "76248": {
-    "name": "Десерт \"Морковный на двоих\" с сырно-сливочным кремом, 300 г",
-    "price": "307",
-    "old_price": "512",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/desert-morkovnyy-na-dvoikh-s-syrno-slivochnym-kremom-76248/"
   },
   "97552": {
     "name": "Котлеты из мяса цыплёнка-бройлера и индейки с моцареллой",
@@ -131,13 +82,6 @@
     "old_price": "288",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kneli-iz-myasa-tsyplyenka-broylera-s-ovoshchami-123169/"
-  },
-  "128323": {
-    "name": "Биойогурт обезжиренный обогащенный белком 0,1%, 900 мл",
-    "price": "143",
-    "old_price": "238",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bioyogurt-obezzhirennyy-obogashchennyy-belkom-0-128323/"
   },
   "62810": {
     "name": "Бефстроганов, 360 г",
