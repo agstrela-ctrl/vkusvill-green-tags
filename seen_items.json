@@ -27,13 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pasta-rizoni-s-forelyu-v-slivochnom-souse-126078/"
   },
-  "102212": {
-    "name": "Комбо-набор: Биточек сочный с пенне и Салат \"Крабовый\"",
-    "price": "240",
-    "old_price": "400",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kombo-nabor-bitochek-sochnyy-s-penne-i-salat-krabovyy-102212/"
-  },
   "53516": {
     "name": "Курица в сливочном соусе с гречкой",
     "price": "179",
@@ -55,13 +48,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/makarony-s-tushyenoy-govyadinoy-106904/"
   },
-  "96748": {
-    "name": "Фарш из говядины и индейки, 360 г",
-    "price": "232",
-    "old_price": "386",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/farsh-iz-govyadiny-i-indeyki-96748/"
-  },
   "82338": {
     "name": "Наггетсы куриные, 500 г",
     "price": "311",
@@ -75,13 +61,6 @@
     "old_price": "432",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/farsh-iz-telyatiny-62804/"
-  },
-  "24513": {
-    "name": "Бефстроганов из говядины с картофельным пюре",
-    "price": "210",
-    "old_price": "350",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/befstroganov-iz-govyadiny-s-kartofelnym-pyure-24513/"
   },
   "21194": {
     "name": "Фарш из цыплят-бройлеров, 500 г",
@@ -104,20 +83,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zalivnoe-iz-indeyki-15275/"
   },
-  "75113": {
-    "name": "Тарталетка \"Клубника с сырным кремом\"",
-    "price": "154",
-    "old_price": "256",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tartaletka-klubnika-s-syrnym-kremom-75113/"
-  },
-  "34100": {
-    "name": "Грудка цыплят-бройлеров",
-    "price": "342",
-    "old_price": "570",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/grudka-tsyplyat-broylerov-34100/"
-  },
   "99858": {
     "name": "Оладьи из тыквы",
     "price": "108",
@@ -125,40 +90,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/oladi-iz-tykvy-99858/"
   },
-  "33233": {
-    "name": "Хлеб \"Заварной с клюквой\", нарезка",
-    "price": "73",
-    "old_price": "122",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-zavarnoy-s-klyukvoy-33233/"
-  },
-  "83055": {
-    "name": "Изделие х/б \"Полбяной цельнозер. мультизлак.\", нарезка",
-    "price": "80",
-    "old_price": "134",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-polbyanoy-tselnozer-multizlak--83055/"
-  },
   "69824": {
     "name": "Скумбрия холодного копчения кусочки (отборные), 250 г",
     "price": "306",
     "old_price": "510",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/skumbriya-kholodnogo-kopcheniya-kusochki-otbornye-69824/"
-  },
-  "65395": {
-    "name": "Сочники с творогом (набор 250 г)",
-    "price": "222",
-    "old_price": "370",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sochniki-s-tvorogom-nabor-250-g-65395/"
-  },
-  "96749": {
-    "name": "Салат винегрет, 300 г",
-    "price": "136",
-    "old_price": "227",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-vinegret-96749/"
   },
   "76248": {
     "name": "Десерт \"Морковный на двоих\" с сырно-сливочным кремом, 300 г",
@@ -173,13 +110,6 @@
     "old_price": "433",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotlety-iz-myasa-tsyplyenka-broylera-i-indeyki-s-motsarelloy-97552/"
-  },
-  "77116": {
-    "name": "Чизкейк \"Домашний\" с вишней",
-    "price": "437",
-    "old_price": "728",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chizkeyk-domashniy-s-vishney-77116/"
   },
   "126793": {
     "name": "Кранч \"Калининградский\" с маком",
@@ -201,13 +131,6 @@
     "old_price": "142",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ayran-rostagroeksport-1-1-l-116410/"
-  },
-  "85030": {
-    "name": "Салат \"Оливье\" с говядиной, 600 г",
-    "price": "594",
-    "old_price": "990",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-olive-s-govyadinoy-85030/"
   },
   "123169": {
     "name": "Кнели из мяса цыплёнка-бройлера с овощами",
