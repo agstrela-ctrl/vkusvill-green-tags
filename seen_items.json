@@ -13,13 +13,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/baton-molodezhnaya-klassika-113571/"
   },
-  "40527": {
-    "name": "Салат \"Филадельфия\"",
-    "price": "182",
-    "old_price": "303",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-filadelfiya-40527/"
-  },
   "126078": {
     "name": "Паста Ризони с форелью в сливочном соусе",
     "price": "232",
@@ -187,12 +180,5 @@
     "old_price": "234",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-nenapoleon-s-kokosovym-kremom-123947/"
-  },
-  "126625": {
-    "name": "Голень цыпленка-бройлера Петелинка охл., ~ 850г",
-    "price": "275",
-    "old_price": "459",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/golen-tsyplenka-broylera-petelinka-okhl-126625/"
   }
 }
