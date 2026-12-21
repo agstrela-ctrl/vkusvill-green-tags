@@ -1,11 +1,4 @@
 {
-  "65012": {
-    "name": "Томаты сливка красные Фламенко",
-    "price": "237",
-    "old_price": "395",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tomaty-slivka-krasnye-flamenko-65012/"
-  },
   "113571": {
     "name": "Батон \"Молодежная классика\", нарезка",
     "price": "38",
@@ -19,6 +12,13 @@
     "old_price": "98",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morkov-mytaya-18735/"
+  },
+  "95045": {
+    "name": "Куриные сердечки жареные с луком",
+    "price": "191",
+    "old_price": "318",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kurinye-serdechki-zharenye-s-lukom-95045/"
   },
   "126528": {
     "name": "Зефир Старинные Лакомства на сиропе топинамбура со вкусом кофе, 200г",
