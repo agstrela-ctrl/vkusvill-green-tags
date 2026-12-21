@@ -1,10 +1,45 @@
 {
+  "127234": {
+    "name": "Пиццета с шампиньонами, сыром и укропом",
+    "price": "107",
+    "old_price": "178",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pitstseta-s-shampinonami-127234/"
+  },
+  "93949": {
+    "name": "Куриное филе в хрустящей корочке с кисло-сладким соусом",
+    "price": "168",
+    "old_price": "280",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kurinoe-file-v-khrustyashchey-korochke-s-kislo-sladkim-sousom-93949/"
+  },
   "113571": {
     "name": "Батон \"Молодежная классика\", нарезка",
     "price": "38",
     "old_price": "63",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/baton-molodezhnaya-klassika-113571/"
+  },
+  "22459": {
+    "name": "Хлебцы \"Зерновые\"",
+    "price": "89",
+    "old_price": "148",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khlebtsy-zernovye-22459/"
+  },
+  "98052": {
+    "name": "Паста Орзо с куриными фрикадельками",
+    "price": "126",
+    "old_price": "210",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pasta-orzo-s-kurinymi-frikadelkami-98052/"
+  },
+  "73475": {
+    "name": "Торт \"Бенто\" с клубникой (С Днем Рождения)",
+    "price": "332",
+    "old_price": "554",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-bento-s-klubnikoy-s-dnem-rozhdeniya-73475/"
   },
   "69824": {
     "name": "Скумбрия холодного копчения кусочки (отборные), 250 г",
@@ -13,12 +48,61 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/skumbriya-kholodnogo-kopcheniya-kusochki-otbornye-69824/"
   },
+  "123169": {
+    "name": "Кнели из мяса цыплёнка-бройлера с овощами",
+    "price": "173",
+    "old_price": "288",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kneli-iz-myasa-tsyplyenka-broylera-s-ovoshchami-123169/"
+  },
+  "80342": {
+    "name": "Рогалик сдобный с вишневой начинкой",
+    "price": "64",
+    "old_price": "107",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/rogalik-sdobnyy-s-vishnevoy-nachinkoy-80342/"
+  },
   "97552": {
     "name": "Котлеты из мяса цыплёнка-бройлера и индейки с моцареллой",
     "price": "260",
     "old_price": "433",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotlety-iz-myasa-tsyplyenka-broylera-i-indeyki-s-motsarelloy-97552/"
+  },
+  "95536": {
+    "name": "Куриная котлета-гриль с гречкой",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kurinaya-kotleta-gril-s-grechkoy-95536/"
+  },
+  "848": {
+    "name": "Торт \"Наполеон\"",
+    "price": "212",
+    "old_price": "354",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-napoleon-848/"
+  },
+  "125477": {
+    "name": "Салат с фасолью и куриной ветчиной",
+    "price": "159",
+    "old_price": "265",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
+  },
+  "122736": {
+    "name": "Филе индейки гриль с кускусом и брокколи",
+    "price": "234",
+    "old_price": "390",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/file-indeyki-gril-s-kuskusom-i-brokkoli-122736/"
+  },
+  "118102": {
+    "name": "Шашлык из свиного окорока с аджапсандали",
+    "price": "498",
+    "old_price": "830",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shashlyk-iz-svinogo-okoroka-s-adzhapsandali-118102/"
   },
   "100370": {
     "name": "Хлеб Хлебный дом Тостовый нарезка 350 г",
@@ -33,12 +117,5 @@
     "old_price": "142",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ayran-rostagroeksport-1-1-l-116410/"
-  },
-  "123169": {
-    "name": "Кнели из мяса цыплёнка-бройлера с овощами",
-    "price": "173",
-    "old_price": "288",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kneli-iz-myasa-tsyplyenka-broylera-s-ovoshchami-123169/"
   }
 }
