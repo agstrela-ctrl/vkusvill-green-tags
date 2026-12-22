@@ -1,58 +1,9 @@
 {
-  "19080": {
-    "name": "Хлеб \"Донской\", нарезка",
-    "price": "30",
-    "old_price": "50",
+  "16025": {
+    "name": "Яблоко Симиренко",
+    "price": "117",
+    "old_price": "195",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
-  },
-  "128321": {
-    "name": "Хлеб \"Солнечный\" со льном, на закваске",
-    "price": "71",
-    "old_price": "118",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-solnechnyy-so-lnom-128321/"
-  },
-  "83512": {
-    "name": "Хлеб \"Домашний на закваске\" с сем. льна, нарезка",
-    "price": "71",
-    "old_price": "118",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-domashniy-na-zakvaske-s-sem-lna-83512/"
-  },
-  "113574": {
-    "name": "Батон \"Сдобный\" на сливочном масле",
-    "price": "47",
-    "old_price": "79",
-    "discount": "41",
-    "link": "https://vkusvill.ru/goods/baton-sdobnyy-na-slivochnom-masle-113574/"
-  },
-  "69091": {
-    "name": "Изделие цельнозерновое без муки \"Полбяной с пажитником\"",
-    "price": "50",
-    "old_price": "83",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-tselnozernovoe-bez-muki-polbyanoy-s-pazhitnikom-69091/"
-  },
-  "79479": {
-    "name": "Сосиски куриные с картофельным пюре",
-    "price": "157",
-    "old_price": "261",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sosiski-kurinye-s-kartofelnym-pyure-79479/"
-  },
-  "118336": {
-    "name": "Перепела в беконе с картофелем мини",
-    "price": "960",
-    "old_price": "1600",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/perepela-v-bekone-s-kartofelem-mini-118336/"
-  },
-  "127617": {
-    "name": "Грибы шиитаке в томатно-перечной заливке",
-    "price": "137",
-    "old_price": "228",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/griby-shiitake-v-tomatno-perechnoy-zalivke-127617/"
+    "link": "https://vkusvill.ru/goods/yabloko-simirenko-16025/"
   }
 }
