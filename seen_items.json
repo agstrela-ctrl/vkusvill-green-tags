@@ -20,13 +20,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tartin-pshenichnyy-32936/"
   },
-  "66903": {
-    "name": "Гречка по-купечески",
-    "price": "150",
-    "old_price": "250",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/grechka-po-kupecheski-66903/"
-  },
   "70323": {
     "name": "Форель малосоленая ломтики с укропом, 100 г",
     "price": "218",
@@ -76,13 +69,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-tselnozer-bez-muki-tselebnyy-s-tsikoriem-17243/"
   },
-  "37319": {
-    "name": "Сэндвич ролл с лососем и шпинатом",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-s-lososem-i-shpinatom-37319/"
-  },
   "113574": {
     "name": "Батон \"Сдобный\" на сливочном масле",
     "price": "47",
@@ -103,13 +89,6 @@
     "old_price": "290",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/oladi-kurinye-28997/"
-  },
-  "102214": {
-    "name": "Бедро цыпленка-бройлера Халяль",
-    "price": "337",
-    "old_price": "562",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bedro-tsyplenka-broylera-khalyal-102214/"
   },
   "108295": {
     "name": "Шаурма с растительным \"мясом\" и печеным картофелем",
@@ -153,13 +132,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pasta-kampanelle-s-kuritsey-i-gribnym-sousom-125099/"
   },
-  "120057": {
-    "name": "Тортилья с отрубями и льном",
-    "price": "41",
-    "old_price": "68",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tortilya-s-otrubyami-i-lnom-120057/"
-  },
   "65170": {
     "name": "Мойва жареная, 200 г",
     "price": "214",
@@ -167,26 +139,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/moyva-zharenaya-65170/"
   },
-  "34511": {
-    "name": "Пенне с грибами и овощами",
-    "price": "125",
-    "old_price": "208",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/penne-s-gribami-i-ovoshchami-34511/"
-  },
   "98952": {
     "name": "Крылья цыпленка-бройлера в соусе \"Терияки\"",
     "price": "346",
     "old_price": "576",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/krylya-tsyplenka-broylera-v-souse-teriyaki-98952/"
-  },
-  "24796": {
-    "name": "Похлебка грибная",
-    "price": "114",
-    "old_price": "190",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pokhlebka-gribnaya-24796/"
   },
   "79479": {
     "name": "Сосиски куриные с картофельным пюре",
@@ -250,6 +208,27 @@
     "old_price": "690",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zapekanka-kartofelnaya-s-baraninoy-115104/"
+  },
+  "128816": {
+    "name": "Рулет куриный с курагой и апельсиновым соусом",
+    "price": "335",
+    "old_price": "558",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/rulet-kurinyy-s-kuragoy-i-apelsinovym-sousom-128816/"
+  },
+  "127617": {
+    "name": "Грибы шиитаке в томатно-перечной заливке",
+    "price": "137",
+    "old_price": "228",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/griby-shiitake-v-tomatno-perechnoy-zalivke-127617/"
+  },
+  "125469": {
+    "name": "Мойва неразделанная холодного копчения, 200 г",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/moyva-nerazdelannaya-kholodnogo-kopcheniya-125469/"
   },
   "75991": {
     "name": "Микс салатный \"Витамикс\" , 150 г",
