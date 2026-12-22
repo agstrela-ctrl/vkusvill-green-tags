@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/forel-malosolenaya-lomtiki-16589/"
   },
-  "18580": {
-    "name": "Бедро цыпленка бройлера",
-    "price": "307",
-    "old_price": "511",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bedro-tsyplenka-broylera-18580/"
-  },
   "61688": {
     "name": "Котлета рыбная с картофельным пюре",
     "price": "173",
@@ -68,20 +61,6 @@
     "old_price": "156",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bulochka-sdobnaya-s-izyumom-bez-glyutena-125690/"
-  },
-  "118572": {
-    "name": "Кекс с лесными ягодами",
-    "price": "163",
-    "old_price": "272",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/keks-s-lesnymi-yagodami-118572/"
-  },
-  "65549": {
-    "name": "Семга слабосоленая ломтики, 100 г",
-    "price": "288",
-    "old_price": "480",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/semga-slabosolenaya-lomtiki-65549/"
   },
   "33473": {
     "name": "Котлеты \"Пожарские\"",
@@ -174,13 +153,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kruassan-klassicheskiy-71035/"
   },
-  "88960": {
-    "name": "Творог мягкий безлактозный \"Черника-Голубика\" 3,8%",
-    "price": "55",
-    "old_price": "91",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-myagkiy-bezlaktoznyy-chernika-golubika-3-88960/"
-  },
   "125598": {
     "name": "Хлеб для брускетт \"Ароматный\" с травами и семен., на закваске",
     "price": "86",
@@ -201,13 +173,6 @@
     "old_price": "286",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lepeshka-s-syrom-i-zelenyu-65193/"
-  },
-  "31906": {
-    "name": "Пирожное \"НеМедовик\", веган",
-    "price": "119",
-    "old_price": "198",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhnoe-nemedovik-31906/"
   },
   "69091": {
     "name": "Изделие цельнозерновое без муки \"Полбяной с пажитником\"",
@@ -230,13 +195,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/moyva-zharenaya-65170/"
   },
-  "84710": {
-    "name": "Гранат зерна, 100 г",
-    "price": "150",
-    "old_price": "250",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/granat-zerna-84710/"
-  },
   "124375": {
     "name": "Клаб-сэндвич с курицей и творожным сыром",
     "price": "198",
@@ -244,54 +202,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/klab-sendvich-s-kuritsey-i-tvorozhnym-syrom-124375/"
   },
-  "121270": {
-    "name": "Гуляш из индейки",
-    "price": "187",
-    "old_price": "312",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/gulyash-iz-indeyki-121270/"
-  },
-  "126013": {
-    "name": "Булочка \"Пиццабон\" с пепперони и сыром моцарелла",
-    "price": "137",
-    "old_price": "228",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bulochka-pitstsabon-s-pepperoni-i-syrom-motsarella-126013/"
-  },
-  "108138": {
-    "name": "Шаурма с грибным жюльеном и курицей",
-    "price": "210",
-    "old_price": "350",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shaurma-s-gribnym-zhyulenom-i-kuritsey-108138/"
-  },
-  "70863": {
-    "name": "Пирожки с рисом, яйцом и зеленым луком",
-    "price": "94",
-    "old_price": "157",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhki-s-risom-70863/"
-  },
   "112643": {
     "name": "Бедра цыплят-бройлеров в чесночном маринаде",
     "price": "354",
     "old_price": "590",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bedra-tsyplyat-broylerov-v-chesnochnom-marinade-112643/"
-  },
-  "126047": {
-    "name": "Булочки для бургера \"Клаб Дуо\", 2 шт",
-    "price": "48",
-    "old_price": "80",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bulochki-dlya-burgera-klab-duo-126047/"
-  },
-  "126793": {
-    "name": "Кранч \"Калининградский\" с маком",
-    "price": "126",
-    "old_price": "210",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kranch-kaliningradskiy-s-makom-126793/"
   },
   "84201": {
     "name": "Хлебец Хлебный дом Стройный рецепт 350 г",
@@ -314,26 +230,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-vitaminnyy-s-limonnoy-zapravkoy-65409/"
   },
-  "124045": {
-    "name": "Тарталетка \"Яблоко-корица\", веган",
-    "price": "130",
-    "old_price": "216",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tartaletka-yabloko-koritsa-124045/"
-  },
   "19645": {
     "name": "Дорадо 400/600 горячего копчения",
     "price": "1530",
     "old_price": "2550",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/dorado-400-600-goryachego-kopcheniya-19645/"
-  },
-  "118859": {
-    "name": "Корзиночка с крем-чиз и малиной",
-    "price": "109",
-    "old_price": "182",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/korzinochka-s-krem-chiz-i-malinoy-118859/"
   },
   "125081": {
     "name": "Крокеты по-французски с грибами и творожным сыром",
