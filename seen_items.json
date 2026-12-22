@@ -97,13 +97,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shaurma-s-rastitelnym-myasom-i-pechenym-kartofelem-108295/"
   },
-  "26904": {
-    "name": "Сэндвич с форелью.",
-    "price": "180",
-    "old_price": "300",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-s-forelyu-26904/"
-  },
   "69091": {
     "name": "Изделие цельнозерновое без муки \"Полбяной с пажитником\"",
     "price": "50",
@@ -180,20 +173,6 @@
     "old_price": "370",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/koryushka-aziatskaya-kholodnogo-kopcheniya-117285/"
-  },
-  "115104": {
-    "name": "Запеканка картофельная с бараниной",
-    "price": "414",
-    "old_price": "690",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zapekanka-kartofelnaya-s-baraninoy-115104/"
-  },
-  "128816": {
-    "name": "Рулет куриный с курагой и апельсиновым соусом",
-    "price": "335",
-    "old_price": "558",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/rulet-kurinyy-s-kuragoy-i-apelsinovym-sousom-128816/"
   },
   "127617": {
     "name": "Грибы шиитаке в томатно-перечной заливке",
