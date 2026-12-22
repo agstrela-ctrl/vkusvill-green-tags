@@ -13,33 +13,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/rulet-fistashkovyy-s-malinoy-22920/"
   },
-  "47061": {
-    "name": "Суп \"Том-ям\"",
-    "price": "296",
-    "old_price": "494",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-tom-yam-47061/"
-  },
-  "39480": {
-    "name": "Запеканка творожная с черникой",
-    "price": "167",
-    "old_price": "278",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zapekanka-tvorozhnaya-s-chernikoy-39480/"
-  },
-  "158": {
-    "name": "Кефир 3,2%, 1000 г",
-    "price": "59",
-    "old_price": "98",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kefir-3-158/"
-  },
   "61281": {
     "name": "Пирог с семгой, брокколи и брынзой",
     "price": "194",
     "old_price": "323",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pirog-s-semgoy-61281/"
+  },
+  "22459": {
+    "name": "Хлебцы \"Зерновые\"",
+    "price": "89",
+    "old_price": "148",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khlebtsy-zernovye-22459/"
   },
   "22487": {
     "name": "Лепешка с зеленью",
@@ -62,13 +48,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-montblan-43826/"
   },
-  "84703": {
-    "name": "Шницель из индейки, 400 г",
-    "price": "263",
-    "old_price": "438",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shnitsel-iz-indeyki-84703/"
-  },
   "39291": {
     "name": "Кефир термостатный 3,2%, 450 г",
     "price": "68",
@@ -90,13 +69,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/golen-tsyplenka-broylera-na-zernovom-otkorme-83026/"
   },
-  "68288": {
-    "name": "Котлета куриная на пару фаршированная брокколи",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-na-paru-farshirovannaya-brokkoli-68288/"
-  },
   "15433": {
     "name": "Молоко 2,5% в бутылке, 450 мл",
     "price": "49",
@@ -104,12 +76,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/moloko-2-15433/"
   },
-  "41152": {
-    "name": "Салат оливье с колбасой без майонеза, 500 г",
-    "price": "353",
-    "old_price": "588",
+  "119539": {
+    "name": "Лепешка Шоти, 300 г",
+    "price": "56",
+    "old_price": "94",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-olive-s-kolbasoy-bez-mayoneza-41152/"
+    "link": "https://vkusvill.ru/goods/lepeshka-shoti-119539/"
+  },
+  "84218": {
+    "name": "Лепешка с чесноком и зеленью 3 шт",
+    "price": "63",
+    "old_price": "105",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/lepeshka-s-chesnokom-i-zelenyu-3-sht-84218/"
   },
   "64465": {
     "name": "Ассорти чизкейков, 4 шт",
