@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/banany-731/"
   },
-  "79663": {
-    "name": "Вода питьевая негазированная, 5 л",
-    "price": "72",
-    "old_price": "120",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/voda-pitevaya-negazirovannaya-79663/"
-  },
   "18735": {
     "name": "Морковь мытая",
     "price": "59",
@@ -26,6 +19,13 @@
     "old_price": "175",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-aysberg-17125/"
+  },
+  "61143": {
+    "name": "Основа для римской пиццы, зам., 180 г",
+    "price": "135",
+    "old_price": "225",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/osnova-dlya-rimskoy-pitstsy-61143/"
   },
   "121979": {
     "name": "Мороженое КусьВилл для собак: яблоко-груша",
