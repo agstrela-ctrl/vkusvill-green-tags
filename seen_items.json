@@ -1,4 +1,11 @@
 {
+  "731": {
+    "name": "Бананы",
+    "price": "103",
+    "old_price": "172",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/banany-731/"
+  },
   "39249": {
     "name": "Чиабатта с курицей, моцареллой и омлетом, кафе",
     "price": "173",
@@ -20,12 +27,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morozhenoe-kusvill-dlya-sobak-yabloko-grusha-121979/"
   },
-  "109582": {
-    "name": "Пирожное картошка \"Жёлудь в гречишном шоколаде\"",
-    "price": "91",
-    "old_price": "152",
+  "58465": {
+    "name": "Булочка с маком и шоколадом",
+    "price": "149",
+    "old_price": "248",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhnoe-kartoshka-zhyelud-v-grechishnom-shokolade-109582/"
+    "link": "https://vkusvill.ru/goods/bulochka-s-makom-i-shokoladom-58465/"
+  },
+  "126378": {
+    "name": "Салат с курицей и маринованными лисичками",
+    "price": "203",
+    "old_price": "338",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-s-kuritsey-i-marinovannymi-lisichkami-126378/"
   },
   "114205": {
     "name": "Мороженое КусьВилл для собак: яблоко-морковь-сельдерей",
