@@ -34,13 +34,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/profitroli-s-rietom-iz-tuntsa-128821/"
   },
-  "119777": {
-    "name": "Йогурт питьевой \"Абрикос\" 1,8%",
-    "price": "62",
-    "old_price": "104",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yogurt-pitevoy-abrikos-1-119777/"
-  },
   "113851": {
     "name": "Капуста очищенная половинка, шт",
     "price": "57",
@@ -54,5 +47,12 @@
     "old_price": "594",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tsyplenok-broyler-dlya-zapekaniya-vkusvill-100190/"
+  },
+  "119777": {
+    "name": "Йогурт питьевой \"Абрикос\" 1,8%",
+    "price": "62",
+    "old_price": "104",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/yogurt-pitevoy-abrikos-1-119777/"
   }
 }
