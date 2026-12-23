@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-astrakhan-97355/"
   },
-  "22870": {
-    "name": "Базилик зеленый, 30 г",
-    "price": "104",
-    "old_price": "174",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bazilik-zelenyy-22870/"
-  },
   "121979": {
     "name": "Мороженое КусьВилл для собак: яблоко-груша",
     "price": "92",
@@ -26,6 +19,13 @@
     "old_price": "288",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-s-kurinoy-vetchinoy-i-sousom-tsezar-122489/"
+  },
+  "22870": {
+    "name": "Базилик зеленый, 30 г",
+    "price": "104",
+    "old_price": "174",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bazilik-zelenyy-22870/"
   },
   "114205": {
     "name": "Мороженое КусьВилл для собак: яблоко-морковь-сельдерей",
