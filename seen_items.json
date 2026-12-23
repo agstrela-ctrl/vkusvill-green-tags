@@ -6,27 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/seld-malosolenaya-file-21849/"
   },
-  "22929": {
-    "name": "Куриное филе запеченное с овощами",
-    "price": "216",
-    "old_price": "360",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kurinoe-file-zapechennoe-s-ovoshchami-22929/"
-  },
-  "97075": {
-    "name": "Оладьи куриные с кабачком, 130 г",
-    "price": "132",
-    "old_price": "220",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/oladi-kurinye-s-kabachkom-97075/"
-  },
-  "92843": {
-    "name": "Биточки из курицы и сыра с запеченным картофелем",
-    "price": "156",
-    "old_price": "260",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bitochki-iz-kuritsy-i-syra-s-zapechennym-kartofelem-92843/"
-  },
   "115477": {
     "name": "Батон без добавления сахара нарезанный, половинка",
     "price": "35",
@@ -47,20 +26,6 @@
     "old_price": "48",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/moloko-detskoe-3-270/"
-  },
-  "128141": {
-    "name": "Булочка \"Маритоццо\" с воздушным кремом и начинкой манго-маракуйя",
-    "price": "130",
-    "old_price": "217",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bulochka-maritotstso-s-vozdushnym-kremom-i-nachinkoy-mango-marakuyya-128141/"
-  },
-  "71616": {
-    "name": "Салат \"Винегрет\", 500 г",
-    "price": "234",
-    "old_price": "390",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-vinegret-71616/"
   },
   "74272": {
     "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
@@ -83,27 +48,6 @@
     "discount": "41",
     "link": "https://vkusvill.ru/goods/baton-sdobnyy-na-slivochnom-masle-113574/"
   },
-  "96749": {
-    "name": "Салат винегрет, 300 г",
-    "price": "136",
-    "old_price": "227",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-vinegret-96749/"
-  },
-  "127287": {
-    "name": "Фрикадельки из мяса цыплят-бройлеров для супа",
-    "price": "159",
-    "old_price": "265",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/frikadelki-iz-myasa-tsyplyat-broylerov-dlya-supa-127287/"
-  },
-  "94474": {
-    "name": "Блинчики с маковой начинкой",
-    "price": "125",
-    "old_price": "208",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/blinchiki-s-makovoy-nachinkoy-94474/"
-  },
   "122780": {
     "name": "Микс салатный \"Тулон\", 180г",
     "price": "91",
@@ -117,13 +61,6 @@
     "old_price": "72",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lavash-armyanskiy-25053/"
-  },
-  "30290": {
-    "name": "Суп \"Рассольник\" с курицей",
-    "price": "149",
-    "old_price": "248",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-rassolnik-s-kuritsey-30290/"
   },
   "47848": {
     "name": "Колбаски из индейки с сыром",
@@ -166,13 +103,6 @@
     "old_price": "455",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/krevetki-korolevskie-ochishch-s-khvostom-varenye-podkopchennye-41-50-okhl-119124/"
-  },
-  "75069": {
-    "name": "Кекс \" Домашний\" с какао, нарезка",
-    "price": "113",
-    "old_price": "188",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/keks-domashniy-s-kakao-75069/"
   },
   "63605": {
     "name": "Онигири с форелью и огурцом",
