@@ -20,13 +20,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-salatnyy-mesklam-125-g-29853/"
   },
-  "20675": {
-    "name": "Укроп в горшочке",
-    "price": "78",
-    "old_price": "130",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ukrop-v-gorshochke-20675/"
-  },
   "128770": {
     "name": "Салат \"Оливье\" с креветками и красной икрой, 300 г",
     "price": "444",
@@ -47,13 +40,6 @@
     "old_price": "153",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morozhenoe-kusvill-dlya-sobak-yabloko-grusha-121979/"
-  },
-  "108239": {
-    "name": "Шоколад Ritter Sport DUO Особый Соленая карамель Шоколадный брауни 218 г",
-    "price": "376",
-    "old_price": "627",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shokolad-ritter-sport-duo-osobyy-solenaya-karamel-shokoladnyy-brauni-218-g-108239/"
   },
   "128821": {
     "name": "Профитроли с риетом из тунца",
@@ -82,6 +68,13 @@
     "old_price": "147",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morozhenoe-kusvill-dlya-sobak-yabloko-morkov-selderey-114205/"
+  },
+  "108239": {
+    "name": "Шоколад Ritter Sport DUO Особый Соленая карамель Шоколадный брауни 218 г",
+    "price": "376",
+    "old_price": "627",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shokolad-ritter-sport-duo-osobyy-solenaya-karamel-shokoladnyy-brauni-218-g-108239/"
   },
   "113851": {
     "name": "Капуста очищенная половинка, шт",
