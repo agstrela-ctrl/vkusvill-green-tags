@@ -6,6 +6,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/mango-egipet-23074/"
   },
+  "738": {
+    "name": "Хурма спелая",
+    "price": "141",
+    "old_price": "235",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khurma-spelaya-738/"
+  },
   "18735": {
     "name": "Морковь мытая",
     "price": "59",
@@ -27,19 +34,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shariki-so-slivochno-rybnym-rietom-s-ikroy-seldi-129898/"
   },
+  "104790": {
+    "name": "Шоколад на меду молочный 46% какао, 70 г",
+    "price": "138",
+    "old_price": "230",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shokolad-na-medu-molochnyy-46-kakao-104790/"
+  },
+  "39669": {
+    "name": "Пирожное \"Тарт лимонный\"",
+    "price": "139",
+    "old_price": "232",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pirozhnoe-tart-limonnyy-39669/"
+  },
   "121979": {
     "name": "Мороженое КусьВилл для собак: яблоко-груша",
     "price": "92",
     "old_price": "153",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morozhenoe-kusvill-dlya-sobak-yabloko-grusha-121979/"
-  },
-  "126378": {
-    "name": "Салат с курицей и маринованными лисичками",
-    "price": "203",
-    "old_price": "338",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-s-kuritsey-i-marinovannymi-lisichkami-126378/"
   },
   "114205": {
     "name": "Мороженое КусьВилл для собак: яблоко-морковь-сельдерей",
