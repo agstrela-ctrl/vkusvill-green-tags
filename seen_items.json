@@ -48,20 +48,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-salatnyy-tulon-122780/"
   },
-  "47848": {
-    "name": "Колбаски из индейки с сыром",
-    "price": "342",
-    "old_price": "570",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kolbaski-iz-indeyki-s-syrom-47848/"
-  },
-  "95691": {
-    "name": "Филе грудки утенка",
-    "price": "761",
-    "old_price": "1269",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-grudki-utenka-95691/"
-  },
   "122745": {
     "name": "Ребрышки барашка в маринаде",
     "price": "825",
@@ -111,13 +97,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/moyva-zharenaya-65170/"
   },
-  "20994": {
-    "name": "Рулет с маковой начинкой, половинка",
-    "price": "100",
-    "old_price": "167",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/rulet-s-makovoy-nachinkoy-20994/"
-  },
   "77063": {
     "name": "Стейк Рибай из говядины с пряным маслом",
     "price": "504",
@@ -131,6 +110,13 @@
     "old_price": "383",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/mintay-file-v-pivnom-klyare-99757/"
+  },
+  "118030": {
+    "name": "Изделие х/б \"Льняной\", на закваске",
+    "price": "113",
+    "old_price": "188",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/izdelie-kh-b-lnyanoy-118030/"
   },
   "115111": {
     "name": "Запеканка картофельная с курицей, томатами и соусом песто",
@@ -146,27 +132,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-rzhano-pshenichnyy-kaliningradskiy-s-klyukvoy-125813/"
   },
-  "67500": {
-    "name": "Хлеб Хлебный дом Геркулес зерновой нарезка 250 г",
-    "price": "59",
-    "old_price": "99",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-khlebnyy-dom-gerkules-zernovoy-narezka-250-g-67500/"
-  },
-  "115097": {
-    "name": "Форель с картофелем и цукини",
-    "price": "900",
-    "old_price": "1500",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/forel-s-kartofelem-i-tsukini-115097/"
-  },
-  "118030": {
-    "name": "Изделие х/б \"Льняной\", на закваске",
-    "price": "113",
-    "old_price": "188",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-lnyanoy-118030/"
-  },
   "121452": {
     "name": "Грибы Ежовики, 125г",
     "price": "225",
@@ -180,5 +145,19 @@
     "old_price": "360",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/griby-svezhie-maytake-118985/"
+  },
+  "67500": {
+    "name": "Хлеб Хлебный дом Геркулес зерновой нарезка 250 г",
+    "price": "59",
+    "old_price": "99",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-khlebnyy-dom-gerkules-zernovoy-narezka-250-g-67500/"
+  },
+  "115097": {
+    "name": "Форель с картофелем и цукини",
+    "price": "900",
+    "old_price": "1500",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/forel-s-kartofelem-i-tsukini-115097/"
   }
 }
