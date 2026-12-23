@@ -1,11 +1,4 @@
 {
-  "22920": {
-    "name": "Рулет фисташковый с малиной",
-    "price": "320",
-    "old_price": "534",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/rulet-fistashkovyy-s-malinoy-22920/"
-  },
   "71035": {
     "name": "Круассан \"Классический\", 35 г (2 шт)",
     "price": "75",
@@ -19,13 +12,6 @@
     "old_price": "280",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lepeshka-s-zelenyu-22487/"
-  },
-  "128141": {
-    "name": "Булочка \"Маритоццо\" с воздушным кремом и начинкой манго-маракуйя",
-    "price": "130",
-    "old_price": "217",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bulochka-maritotstso-s-vozdushnym-kremom-i-nachinkoy-mango-marakuyya-128141/"
   },
   "29853": {
     "name": "Микс салатный \"Месклам\" 125 г",
@@ -69,40 +55,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lepeshka-s-chesnokom-i-zelenyu-3-sht-84218/"
   },
-  "127511": {
-    "name": "Салат \"Большой Цезарь\" с курицей",
-    "price": "666",
-    "old_price": "1110",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-bolshoy-tsezar-s-kuritsey-127511/"
-  },
-  "104554": {
-    "name": "Хлеб Коломенское Бородинский нарезка 400 г",
-    "price": "56",
-    "old_price": "94",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-kolomenskoe-borodinskiy-narezka-400-g-104554/"
-  },
   "128821": {
     "name": "Профитроли с риетом из тунца",
     "price": "179",
     "old_price": "298",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/profitroli-s-rietom-iz-tuntsa-128821/"
-  },
-  "123587": {
-    "name": "Масса творожная с клюквой 16,5%",
-    "price": "63",
-    "old_price": "105",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/massa-tvorozhnaya-s-klyukvoy-16-123587/"
-  },
-  "126793": {
-    "name": "Кранч \"Калининградский\" с маком",
-    "price": "126",
-    "old_price": "210",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kranch-kaliningradskiy-s-makom-126793/"
   },
   "119777": {
     "name": "Йогурт питьевой \"Абрикос\" 1,8%",
