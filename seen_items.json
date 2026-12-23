@@ -1,24 +1,10 @@
 {
-  "731": {
-    "name": "Бананы",
-    "price": "103",
-    "old_price": "172",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/banany-731/"
-  },
   "606": {
     "name": "Морковь",
     "price": "41",
     "old_price": "68",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morkov-606/"
-  },
-  "25023": {
-    "name": "Блинчики \"Цезарь\"",
-    "price": "160",
-    "old_price": "266",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/blinchiki-tsezar-25023/"
   },
   "121979": {
     "name": "Мороженое КусьВилл для собак: яблоко-груша",
