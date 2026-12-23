@@ -20,6 +20,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/moloko-detskoe-3-270/"
   },
+  "48191": {
+    "name": "Запеканка картофельная с мясом, 600 г",
+    "price": "330",
+    "old_price": "550",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/zapekanka-kartofelnaya-s-myasom-48191/"
+  },
   "74272": {
     "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
     "price": "77",
@@ -76,13 +83,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/steyk-ribay-iz-govyadiny-s-pryanym-maslom-77063/"
   },
-  "118030": {
-    "name": "Изделие х/б \"Льняной\", на закваске",
-    "price": "113",
-    "old_price": "188",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-lnyanoy-118030/"
-  },
   "115111": {
     "name": "Запеканка картофельная с курицей, томатами и соусом песто",
     "price": "349",
@@ -97,20 +97,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-rzhano-pshenichnyy-kaliningradskiy-s-klyukvoy-125813/"
   },
-  "121452": {
-    "name": "Грибы Ежовики, 125г",
-    "price": "225",
-    "old_price": "375",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/griby-ezhoviki-121452/"
-  },
-  "118985": {
-    "name": "Грибы свежие Майтаке, 150 г",
-    "price": "216",
-    "old_price": "360",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/griby-svezhie-maytake-118985/"
-  },
   "67500": {
     "name": "Хлеб Хлебный дом Геркулес зерновой нарезка 250 г",
     "price": "59",
@@ -124,5 +110,26 @@
     "old_price": "1500",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/forel-s-kartofelem-i-tsukini-115097/"
+  },
+  "118030": {
+    "name": "Изделие х/б \"Льняной\", на закваске",
+    "price": "113",
+    "old_price": "188",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/izdelie-kh-b-lnyanoy-118030/"
+  },
+  "121452": {
+    "name": "Грибы Ежовики, 125г",
+    "price": "225",
+    "old_price": "375",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/griby-ezhoviki-121452/"
+  },
+  "118985": {
+    "name": "Грибы свежие Майтаке, 150 г",
+    "price": "216",
+    "old_price": "360",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/griby-svezhie-maytake-118985/"
   }
 }
