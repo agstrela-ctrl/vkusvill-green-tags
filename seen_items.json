@@ -1,11 +1,4 @@
 {
-  "21849": {
-    "name": "Сельдь малосоленая филе, 200 г",
-    "price": "111",
-    "old_price": "185",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/seld-malosolenaya-file-21849/"
-  },
   "115477": {
     "name": "Батон без добавления сахара нарезанный, половинка",
     "price": "35",
@@ -55,13 +48,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-salatnyy-tulon-122780/"
   },
-  "25053": {
-    "name": "Лаваш \"Армянский\", 160 г",
-    "price": "43",
-    "old_price": "72",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lavash-armyanskiy-25053/"
-  },
   "47848": {
     "name": "Колбаски из индейки с сыром",
     "price": "342",
@@ -83,33 +69,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/rebryshki-barashka-v-marinade-122745/"
   },
-  "38639": {
-    "name": "Скумбрия без головы горячего копчения",
-    "price": "1092",
-    "old_price": "1820",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/skumbriya-bez-golovy-goryachego-kopcheniya-38639/"
-  },
   "123426": {
     "name": "Круассаны-мини смородина-черника, 6 шт.",
     "price": "207",
     "old_price": "345",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kruassany-mini-smorodina-chernika-123426/"
-  },
-  "119124": {
-    "name": "Креветки \"Королевские\" очищ. с хвостом вареные подкопченные 41/50 охл., 150 г",
-    "price": "273",
-    "old_price": "455",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krevetki-korolevskie-ochishch-s-khvostom-varenye-podkopchennye-41-50-okhl-119124/"
-  },
-  "63605": {
-    "name": "Онигири с форелью и огурцом",
-    "price": "138",
-    "old_price": "230",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/onigiri-s-forelyu-i-ogurtsom-63605/"
   },
   "69555": {
     "name": "Батон Хлебный Дом Утренний нарезанный 400 г",
