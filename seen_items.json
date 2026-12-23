@@ -34,33 +34,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shariki-so-slivochno-rybnym-rietom-s-ikroy-seldi-129898/"
   },
-  "53190": {
-    "name": "Пирожки слоеные с капустой",
-    "price": "127",
-    "old_price": "212",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhki-sloenye-s-kapustoy-53190/"
-  },
   "65992": {
     "name": "Хлеб \"Гречневый\" с луком, бездрожжевой",
     "price": "63",
     "old_price": "105",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-grechnevyy-s-lukom-65992/"
-  },
-  "58080": {
-    "name": "Салат сельдь под шубой, 500 г",
-    "price": "305",
-    "old_price": "508",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-seld-pod-shuboy-58080/"
-  },
-  "121045": {
-    "name": "Трубочки с курицей и шпинатом, 4 шт",
-    "price": "220",
-    "old_price": "367",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/trubochki-s-kuritsey-i-shpinatom-121045/"
   },
   "20675": {
     "name": "Укроп в горшочке",
@@ -83,13 +62,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-tostovyy-s-lnom-i-kunzhutom-49979/"
   },
-  "70863": {
-    "name": "Пирожки с рисом, яйцом и зеленым луком",
-    "price": "94",
-    "old_price": "157",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhki-s-risom-70863/"
-  },
   "109184": {
     "name": "Жюльен грибной с картофелем бэби постный",
     "price": "180",
@@ -97,26 +69,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zhyulen-gribnoy-s-kartofelem-bebi-postnyy-109184/"
   },
-  "25023": {
-    "name": "Блинчики \"Цезарь\"",
-    "price": "160",
-    "old_price": "266",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/blinchiki-tsezar-25023/"
-  },
   "125448": {
     "name": "Хлеб “Медово-солодовый”, на закваске",
     "price": "64",
     "old_price": "107",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-medovo-solodovyy-125448/"
-  },
-  "118781": {
-    "name": "Брокколи по-сычуаньски",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/brokkoli-po-sychuanski-118781/"
   },
   "121979": {
     "name": "Мороженое КусьВилл для собак: яблоко-груша",
