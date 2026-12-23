@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/moloko-tselnoe-v-butylke-17736/"
   },
-  "71035": {
-    "name": "Круассан \"Классический\", 35 г (2 шт)",
-    "price": "75",
-    "old_price": "125",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kruassan-klassicheskiy-71035/"
-  },
   "29853": {
     "name": "Микс салатный \"Месклам\" 125 г",
     "price": "177",
@@ -48,6 +41,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/profitroli-s-rietom-iz-tuntsa-128821/"
   },
+  "113851": {
+    "name": "Капуста очищенная половинка, шт",
+    "price": "57",
+    "old_price": "95",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kapusta-ochishchennaya-polovinka-113851/"
+  },
   "115734": {
     "name": "Слойка с сыром, зам, ВЕС",
     "price": "1070",
@@ -75,12 +75,5 @@
     "old_price": "627",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shokolad-ritter-sport-duo-osobyy-solenaya-karamel-shokoladnyy-brauni-218-g-108239/"
-  },
-  "113851": {
-    "name": "Капуста очищенная половинка, шт",
-    "price": "57",
-    "old_price": "95",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kapusta-ochishchennaya-polovinka-113851/"
   }
 }
