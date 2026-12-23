@@ -20,12 +20,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-aysberg-17125/"
   },
-  "61143": {
-    "name": "Основа для римской пиццы, зам., 180 г",
-    "price": "135",
-    "old_price": "225",
+  "25023": {
+    "name": "Блинчики \"Цезарь\"",
+    "price": "160",
+    "old_price": "266",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/osnova-dlya-rimskoy-pitstsy-61143/"
+    "link": "https://vkusvill.ru/goods/blinchiki-tsezar-25023/"
   },
   "121979": {
     "name": "Мороженое КусьВилл для собак: яблоко-груша",
@@ -33,6 +33,20 @@
     "old_price": "153",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morozhenoe-kusvill-dlya-sobak-yabloko-grusha-121979/"
+  },
+  "58080": {
+    "name": "Салат сельдь под шубой, 500 г",
+    "price": "305",
+    "old_price": "508",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-seld-pod-shuboy-58080/"
+  },
+  "115734": {
+    "name": "Слойка с сыром, зам, ВЕС",
+    "price": "1070",
+    "old_price": "1783",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sloyka-s-syrom-115734/"
   },
   "114205": {
     "name": "Мороженое КусьВилл для собак: яблоко-морковь-сельдерей",
