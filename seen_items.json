@@ -1,4 +1,18 @@
 {
+  "17125": {
+    "name": "Салат Айсберг, 200 г",
+    "price": "105",
+    "old_price": "175",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-aysberg-17125/"
+  },
+  "17081": {
+    "name": "Тыква очищенная в в/у",
+    "price": "102",
+    "old_price": "170",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tykva-ochishchennaya-v-v-u-17081/"
+  },
   "121979": {
     "name": "Мороженое КусьВилл для собак: яблоко-груша",
     "price": "92",
