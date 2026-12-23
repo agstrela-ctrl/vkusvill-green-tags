@@ -27,26 +27,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ovoshchnoy-miks-vitaminnoe-trio-105788/"
   },
+  "39249": {
+    "name": "Чиабатта с курицей, моцареллой и омлетом, кафе",
+    "price": "173",
+    "old_price": "288",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/chiabatta-s-kuritsey-39249/"
+  },
   "129898": {
     "name": "Шарики со сливочно-рыбным риетом с икрой сельди",
     "price": "185",
     "old_price": "308",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shariki-so-slivochno-rybnym-rietom-s-ikroy-seldi-129898/"
-  },
-  "65992": {
-    "name": "Хлеб \"Гречневый\" с луком, бездрожжевой",
-    "price": "63",
-    "old_price": "105",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-grechnevyy-s-lukom-65992/"
-  },
-  "20675": {
-    "name": "Укроп в горшочке",
-    "price": "78",
-    "old_price": "130",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ukrop-v-gorshochke-20675/"
   },
   "125477": {
     "name": "Салат с фасолью и куриной ветчиной",
@@ -55,13 +48,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
   },
-  "49979": {
-    "name": "Изделие х/б \"Тостовый с льном и кунжутом\", нарезка",
-    "price": "62",
-    "old_price": "103",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-tostovyy-s-lnom-i-kunzhutom-49979/"
-  },
   "109184": {
     "name": "Жюльен грибной с картофелем бэби постный",
     "price": "180",
@@ -69,26 +55,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zhyulen-gribnoy-s-kartofelem-bebi-postnyy-109184/"
   },
-  "125448": {
-    "name": "Хлеб “Медово-солодовый”, на закваске",
-    "price": "64",
-    "old_price": "107",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-medovo-solodovyy-125448/"
-  },
   "121979": {
     "name": "Мороженое КусьВилл для собак: яблоко-груша",
     "price": "92",
     "old_price": "153",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morozhenoe-kusvill-dlya-sobak-yabloko-grusha-121979/"
-  },
-  "84201": {
-    "name": "Хлебец Хлебный дом Стройный рецепт 350 г",
-    "price": "65",
-    "old_price": "108",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khlebets-khlebnyy-dom-stroynyy-retsept-350-g-84201/"
   },
   "123910": {
     "name": "Сэндвич \"Вкусмаффин\" с яйцом и беконом",
@@ -110,12 +82,5 @@
     "old_price": "627",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shokolad-ritter-sport-duo-osobyy-solenaya-karamel-shokoladnyy-brauni-218-g-108239/"
-  },
-  "113851": {
-    "name": "Капуста очищенная половинка, шт",
-    "price": "57",
-    "old_price": "95",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kapusta-ochishchennaya-polovinka-113851/"
   }
 }
