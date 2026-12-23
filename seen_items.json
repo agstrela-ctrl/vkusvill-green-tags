@@ -6,6 +6,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/banany-731/"
   },
+  "23074": {
+    "name": "Манго Египет",
+    "price": "273",
+    "old_price": "455",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/mango-egipet-23074/"
+  },
   "738": {
     "name": "Хурма спелая",
     "price": "141",
@@ -54,12 +61,5 @@
     "old_price": "147",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morozhenoe-kusvill-dlya-sobak-yabloko-morkov-selderey-114205/"
-  },
-  "108239": {
-    "name": "Шоколад Ritter Sport DUO Особый Соленая карамель Шоколадный брауни 218 г",
-    "price": "376",
-    "old_price": "627",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shokolad-ritter-sport-duo-osobyy-solenaya-karamel-shokoladnyy-brauni-218-g-108239/"
   }
 }
