@@ -1,4 +1,11 @@
 {
+  "17736": {
+    "name": "Молоко цельное в бутылке, 900 мл",
+    "price": "66",
+    "old_price": "110",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/moloko-tselnoe-v-butylke-17736/"
+  },
   "71035": {
     "name": "Круассан \"Классический\", 35 г (2 шт)",
     "price": "75",
@@ -13,19 +20,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-salatnyy-mesklam-125-g-29853/"
   },
+  "20675": {
+    "name": "Укроп в горшочке",
+    "price": "78",
+    "old_price": "130",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ukrop-v-gorshochke-20675/"
+  },
   "128770": {
     "name": "Салат \"Оливье\" с креветками и красной икрой, 300 г",
     "price": "444",
     "old_price": "740",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-olive-s-krevetkami-i-krasnoy-ikroy-128770/"
-  },
-  "115734": {
-    "name": "Слойка с сыром, зам, ВЕС",
-    "price": "1070",
-    "old_price": "1783",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sloyka-s-syrom-115734/"
   },
   "84218": {
     "name": "Лепешка с чесноком и зеленью 3 шт",
@@ -34,13 +41,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lepeshka-s-chesnokom-i-zelenyu-3-sht-84218/"
   },
-  "120641": {
-    "name": "Блинчики с творожным сыром и форелью, зам.",
-    "price": "270",
-    "old_price": "450",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/blinchiki-s-tvorozhnym-syrom-i-forelyu-120641/"
-  },
   "121979": {
     "name": "Мороженое КусьВилл для собак: яблоко-груша",
     "price": "92",
@@ -48,12 +48,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morozhenoe-kusvill-dlya-sobak-yabloko-grusha-121979/"
   },
-  "114205": {
-    "name": "Мороженое КусьВилл для собак: яблоко-морковь-сельдерей",
-    "price": "88",
-    "old_price": "147",
+  "108239": {
+    "name": "Шоколад Ritter Sport DUO Особый Соленая карамель Шоколадный брауни 218 г",
+    "price": "376",
+    "old_price": "627",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/morozhenoe-kusvill-dlya-sobak-yabloko-morkov-selderey-114205/"
+    "link": "https://vkusvill.ru/goods/shokolad-ritter-sport-duo-osobyy-solenaya-karamel-shokoladnyy-brauni-218-g-108239/"
   },
   "128821": {
     "name": "Профитроли с риетом из тунца",
@@ -61,6 +61,27 @@
     "old_price": "298",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/profitroli-s-rietom-iz-tuntsa-128821/"
+  },
+  "115734": {
+    "name": "Слойка с сыром, зам, ВЕС",
+    "price": "1070",
+    "old_price": "1783",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sloyka-s-syrom-115734/"
+  },
+  "120641": {
+    "name": "Блинчики с творожным сыром и форелью, зам.",
+    "price": "270",
+    "old_price": "450",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/blinchiki-s-tvorozhnym-syrom-i-forelyu-120641/"
+  },
+  "114205": {
+    "name": "Мороженое КусьВилл для собак: яблоко-морковь-сельдерей",
+    "price": "88",
+    "old_price": "147",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/morozhenoe-kusvill-dlya-sobak-yabloko-morkov-selderey-114205/"
   },
   "113851": {
     "name": "Капуста очищенная половинка, шт",
