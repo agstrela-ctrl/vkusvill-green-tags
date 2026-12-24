@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
   },
-  "40564": {
-    "name": "Салат оливье с колбасой, 500 г",
-    "price": "336",
-    "old_price": "560",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-olive-s-kolbasoy-40564/"
-  },
   "26904": {
     "name": "Сэндвич с форелью.",
     "price": "180",
@@ -26,6 +19,13 @@
     "old_price": "508",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bitochki-iz-kuritsy-i-kapusty-76795/"
+  },
+  "121449": {
+    "name": "Паста Тортильони с курицей и сыром в сливочно-томатном соусе",
+    "price": "185",
+    "old_price": "308",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pasta-tortiloni-s-kuritsey-i-syrom-v-slivochno-tomatnom-souse-121449/"
   },
   "127276": {
     "name": "Тушка цыпленка-бройлера на зерновом откорме \"Рождественское чудо\"",
