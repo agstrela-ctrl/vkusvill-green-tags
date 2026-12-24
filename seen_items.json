@@ -27,26 +27,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zapekanka-kartofelnaya-s-myasom-48191/"
   },
-  "74272": {
-    "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
-    "price": "77",
-    "old_price": "128",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
-  },
   "62414": {
     "name": "Котлеты куриные",
     "price": "258",
     "old_price": "430",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotlety-kurinye-62414/"
-  },
-  "122780": {
-    "name": "Микс салатный \"Тулон\", 180г",
-    "price": "91",
-    "old_price": "152",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-salatnyy-tulon-122780/"
   },
   "122745": {
     "name": "Ребрышки барашка в маринаде",
@@ -89,13 +75,6 @@
     "old_price": "148",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-rzhano-pshenichnyy-kaliningradskiy-s-klyukvoy-125813/"
-  },
-  "67500": {
-    "name": "Хлеб Хлебный дом Геркулес зерновой нарезка 250 г",
-    "price": "59",
-    "old_price": "99",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-khlebnyy-dom-gerkules-zernovoy-narezka-250-g-67500/"
   },
   "115097": {
     "name": "Форель с картофелем и цукини",
