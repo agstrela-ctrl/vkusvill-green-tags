@@ -1,24 +1,17 @@
 {
-  "115477": {
-    "name": "Батон без добавления сахара нарезанный, половинка",
-    "price": "35",
-    "old_price": "58",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/baton-bez-dobavleniya-sakhara-narezannyy-115477/"
-  },
-  "22459": {
-    "name": "Хлебцы \"Зерновые\"",
-    "price": "89",
-    "old_price": "148",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khlebtsy-zernovye-22459/"
-  },
   "19080": {
     "name": "Хлеб \"Донской\", нарезка",
     "price": "30",
     "old_price": "50",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
+  },
+  "40564": {
+    "name": "Салат оливье с колбасой, 500 г",
+    "price": "336",
+    "old_price": "560",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-olive-s-kolbasoy-40564/"
   },
   "26904": {
     "name": "Сэндвич с форелью.",
@@ -27,6 +20,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-s-forelyu-26904/"
   },
+  "76795": {
+    "name": "Биточки из курицы и капусты, 480 г",
+    "price": "305",
+    "old_price": "508",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bitochki-iz-kuritsy-i-kapusty-76795/"
+  },
   "127276": {
     "name": "Тушка цыпленка-бройлера на зерновом откорме \"Рождественское чудо\"",
     "price": "398",
@@ -34,12 +34,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tushka-tsyplenka-broylera-na-zernovom-otkorme-rozhdestvenskoe-chudo-127276/"
   },
-  "111347": {
-    "name": "Рулетики из цыпленка-бройлера \"По-грузински\"",
-    "price": "311",
-    "old_price": "519",
+  "53190": {
+    "name": "Пирожки слоеные с капустой",
+    "price": "127",
+    "old_price": "212",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/ruletiki-iz-tsyplenka-broylera-po-gruzinski-111347/"
+    "link": "https://vkusvill.ru/goods/pirozhki-sloenye-s-kapustoy-53190/"
   },
   "118975": {
     "name": "Изделие х/б \"Заварной\" с солодом, нарезка",
@@ -48,26 +48,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-zavarnoy-s-solodom-118975/"
   },
-  "122745": {
-    "name": "Ребрышки барашка в маринаде",
-    "price": "825",
-    "old_price": "1375",
+  "125099": {
+    "name": "Паста Кампанелле с курицей и грибным соусом",
+    "price": "221",
+    "old_price": "368",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/rebryshki-barashka-v-marinade-122745/"
+    "link": "https://vkusvill.ru/goods/pasta-kampanelle-s-kuritsey-i-gribnym-sousom-125099/"
   },
-  "125687": {
-    "name": "Хлеб \"Тыквенный\" с семечками",
-    "price": "80",
-    "old_price": "133",
+  "118342": {
+    "name": "Боул с курицей \"Терияки\", киноа и азиатским соусом",
+    "price": "203",
+    "old_price": "338",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-tykvennyy-s-semechkami-125687/"
+    "link": "https://vkusvill.ru/goods/boul-s-kuritsey-teriyaki-118342/"
   },
-  "117221": {
-    "name": "Сэндвич ролл \"Цезарь\" с креветками",
-    "price": "192",
-    "old_price": "320",
+  "39461": {
+    "name": "Салат мимоза, 300 г",
+    "price": "293",
+    "old_price": "488",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-tsezar-s-krevetkami-117221/"
+    "link": "https://vkusvill.ru/goods/salat-mimoza-39461/"
   },
   "26198": {
     "name": "Изделие х/б \"Бородинский\" бездрожжевой",
@@ -75,6 +75,13 @@
     "old_price": "82",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-borodinskiy-bezdrozhzhevoy-26198/"
+  },
+  "115004": {
+    "name": "Чиабатта с жюльеном из курицы и грибов",
+    "price": "185",
+    "old_price": "308",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/chiabatta-s-zhyulenom-iz-kuritsy-i-gribov-115004/"
   },
   "123009": {
     "name": "Хлеб \"Солодовый\" с гречневой мукой, нарезка",
