@@ -1,24 +1,10 @@
 {
-  "25292": {
-    "name": "Салат \"Сельдь под шубой\", 180 г",
-    "price": "139",
-    "old_price": "231",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-seld-pod-shuboy-25292/"
-  },
   "61602": {
     "name": "Суп с куриными фрикадельками и пастой \"Звездочки\"",
     "price": "136",
     "old_price": "226",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-s-kurinymi-frikadelkami-i-pastoy-zvezdochki-61602/"
-  },
-  "106756": {
-    "name": "Хлеб \"Монж\", нарезка",
-    "price": "77",
-    "old_price": "128",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-monzh-106756/"
   },
   "97075": {
     "name": "Оладьи куриные с кабачком, 130 г",
@@ -33,13 +19,6 @@
     "old_price": "112",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-zernovoy-s-kurkumoy-112775/"
-  },
-  "86806": {
-    "name": "Печеночный пирог с морковью",
-    "price": "144",
-    "old_price": "240",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pechenochnyy-pirog-s-morkovyu-86806/"
   },
   "115477": {
     "name": "Батон без добавления сахара нарезанный, половинка",
@@ -69,13 +48,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/govyadina-dlya-tusheniya-68672/"
   },
-  "96749": {
-    "name": "Салат винегрет, 300 г",
-    "price": "136",
-    "old_price": "227",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-vinegret-96749/"
-  },
   "25262": {
     "name": "Суп-крем куриный",
     "price": "137",
@@ -96,13 +68,6 @@
     "old_price": "87",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pita-livanskaya-52952/"
-  },
-  "121692": {
-    "name": "Хлеб \"Кукурузный\", нарезка",
-    "price": "74",
-    "old_price": "123",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-kukuruznyy-121692/"
   },
   "125477": {
     "name": "Салат с фасолью и куриной ветчиной",
@@ -138,13 +103,6 @@
     "old_price": "104",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-khlebnyy-dom-tostovyy-narezka-350-g-100370/"
-  },
-  "125690": {
-    "name": "Булочка сдобная с изюмом без глютена",
-    "price": "94",
-    "old_price": "156",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bulochka-sdobnaya-s-izyumom-bez-glyutena-125690/"
   },
   "128312": {
     "name": "Говядина для запекания в маринаде",
