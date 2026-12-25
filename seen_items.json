@@ -13,40 +13,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/baton-bez-dobavleniya-sakhara-narezannyy-115477/"
   },
-  "127511": {
-    "name": "Салат \"Большой Цезарь\" с курицей",
-    "price": "666",
-    "old_price": "1110",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-bolshoy-tsezar-s-kuritsey-127511/"
-  },
   "27676": {
     "name": "Скумбрия \"По-питерски\" с луком, 180 г",
     "price": "176",
     "old_price": "294",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/skumbriya-po-piterski-s-lukom-27676/"
-  },
-  "76038": {
-    "name": "Джекфрут очищенный, 150 г",
-    "price": "276",
-    "old_price": "460",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/dzhekfrut-ochishchennyy-76038/"
-  },
-  "112904": {
-    "name": "Рулет шоколадный \"Черничная магия\"",
-    "price": "239",
-    "old_price": "398",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/rulet-shokoladnyy-chernichnaya-magiya-112904/"
-  },
-  "125302": {
-    "name": "Мармелад желейный со вкусом \"Колы\", ВЕС",
-    "price": "873",
-    "old_price": "1455",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/marmelad-zheleynyy-so-vkusom-koly-125302/"
   },
   "94016": {
     "name": "Колбаса из курицы и индейки Легкая, нарезка",
@@ -62,13 +34,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kolbasa-varenaya-s-molokom-113786/"
   },
-  "61602": {
-    "name": "Суп с куриными фрикадельками и пастой \"Звездочки\"",
-    "price": "136",
-    "old_price": "226",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-s-kurinymi-frikadelkami-i-pastoy-zvezdochki-61602/"
-  },
   "124126": {
     "name": "Десерт \"Тирамису\" с семенами чиа, 120 г",
     "price": "139",
@@ -82,6 +47,13 @@
     "old_price": "408",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kolbasa-varenaya-yazykovaya-76753/"
+  },
+  "125302": {
+    "name": "Мармелад желейный со вкусом \"Колы\", ВЕС",
+    "price": "873",
+    "old_price": "1455",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/marmelad-zheleynyy-so-vkusom-koly-125302/"
   },
   "74328": {
     "name": "Ветчина из свинины Рублевский для завтрака 400 г",
