@@ -6,12 +6,61 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-s-kurinymi-frikadelkami-i-pastoy-zvezdochki-61602/"
   },
+  "119583": {
+    "name": "Куриное филе гриль с овощами",
+    "price": "197",
+    "old_price": "328",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kurinoe-file-gril-s-ovoshchami-119583/"
+  },
   "112775": {
     "name": "Изделие х/б \"Зерновой\" с куркумой",
     "price": "67",
     "old_price": "112",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-zernovoy-s-kurkumoy-112775/"
+  },
+  "76931": {
+    "name": "Онигири с креветкой",
+    "price": "131",
+    "old_price": "218",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/onigiri-s-krevetkoy-76931/"
+  },
+  "21451": {
+    "name": "Омлет с курицей и сыром",
+    "price": "143",
+    "old_price": "238",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/omlet-s-kuritsey-i-syrom-21451/"
+  },
+  "81642": {
+    "name": "Тостовый круассан с курицей и соусом цезарь, кафе",
+    "price": "161",
+    "old_price": "268",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tostovyy-kruassan-s-kuritsey-i-sousom-tsezar-81642/"
+  },
+  "128717": {
+    "name": "Рулет куриный с грибами и медово-горчичным соусом",
+    "price": "209",
+    "old_price": "348",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/rulet-kurinyy-s-gribami-i-medovo-gorchichnym-sousom-128717/"
+  },
+  "63774": {
+    "name": "Минтай жареный филе, 200 г",
+    "price": "244",
+    "old_price": "407",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/mintay-zharenyy-file-63774/"
+  },
+  "61150": {
+    "name": "Ролл с огурцом",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/roll-s-ogurtsom-61150/"
   },
   "52952": {
     "name": "Пита \"Ливанская\"",
@@ -20,12 +69,33 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pita-livanskaya-52952/"
   },
+  "103992": {
+    "name": "Салат \"Тортилла\", 200 г",
+    "price": "185",
+    "old_price": "308",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-tortilla-103992/"
+  },
   "125477": {
     "name": "Салат с фасолью и куриной ветчиной",
     "price": "159",
     "old_price": "265",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
+  },
+  "109196": {
+    "name": "Котлеты куриные 2 шт",
+    "price": "156",
+    "old_price": "260",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kotlety-kurinye-2-sht-109196/"
+  },
+  "65425": {
+    "name": "Креветки жареные, 150 г",
+    "price": "348",
+    "old_price": "580",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/krevetki-zharenye-65425/"
   },
   "72959": {
     "name": "Хлеб Коломенское Даниловский ржано-пшеничный без хлебопекарных дрожжей в нарезке 350 г",
@@ -40,6 +110,13 @@
     "old_price": "104",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-khlebnyy-dom-tostovyy-narezka-350-g-100370/"
+  },
+  "41137": {
+    "name": "Гречневая лапша с индейкой",
+    "price": "210",
+    "old_price": "350",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/grechnevaya-lapsha-s-indeykoy-41137/"
   },
   "74328": {
     "name": "Ветчина из свинины Рублевский для завтрака 400 г",
