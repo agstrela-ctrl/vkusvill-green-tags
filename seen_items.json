@@ -41,20 +41,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-solnechnyy-so-lnom-128321/"
   },
-  "68672": {
-    "name": "Говядина для тушения, 400 г",
-    "price": "293",
-    "old_price": "488",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-dlya-tusheniya-68672/"
-  },
-  "25262": {
-    "name": "Суп-крем куриный",
-    "price": "137",
-    "old_price": "228",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-krem-kurinyy-25262/"
-  },
   "122949": {
     "name": "Сэндвич на \"гречневом\" хлебе с окороком котто и соусом релиш",
     "price": "161",
@@ -75,20 +61,6 @@
     "old_price": "265",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
-  },
-  "126013": {
-    "name": "Булочка \"Пиццабон\" с пепперони и сыром моцарелла",
-    "price": "137",
-    "old_price": "228",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bulochka-pitstsabon-s-pepperoni-i-syrom-motsarella-126013/"
-  },
-  "117686": {
-    "name": "Котлета куриная \"гриль-сувид\" с черным перцем",
-    "price": "110",
-    "old_price": "183",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-gril-suvid-s-chernym-pertsem-117686/"
   },
   "72959": {
     "name": "Хлеб Коломенское Даниловский ржано-пшеничный без хлебопекарных дрожжей в нарезке 350 г",
@@ -124,12 +96,5 @@
     "old_price": "320",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sosiski-kurinye-izbrannye-16540/"
-  },
-  "125448": {
-    "name": "Хлеб “Медово-солодовый”, на закваске",
-    "price": "64",
-    "old_price": "107",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-medovo-solodovyy-125448/"
   }
 }
