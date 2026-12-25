@@ -1,39 +1,4 @@
 {
-  "61602": {
-    "name": "Суп с куриными фрикадельками и пастой \"Звездочки\"",
-    "price": "136",
-    "old_price": "226",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-s-kurinymi-frikadelkami-i-pastoy-zvezdochki-61602/"
-  },
-  "112775": {
-    "name": "Изделие х/б \"Зерновой\" с куркумой",
-    "price": "67",
-    "old_price": "112",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-zernovoy-s-kurkumoy-112775/"
-  },
-  "78002": {
-    "name": "Сардельки с телятиной, ~380 г",
-    "price": "569",
-    "old_price": "949",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sardelki-s-telyatinoy-78002/"
-  },
-  "19626": {
-    "name": "Сыр \"Страчателла\", 200 г",
-    "price": "222",
-    "old_price": "370",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/syr-strachatella-19626/"
-  },
-  "65890": {
-    "name": "Сыр \"Страчателла\" 150 г",
-    "price": "178",
-    "old_price": "297",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/syr-strachatella-150-g-65890/"
-  },
   "61150": {
     "name": "Ролл с огурцом",
     "price": "179",
@@ -47,13 +12,6 @@
     "old_price": "87",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pita-livanskaya-52952/"
-  },
-  "103992": {
-    "name": "Салат \"Тортилла\", 200 г",
-    "price": "185",
-    "old_price": "308",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-tortilla-103992/"
   },
   "125477": {
     "name": "Салат с фасолью и куриной ветчиной",
@@ -75,13 +33,6 @@
     "old_price": "104",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-khlebnyy-dom-tostovyy-narezka-350-g-100370/"
-  },
-  "41137": {
-    "name": "Гречневая лапша с индейкой",
-    "price": "210",
-    "old_price": "350",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/grechnevaya-lapsha-s-indeykoy-41137/"
   },
   "74328": {
     "name": "Ветчина из свинины Рублевский для завтрака 400 г",
