@@ -76,20 +76,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotlety-iz-myasa-tsyplyat-broylerov-s-syrom-suluguni-i-bazilikom-115459/"
   },
-  "94016": {
-    "name": "Колбаса из курицы и индейки Легкая, нарезка",
-    "price": "122",
-    "old_price": "203",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kolbasa-iz-kuritsy-i-indeyki-legkaya-94016/"
-  },
-  "89997": {
-    "name": "Капуста тушеная с овощами",
-    "price": "114",
-    "old_price": "190",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kapusta-tushenaya-s-ovoshchami-89997/"
-  },
   "65460": {
     "name": "Изделие х/б из зеленой гречки (на закваске)",
     "price": "86",
@@ -132,26 +118,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/farsh-iz-tsyplyat-broylerov-21194/"
   },
-  "124644": {
-    "name": "Сыр \"Моцарелла\" (мини), 100 г",
-    "price": "83",
-    "old_price": "138",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/syr-motsarella-mini-124644/"
-  },
   "126845": {
     "name": "Шаурма с треской и соусом Тартар",
     "price": "239",
     "old_price": "398",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shaurma-s-treskoy-i-sousom-tartar-126845/"
-  },
-  "122640": {
-    "name": "Буженина \"Сочная\" из окорока, нарезка",
-    "price": "136",
-    "old_price": "227",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/buzhenina-sochnaya-iz-okoroka-122640/"
   },
   "49979": {
     "name": "Изделие х/б \"Тостовый с льном и кунжутом\", нарезка",
@@ -160,26 +132,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-tostovyy-s-lnom-i-kunzhutom-49979/"
   },
-  "114250": {
-    "name": "Филе куриной грудки с копченой паприкой",
-    "price": "216",
-    "old_price": "360",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-kurinoy-grudki-s-kopchenoy-paprikoy-114250/"
-  },
   "115250": {
     "name": "Перец фаршированный с курицей",
     "price": "361",
     "old_price": "602",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/perets-farshirovannyy-s-kuritsey-115250/"
-  },
-  "119817": {
-    "name": "Пирожок \"Карельский\" с куриной печенью",
-    "price": "88",
-    "old_price": "147",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhok-karelskiy-s-kurinoy-pechenyu-119817/"
   },
   "16540": {
     "name": "Сосиски куриные \"Избранные\"",
