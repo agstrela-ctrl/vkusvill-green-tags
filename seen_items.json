@@ -1,39 +1,4 @@
 {
-  "42530": {
-    "name": "Борщ с говядиной",
-    "price": "143",
-    "old_price": "238",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/borshch-s-govyadinoy-42530/"
-  },
-  "34835": {
-    "name": "Салат \"Витаминный\" с лимонной заправкой",
-    "price": "134",
-    "old_price": "224",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-vitaminnyy-s-limonnoy-zapravkoy-34835/"
-  },
-  "38977": {
-    "name": "Салат свекольный с грецким орехом",
-    "price": "124",
-    "old_price": "206",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-svekolnyy-s-gretskim-orekhom-38977/"
-  },
-  "21849": {
-    "name": "Сельдь малосоленая филе, 200 г",
-    "price": "111",
-    "old_price": "185",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/seld-malosolenaya-file-21849/"
-  },
-  "113571": {
-    "name": "Батон \"Молодежная классика\", нарезка",
-    "price": "38",
-    "old_price": "63",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/baton-molodezhnaya-klassika-113571/"
-  },
   "61602": {
     "name": "Суп с куриными фрикадельками и пастой \"Звездочки\"",
     "price": "136",
@@ -41,46 +6,81 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-s-kurinymi-frikadelkami-i-pastoy-zvezdochki-61602/"
   },
-  "68083": {
-    "name": "Салат с курицей и ананасами, 180 г",
-    "price": "161",
-    "old_price": "268",
+  "115477": {
+    "name": "Батон без добавления сахара нарезанный, половинка",
+    "price": "35",
+    "old_price": "58",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-s-kuritsey-i-ananasami-68083/"
+    "link": "https://vkusvill.ru/goods/baton-bez-dobavleniya-sakhara-narezannyy-115477/"
   },
-  "28799": {
-    "name": "Плов с курицей",
-    "price": "156",
-    "old_price": "260",
+  "129898": {
+    "name": "Шарики со сливочно-рыбным риетом с икрой сельди",
+    "price": "185",
+    "old_price": "308",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/plov-s-kuritsey-28799/"
+    "link": "https://vkusvill.ru/goods/shariki-so-slivochno-rybnym-rietom-s-ikroy-seldi-129898/"
   },
-  "75244": {
-    "name": "Котлета куриная с фарфалле",
-    "price": "156",
-    "old_price": "260",
+  "74272": {
+    "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
+    "price": "77",
+    "old_price": "128",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-s-farfalle-75244/"
+    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
   },
-  "63310": {
-    "name": "Изделие х/б \"Бородинский\" бездрожжевой нарезка, 270 г",
-    "price": "59",
-    "old_price": "98",
+  "72959": {
+    "name": "Хлеб Коломенское Даниловский ржано-пшеничный без хлебопекарных дрожжей в нарезке 350 г",
+    "price": "53",
+    "old_price": "88",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-borodinskiy-bezdrozhzhevoy-narezka-63310/"
+    "link": "https://vkusvill.ru/goods/khleb-kolomenskoe-danilovskiy-rzhano-pshenichnyy-bez-khlebopekarnykh-drozhzhey-v-narezke-350-g-72959/"
   },
-  "34217": {
-    "name": "Батон нарезной, половинка",
-    "price": "28",
-    "old_price": "46",
-    "discount": "39",
-    "link": "https://vkusvill.ru/goods/baton-nareznoy-34217/"
-  },
-  "106904": {
-    "name": "Макароны с тушёной говядиной",
-    "price": "174",
-    "old_price": "290",
+  "125690": {
+    "name": "Булочка сдобная с изюмом без глютена",
+    "price": "94",
+    "old_price": "156",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/makarony-s-tushyenoy-govyadinoy-106904/"
+    "link": "https://vkusvill.ru/goods/bulochka-sdobnaya-s-izyumom-bez-glyutena-125690/"
+  },
+  "118781": {
+    "name": "Брокколи по-сычуаньски",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/brokkoli-po-sychuanski-118781/"
+  },
+  "118336": {
+    "name": "Перепела в беконе с картофелем мини",
+    "price": "960",
+    "old_price": "1600",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/perepela-v-bekone-s-kartofelem-mini-118336/"
+  },
+  "122745": {
+    "name": "Ребрышки барашка в маринаде",
+    "price": "825",
+    "old_price": "1375",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/rebryshki-barashka-v-marinade-122745/"
+  },
+  "16540": {
+    "name": "Сосиски куриные \"Избранные\"",
+    "price": "192",
+    "old_price": "320",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sosiski-kurinye-izbrannye-16540/"
+  },
+  "125448": {
+    "name": "Хлеб “Медово-солодовый”, на закваске",
+    "price": "64",
+    "old_price": "107",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-medovo-solodovyy-125448/"
+  },
+  "123577": {
+    "name": "Ветчина из индейки со сливками",
+    "price": "347",
+    "old_price": "578",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/vetchina-iz-indeyki-so-slivkami-123577/"
   }
 }
