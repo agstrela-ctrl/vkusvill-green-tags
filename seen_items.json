@@ -27,20 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/baton-bez-dobavleniya-sakhara-narezannyy-115477/"
   },
-  "129898": {
-    "name": "Шарики со сливочно-рыбным риетом с икрой сельди",
-    "price": "185",
-    "old_price": "308",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shariki-so-slivochno-rybnym-rietom-s-ikroy-seldi-129898/"
-  },
-  "128321": {
-    "name": "Хлеб \"Солнечный\" со льном, на закваске",
-    "price": "71",
-    "old_price": "118",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-solnechnyy-so-lnom-128321/"
-  },
   "122949": {
     "name": "Сэндвич на \"гречневом\" хлебе с окороком котто и соусом релиш",
     "price": "161",
@@ -89,12 +75,5 @@
     "old_price": "298",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/brokkoli-po-sychuanski-118781/"
-  },
-  "16540": {
-    "name": "Сосиски куриные \"Избранные\"",
-    "price": "192",
-    "old_price": "320",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sosiski-kurinye-izbrannye-16540/"
   }
 }
