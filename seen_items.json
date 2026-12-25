@@ -20,12 +20,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sardelki-s-telyatinoy-78002/"
   },
-  "21451": {
-    "name": "Омлет с курицей и сыром",
-    "price": "143",
-    "old_price": "238",
+  "19626": {
+    "name": "Сыр \"Страчателла\", 200 г",
+    "price": "222",
+    "old_price": "370",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/omlet-s-kuritsey-i-syrom-21451/"
+    "link": "https://vkusvill.ru/goods/syr-strachatella-19626/"
   },
   "81642": {
     "name": "Тостовый круассан с курицей и соусом цезарь, кафе",
@@ -34,19 +34,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tostovyy-kruassan-s-kuritsey-i-sousom-tsezar-81642/"
   },
+  "65890": {
+    "name": "Сыр \"Страчателла\" 150 г",
+    "price": "178",
+    "old_price": "297",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/syr-strachatella-150-g-65890/"
+  },
+  "271": {
+    "name": "Кефир детский 3,2%, 210 г",
+    "price": "32",
+    "old_price": "54",
+    "discount": "41",
+    "link": "https://vkusvill.ru/goods/kefir-detskiy-3-271/"
+  },
   "128717": {
     "name": "Рулет куриный с грибами и медово-горчичным соусом",
     "price": "209",
     "old_price": "348",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/rulet-kurinyy-s-gribami-i-medovo-gorchichnym-sousom-128717/"
-  },
-  "63774": {
-    "name": "Минтай жареный филе, 200 г",
-    "price": "244",
-    "old_price": "407",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/mintay-zharenyy-file-63774/"
   },
   "61150": {
     "name": "Ролл с огурцом",
@@ -75,13 +82,6 @@
     "old_price": "265",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
-  },
-  "65425": {
-    "name": "Креветки жареные, 150 г",
-    "price": "348",
-    "old_price": "580",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krevetki-zharenye-65425/"
   },
   "72959": {
     "name": "Хлеб Коломенское Даниловский ржано-пшеничный без хлебопекарных дрожжей в нарезке 350 г",
