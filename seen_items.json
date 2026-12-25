@@ -41,13 +41,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/brokkoli-po-sychuanski-118781/"
   },
-  "122745": {
-    "name": "Ребрышки барашка в маринаде",
-    "price": "825",
-    "old_price": "1375",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/rebryshki-barashka-v-marinade-122745/"
-  },
   "16540": {
     "name": "Сосиски куриные \"Избранные\"",
     "price": "192",
@@ -61,12 +54,5 @@
     "old_price": "107",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-medovo-solodovyy-125448/"
-  },
-  "118336": {
-    "name": "Перепела в беконе с картофелем мини",
-    "price": "960",
-    "old_price": "1600",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/perepela-v-bekone-s-kartofelem-mini-118336/"
   }
 }
