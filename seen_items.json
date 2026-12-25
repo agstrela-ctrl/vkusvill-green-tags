@@ -83,13 +83,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-salatnyy-tsezar-140-g-69912/"
   },
-  "99853": {
-    "name": "Суп из печеных томатов с креветками",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-iz-pechenykh-tomatov-s-krevetkami-99853/"
-  },
   "71616": {
     "name": "Салат \"Винегрет\", 500 г",
     "price": "234",
@@ -181,20 +174,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/skumbriya-atlantich-solenaya-kusochki-22297/"
   },
-  "126728": {
-    "name": "Запеканка творожная \"Тирамису\"",
-    "price": "125",
-    "old_price": "208",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zapekanka-tvorozhnaya-tiramisu-126728/"
-  },
-  "101657": {
-    "name": "Десерт \"Баноффи\" с бананом и маскарпоне",
-    "price": "227",
-    "old_price": "378",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/desert-banoffi-s-bananom-i-maskarpone-101657/"
-  },
   "64044": {
     "name": "Суп \"Чечевичный\"",
     "price": "119",
@@ -258,20 +237,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/konvertiki-s-kapustoy-i-gribami-108518/"
   },
-  "124687": {
-    "name": "Булочка \"Вкусвиллбон\" со вкусом банана с шоколадной посыпкой",
-    "price": "143",
-    "old_price": "238",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bulochka-vkusvillbon-so-vkusom-banana-s-shokoladnoy-posypkoy-124687/"
-  },
-  "113684": {
-    "name": "Опята маринованные по-корейски",
-    "price": "149",
-    "old_price": "248",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/opyata-marinovannye-po-koreyski-113684/"
-  },
   "62637": {
     "name": "Шницель куриный в яйце с картофельным пюре",
     "price": "198",
@@ -307,13 +272,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bulochka-parovaya-ban-bao-so-svininoy-i-gribami-118762/"
   },
-  "120561": {
-    "name": "Шоссон с яблоком и брусникой",
-    "price": "95",
-    "old_price": "158",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shosson-s-yablokom-i-brusnikoy-120561/"
-  },
   "125038": {
     "name": "Шримп-ролл с креветками и соусом Амай Терияки",
     "price": "198",
@@ -341,13 +299,6 @@
     "old_price": "420",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/indeyka-su-vid-s-zhyulenom-i-zapechennym-batatom-129252/"
-  },
-  "125983": {
-    "name": "Кукис \"Кругляш\" с вишневой начинкой",
-    "price": "119",
-    "old_price": "198",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kukis-kruglyash-s-vishnevoy-nachinkoy-125983/"
   },
   "115459": {
     "name": "Котлеты из мяса цыплят-бройлеров с сыром сулугуни и базиликом",
@@ -398,20 +349,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kuritsa-s-ovoshchami-i-risom-po-koreyski-toppab-s-kuritsey-126126/"
   },
-  "101030": {
-    "name": "Говядина тушеная с лисичками и пастой Ризо в сливочно-грибном соусе",
-    "price": "234",
-    "old_price": "390",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-tushenaya-s-lisichkami-i-pastoy-rizo-v-slivochno-gribnom-souse-101030/"
-  },
-  "126720": {
-    "name": "Боул с курицей, бататом, брокколи и соусом Дзадзики",
-    "price": "257",
-    "old_price": "428",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/boul-s-kuritsey-126720/"
-  },
   "115112": {
     "name": "Жаркое из кролика со сметаной",
     "price": "499",
@@ -440,13 +377,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-rybnyy-s-nerkoy-112444/"
   },
-  "112904": {
-    "name": "Рулет шоколадный \"Черничная магия\"",
-    "price": "239",
-    "old_price": "398",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/rulet-shokoladnyy-chernichnaya-magiya-112904/"
-  },
   "93006": {
     "name": "Кефир ЭкоНива 1% 1 л",
     "price": "83",
@@ -474,13 +404,6 @@
     "old_price": "370",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotlety-domashnie-14844/"
-  },
-  "129382": {
-    "name": "Индейка по-французски",
-    "price": "308",
-    "old_price": "514",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/indeyka-po-frantsuzski-129382/"
   },
   "121893": {
     "name": "Салака неразделанная холодного копчения, 200 г",
