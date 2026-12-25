@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-krabovyy-64073/"
   },
-  "115477": {
-    "name": "Батон без добавления сахара нарезанный, половинка",
-    "price": "35",
-    "old_price": "58",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/baton-bez-dobavleniya-sakhara-narezannyy-115477/"
-  },
   "27676": {
     "name": "Скумбрия \"По-питерски\" с луком, 180 г",
     "price": "176",
@@ -20,26 +13,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/skumbriya-po-piterski-s-lukom-27676/"
   },
-  "94016": {
-    "name": "Колбаса из курицы и индейки Легкая, нарезка",
-    "price": "122",
-    "old_price": "203",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kolbasa-iz-kuritsy-i-indeyki-legkaya-94016/"
-  },
   "113786": {
     "name": "Колбаса вареная с молоком, 300 г",
     "price": "176",
     "old_price": "293",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kolbasa-varenaya-s-molokom-113786/"
-  },
-  "124126": {
-    "name": "Десерт \"Тирамису\" с семенами чиа, 120 г",
-    "price": "139",
-    "old_price": "232",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/desert-tiramisu-s-semenami-chia-124126/"
   },
   "76753": {
     "name": "Колбаса вареная Языковая, 300 г",
