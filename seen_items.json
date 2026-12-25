@@ -97,13 +97,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-kolomenskoe-danilovskiy-rzhano-pshenichnyy-bez-khlebopekarnykh-drozhzhey-v-narezke-350-g-72959/"
   },
-  "124039": {
-    "name": "Колбаса вареная Ближние Горки Докторская 400 г",
-    "price": "215",
-    "old_price": "359",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kolbasa-varenaya-blizhnie-gorki-doktorskaya-400-g-124039/"
-  },
   "125690": {
     "name": "Булочка сдобная с изюмом без глютена",
     "price": "94",
@@ -194,12 +187,5 @@
     "old_price": "1375",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/rebryshki-barashka-v-marinade-122745/"
-  },
-  "61604": {
-    "name": "Блинчики с капустой и яйцом",
-    "price": "113",
-    "old_price": "188",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/blinchiki-s-kapustoy-i-yaytsom-61604/"
   }
 }
