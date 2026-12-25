@@ -1,16 +1,37 @@
 {
-  "33142": {
-    "name": "Вода питьевая детская Святой Источник Светлячок негазированная 1,5 л",
-    "price": "47",
-    "old_price": "79",
-    "discount": "41",
-    "link": "https://vkusvill.ru/goods/voda-pitevaya-detskaya-svyatoy-istochnik-svetlyachok-negazirovannaya-1-33142/"
-  },
-  "121452": {
-    "name": "Грибы Ежовики, 125г",
-    "price": "225",
-    "old_price": "375",
+  "104394": {
+    "name": "Торт \"Черный лес\" с вишней",
+    "price": "514",
+    "old_price": "856",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/griby-ezhoviki-121452/"
+    "link": "https://vkusvill.ru/goods/tort-chernyy-les-s-vishney-104394/"
+  },
+  "129898": {
+    "name": "Шарики со сливочно-рыбным риетом с икрой сельди",
+    "price": "185",
+    "old_price": "308",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shariki-so-slivochno-rybnym-rietom-s-ikroy-seldi-129898/"
+  },
+  "124126": {
+    "name": "Десерт \"Тирамису\" с семенами чиа, 120 г",
+    "price": "139",
+    "old_price": "232",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/desert-tiramisu-s-semenami-chia-124126/"
+  },
+  "59848": {
+    "name": "Рулет бисквитный \"Малиновый\" с рикоттой",
+    "price": "239",
+    "old_price": "398",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/rulet-biskvitnyy-malinovyy-s-rikottoy-59848/"
+  },
+  "112904": {
+    "name": "Рулет шоколадный \"Черничная магия\"",
+    "price": "239",
+    "old_price": "398",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/rulet-shokoladnyy-chernichnaya-magiya-112904/"
   }
 }
