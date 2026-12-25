@@ -34,13 +34,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/plov-s-kuritsey-43240/"
   },
-  "102450": {
-    "name": "Салат \"Гнездо глухаря\" с копченой курицей, 260 г.",
-    "price": "198",
-    "old_price": "330",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-gnezdo-glukharya-s-kopchenoy-kuritsey-102450/"
-  },
   "115477": {
     "name": "Батон без добавления сахара нарезанный, половинка",
     "price": "35",
@@ -62,13 +55,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shariki-so-slivochno-rybnym-rietom-s-ikroy-seldi-129898/"
   },
-  "124126": {
-    "name": "Десерт \"Тирамису\" с семенами чиа, 120 г",
-    "price": "139",
-    "old_price": "232",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/desert-tiramisu-s-semenami-chia-124126/"
-  },
   "74272": {
     "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
     "price": "77",
@@ -82,13 +68,6 @@
     "old_price": "218",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/onigiri-krabovyy-salat-126598/"
-  },
-  "123464": {
-    "name": "Щи из свежей капусты с курицей, 270 г",
-    "price": "137",
-    "old_price": "228",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shchi-iz-svezhey-kapusty-s-kuritsey-123464/"
   },
   "23954": {
     "name": "Сэндвич ролл с курицей и соусом \"Дор-Блю\"",
@@ -132,13 +111,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-iz-zelenoy-grechki-na-zakvaske-65460/"
   },
-  "102642": {
-    "name": "Сэндвич-ролл с курицей и сливочным сыром",
-    "price": "150",
-    "old_price": "250",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-s-kuritsey-i-slivochnym-syrom-102642/"
-  },
   "126624": {
     "name": "Пирожное \"Трес Лечес\"",
     "price": "125",
@@ -181,20 +153,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bulochka-sdobnaya-s-izyumom-bez-glyutena-125690/"
   },
-  "128178": {
-    "name": "Суп \"Том-ям\" с морепродуктами",
-    "price": "296",
-    "old_price": "494",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-tom-yam-s-moreproduktami-128178/"
-  },
-  "73318": {
-    "name": "Котлеты рубленые говяжьи",
-    "price": "229",
-    "old_price": "381",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-rublenye-govyazhi-73318/"
-  },
   "21194": {
     "name": "Фарш из цыплят-бройлеров, 500 г",
     "price": "222",
@@ -230,13 +188,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-tostovyy-s-lnom-i-kunzhutom-49979/"
   },
-  "63605": {
-    "name": "Онигири с форелью и огурцом",
-    "price": "138",
-    "old_price": "230",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/onigiri-s-forelyu-i-ogurtsom-63605/"
-  },
   "114250": {
     "name": "Филе куриной грудки с копченой паприкой",
     "price": "216",
@@ -257,13 +208,6 @@
     "old_price": "147",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pirozhok-karelskiy-s-kurinoy-pechenyu-119817/"
-  },
-  "112416": {
-    "name": "Колбаса вареная \"Мортаделла Трюфельная\", нарезка 120 г",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kolbasa-varenaya-mortadella-tryufelnaya-112416/"
   },
   "16540": {
     "name": "Сосиски куриные \"Избранные\"",
