@@ -20,26 +20,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-bolshoy-tsezar-s-kuritsey-127511/"
   },
-  "98700": {
-    "name": "Оладьи на кефире, 7 шт",
-    "price": "186",
-    "old_price": "310",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/oladi-na-kefire-98700/"
-  },
   "27676": {
     "name": "Скумбрия \"По-питерски\" с луком, 180 г",
     "price": "176",
     "old_price": "294",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/skumbriya-po-piterski-s-lukom-27676/"
-  },
-  "127964": {
-    "name": "Блины с манго и сливочно-кокосовым кремом",
-    "price": "143",
-    "old_price": "238",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-s-mango-i-slivochno-kokosovym-kremom-127964/"
   },
   "76038": {
     "name": "Джекфрут очищенный, 150 г",
@@ -48,13 +34,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/dzhekfrut-ochishchennyy-76038/"
   },
-  "118236": {
-    "name": "Печенье песочное \"Палочки\" шоколадные",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pechene-pesochnoe-palochki-shokoladnye-118236/"
-  },
   "112904": {
     "name": "Рулет шоколадный \"Черничная магия\"",
     "price": "239",
@@ -62,12 +41,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/rulet-shokoladnyy-chernichnaya-magiya-112904/"
   },
-  "43240": {
-    "name": "Плов с курицей, 600 г",
-    "price": "258",
-    "old_price": "430",
+  "125302": {
+    "name": "Мармелад желейный со вкусом \"Колы\", ВЕС",
+    "price": "873",
+    "old_price": "1455",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/plov-s-kuritsey-43240/"
+    "link": "https://vkusvill.ru/goods/marmelad-zheleynyy-so-vkusom-koly-125302/"
   },
   "94016": {
     "name": "Колбаса из курицы и индейки Легкая, нарезка",
@@ -82,5 +61,33 @@
     "old_price": "293",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kolbasa-varenaya-s-molokom-113786/"
+  },
+  "61602": {
+    "name": "Суп с куриными фрикадельками и пастой \"Звездочки\"",
+    "price": "136",
+    "old_price": "226",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sup-s-kurinymi-frikadelkami-i-pastoy-zvezdochki-61602/"
+  },
+  "124126": {
+    "name": "Десерт \"Тирамису\" с семенами чиа, 120 г",
+    "price": "139",
+    "old_price": "232",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/desert-tiramisu-s-semenami-chia-124126/"
+  },
+  "76753": {
+    "name": "Колбаса вареная Языковая, 300 г",
+    "price": "245",
+    "old_price": "408",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kolbasa-varenaya-yazykovaya-76753/"
+  },
+  "74328": {
+    "name": "Ветчина из свинины Рублевский для завтрака 400 г",
+    "price": "359",
+    "old_price": "599",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/vetchina-iz-svininy-rublevskiy-dlya-zavtraka-400-g-74328/"
   }
 }
