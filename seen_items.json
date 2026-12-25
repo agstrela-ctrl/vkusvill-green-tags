@@ -1,10 +1,45 @@
 {
+  "25292": {
+    "name": "Салат \"Сельдь под шубой\", 180 г",
+    "price": "139",
+    "old_price": "231",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-seld-pod-shuboy-25292/"
+  },
   "61602": {
     "name": "Суп с куриными фрикадельками и пастой \"Звездочки\"",
     "price": "136",
     "old_price": "226",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-s-kurinymi-frikadelkami-i-pastoy-zvezdochki-61602/"
+  },
+  "106756": {
+    "name": "Хлеб \"Монж\", нарезка",
+    "price": "77",
+    "old_price": "128",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-monzh-106756/"
+  },
+  "97075": {
+    "name": "Оладьи куриные с кабачком, 130 г",
+    "price": "132",
+    "old_price": "220",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/oladi-kurinye-s-kabachkom-97075/"
+  },
+  "112775": {
+    "name": "Изделие х/б \"Зерновой\" с куркумой",
+    "price": "67",
+    "old_price": "112",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/izdelie-kh-b-zernovoy-s-kurkumoy-112775/"
+  },
+  "86806": {
+    "name": "Печеночный пирог с морковью",
+    "price": "144",
+    "old_price": "240",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pechenochnyy-pirog-s-morkovyu-86806/"
   },
   "115477": {
     "name": "Батон без добавления сахара нарезанный, половинка",
@@ -20,6 +55,76 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shariki-so-slivochno-rybnym-rietom-s-ikroy-seldi-129898/"
   },
+  "128321": {
+    "name": "Хлеб \"Солнечный\" со льном, на закваске",
+    "price": "71",
+    "old_price": "118",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-solnechnyy-so-lnom-128321/"
+  },
+  "68672": {
+    "name": "Говядина для тушения, 400 г",
+    "price": "293",
+    "old_price": "488",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/govyadina-dlya-tusheniya-68672/"
+  },
+  "96749": {
+    "name": "Салат винегрет, 300 г",
+    "price": "136",
+    "old_price": "227",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-vinegret-96749/"
+  },
+  "25262": {
+    "name": "Суп-крем куриный",
+    "price": "137",
+    "old_price": "228",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sup-krem-kurinyy-25262/"
+  },
+  "122949": {
+    "name": "Сэндвич на \"гречневом\" хлебе с окороком котто и соусом релиш",
+    "price": "161",
+    "old_price": "268",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sendvich-na-grechnevom-khlebe-s-okorokom-kotto-i-sousom-relish-122949/"
+  },
+  "52952": {
+    "name": "Пита \"Ливанская\"",
+    "price": "52",
+    "old_price": "87",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pita-livanskaya-52952/"
+  },
+  "121692": {
+    "name": "Хлеб \"Кукурузный\", нарезка",
+    "price": "74",
+    "old_price": "123",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-kukuruznyy-121692/"
+  },
+  "125477": {
+    "name": "Салат с фасолью и куриной ветчиной",
+    "price": "159",
+    "old_price": "265",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
+  },
+  "126013": {
+    "name": "Булочка \"Пиццабон\" с пепперони и сыром моцарелла",
+    "price": "137",
+    "old_price": "228",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bulochka-pitstsabon-s-pepperoni-i-syrom-motsarella-126013/"
+  },
+  "117686": {
+    "name": "Котлета куриная \"гриль-сувид\" с черным перцем",
+    "price": "110",
+    "old_price": "183",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-gril-suvid-s-chernym-pertsem-117686/"
+  },
   "72959": {
     "name": "Хлеб Коломенское Даниловский ржано-пшеничный без хлебопекарных дрожжей в нарезке 350 г",
     "price": "53",
@@ -27,12 +132,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-kolomenskoe-danilovskiy-rzhano-pshenichnyy-bez-khlebopekarnykh-drozhzhey-v-narezke-350-g-72959/"
   },
+  "100370": {
+    "name": "Хлеб Хлебный дом Тостовый нарезка 350 г",
+    "price": "62",
+    "old_price": "104",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-khlebnyy-dom-tostovyy-narezka-350-g-100370/"
+  },
   "125690": {
     "name": "Булочка сдобная с изюмом без глютена",
     "price": "94",
     "old_price": "156",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bulochka-sdobnaya-s-izyumom-bez-glyutena-125690/"
+  },
+  "128312": {
+    "name": "Говядина для запекания в маринаде",
+    "price": "717",
+    "old_price": "1195",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/govyadina-dlya-zapekaniya-v-marinade-128312/"
   },
   "118781": {
     "name": "Брокколи по-сычуаньски",
