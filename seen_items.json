@@ -1,4 +1,18 @@
 {
+  "731": {
+    "name": "Бананы",
+    "price": "103",
+    "old_price": "172",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/banany-731/"
+  },
+  "122957": {
+    "name": "Орехи кешью (ядро) сушеный, микрофасовка, ВЕС",
+    "price": "1332",
+    "old_price": "2220",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/orekhi-keshyu-yadro-sushenyy-122957/"
+  },
   "125302": {
     "name": "Мармелад желейный со вкусом \"Колы\", ВЕС",
     "price": "873",
