@@ -20,19 +20,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shariki-so-slivochno-rybnym-rietom-s-ikroy-seldi-129898/"
   },
-  "74272": {
-    "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
-    "price": "77",
-    "old_price": "128",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
-  },
   "126598": {
     "name": "Онигири \"Крабовый салат\"",
     "price": "131",
     "old_price": "218",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/onigiri-krabovyy-salat-126598/"
+  },
+  "74272": {
+    "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
+    "price": "77",
+    "old_price": "128",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
   },
   "23954": {
     "name": "Сэндвич ролл с курицей и соусом \"Дор-Блю\"",
@@ -54,13 +54,6 @@
     "old_price": "156",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bulochka-sdobnaya-s-izyumom-bez-glyutena-125690/"
-  },
-  "49979": {
-    "name": "Изделие х/б \"Тостовый с льном и кунжутом\", нарезка",
-    "price": "62",
-    "old_price": "103",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-tostovyy-s-lnom-i-kunzhutom-49979/"
   },
   "118781": {
     "name": "Брокколи по-сычуаньски",
