@@ -20,13 +20,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shariki-so-slivochno-rybnym-rietom-s-ikroy-seldi-129898/"
   },
-  "74272": {
-    "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
-    "price": "77",
-    "old_price": "128",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
-  },
   "72959": {
     "name": "Хлеб Коломенское Даниловский ржано-пшеничный без хлебопекарных дрожжей в нарезке 350 г",
     "price": "53",
@@ -48,13 +41,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/brokkoli-po-sychuanski-118781/"
   },
-  "118336": {
-    "name": "Перепела в беконе с картофелем мини",
-    "price": "960",
-    "old_price": "1600",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/perepela-v-bekone-s-kartofelem-mini-118336/"
-  },
   "122745": {
     "name": "Ребрышки барашка в маринаде",
     "price": "825",
@@ -75,5 +61,12 @@
     "old_price": "107",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-medovo-solodovyy-125448/"
+  },
+  "118336": {
+    "name": "Перепела в беконе с картофелем мини",
+    "price": "960",
+    "old_price": "1600",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/perepela-v-bekone-s-kartofelem-mini-118336/"
   }
 }
