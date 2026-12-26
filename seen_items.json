@@ -97,13 +97,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-rukola-29850/"
   },
-  "24949": {
-    "name": "Тушка цыпленка-бройлера Халяль.",
-    "price": "255",
-    "old_price": "425",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tushka-tsyplenka-broylera-khalyal-24949/"
-  },
   "18161": {
     "name": "Лаваш \"Армянский по-деревенски\", 220 г",
     "price": "48",
@@ -223,13 +216,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kruassan-s-malinoy-75938/"
   },
-  "75069": {
-    "name": "Кекс \" Домашний\" с какао, нарезка",
-    "price": "113",
-    "old_price": "188",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/keks-domashniy-s-kakao-75069/"
-  },
   "65461": {
     "name": "Изделие х/б \"Скандинавский\" цельнозерн. на закваске",
     "price": "71",
@@ -271,13 +257,6 @@
     "old_price": "420",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/indeyka-su-vid-s-zhyulenom-i-zapechennym-batatom-129252/"
-  },
-  "115459": {
-    "name": "Котлеты из мяса цыплят-бройлеров с сыром сулугуни и базиликом",
-    "price": "323",
-    "old_price": "538",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-iz-myasa-tsyplyat-broylerov-s-syrom-suluguni-i-bazilikom-115459/"
   },
   "59728": {
     "name": "Говядина Огузок",
@@ -363,12 +342,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/utenok-tabaka-43098/"
   },
-  "14844": {
-    "name": "Котлеты \"Домашние\"",
-    "price": "222",
-    "old_price": "370",
+  "115459": {
+    "name": "Котлеты из мяса цыплят-бройлеров с сыром сулугуни и базиликом",
+    "price": "323",
+    "old_price": "538",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-domashnie-14844/"
+    "link": "https://vkusvill.ru/goods/kotlety-iz-myasa-tsyplyat-broylerov-s-syrom-suluguni-i-bazilikom-115459/"
   },
   "121893": {
     "name": "Салака неразделанная холодного копчения, 200 г",
