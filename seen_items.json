@@ -34,6 +34,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shchi-iz-svezhey-kapusty-s-kuritsey-123464/"
   },
+  "125855": {
+    "name": "Напиток \"Тоник\" с лаймом, 1 л",
+    "price": "102",
+    "old_price": "170",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/napitok-tonik-s-laymom-125855/"
+  },
   "126451": {
     "name": "Хлеб для брускетт \"Грано\" с семенами льна",
     "price": "211",
@@ -76,12 +83,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/myakot-yagnenka-bez-kosti-khalyal-113775/"
   },
-  "65461": {
-    "name": "Изделие х/б \"Скандинавский\" цельнозерн. на закваске",
-    "price": "71",
-    "old_price": "119",
+  "24643": {
+    "name": "Напиток \"Лимон-Имбирь\", 500 мл",
+    "price": "51",
+    "old_price": "85",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-skandinavskiy-tselnozern-na-zakvaske-65461/"
+    "link": "https://vkusvill.ru/goods/napitok-limon-imbir-24643/"
+  },
+  "100214": {
+    "name": "Печенье \"Розовые лепестки\" с ванильной начинкой",
+    "price": "157",
+    "old_price": "262",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pechene-rozovye-lepestki-s-vanilnoy-nachinkoy-100214/"
   },
   "121893": {
     "name": "Салака неразделанная холодного копчения, 200 г",
@@ -103,12 +117,5 @@
     "old_price": "408",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-rybnyy-s-nerkoy-112444/"
-  },
-  "17718": {
-    "name": "Горбуша филе кусочки в масле, 180 г",
-    "price": "269",
-    "old_price": "448",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/gorbusha-file-kusochki-v-masle-17718/"
   }
 }
