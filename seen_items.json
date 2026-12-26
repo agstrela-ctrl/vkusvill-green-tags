@@ -83,13 +83,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-salatnyy-tsezar-140-g-69912/"
   },
-  "71616": {
-    "name": "Салат \"Винегрет\", 500 г",
-    "price": "234",
-    "old_price": "390",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-vinegret-71616/"
-  },
   "126977": {
     "name": "Филе грудки утенка в маринаде \"Северные ягоды\", ~340 г",
     "price": "849",
@@ -132,20 +125,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/yogurt-grecheskiy-2-118658/"
   },
-  "65395": {
-    "name": "Сочники с творогом (набор 250 г)",
-    "price": "222",
-    "old_price": "370",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sochniki-s-tvorogom-nabor-250-g-65395/"
-  },
-  "34100": {
-    "name": "Грудка цыплят-бройлеров",
-    "price": "342",
-    "old_price": "570",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/grudka-tsyplyat-broylerov-34100/"
-  },
   "28997": {
     "name": "Оладьи куриные",
     "price": "174",
@@ -180,13 +159,6 @@
     "old_price": "198",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-chechevichnyy-64044/"
-  },
-  "114282": {
-    "name": "Баклажаны по-сычуаньски, 200 г",
-    "price": "173",
-    "old_price": "288",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/baklazhany-po-sychuanski-114282/"
   },
   "52515": {
     "name": "Омлет белковый с куриным филе, овощами и мягким сыром",
@@ -390,13 +362,6 @@
     "old_price": "775",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/utenok-tabaka-43098/"
-  },
-  "118330": {
-    "name": "Пирожное “Новогодние гномы” картошка медовая",
-    "price": "137",
-    "old_price": "228",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhnoe-novogodnie-gnomy-kartoshka-medovaya-118330/"
   },
   "14844": {
     "name": "Котлеты \"Домашние\"",
