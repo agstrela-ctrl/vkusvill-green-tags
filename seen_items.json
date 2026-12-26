@@ -20,13 +20,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grechka-s-kotletami-iz-indeyki-46647/"
   },
-  "127069": {
-    "name": "Боул \"50/25/25\" с булгуром, киноа и куриным филе су-вид",
-    "price": "222",
-    "old_price": "370",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/boul-50-25-25-s-bulgurom-127069/"
-  },
   "44309": {
     "name": "Капуста белокочанная резаная \"Свежая капуста\"",
     "price": "75",
@@ -34,19 +27,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
   },
-  "38215": {
-    "name": "Филе грудки цыпленка-бройлера для запекания в маринаде \"Сливочно-пряный\"",
-    "price": "389",
-    "old_price": "648",
+  "67188": {
+    "name": "Лук зеленый, 50 г",
+    "price": "59",
+    "old_price": "98",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-grudki-tsyplenka-broylera-dlya-zapekaniya-v-marinade-slivochno-pryanyy-38215/"
-  },
-  "61885": {
-    "name": "Говядина филей, 550 г",
-    "price": "536",
-    "old_price": "894",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-filey-61885/"
+    "link": "https://vkusvill.ru/goods/luk-zelenyy-67188/"
   },
   "123464": {
     "name": "Щи из свежей капусты с курицей, 270 г",
@@ -55,6 +41,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shchi-iz-svezhey-kapusty-s-kuritsey-123464/"
   },
+  "31275": {
+    "name": "Укроп, 100 г",
+    "price": "63",
+    "old_price": "105",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ukrop-31275/"
+  },
   "126451": {
     "name": "Хлеб для брускетт \"Грано\" с семенами льна",
     "price": "211",
@@ -62,12 +55,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-dlya-bruskett-grano-s-semenami-lna-126451/"
   },
-  "48604": {
-    "name": "Булочки сдобные, 2 шт",
-    "price": "49",
-    "old_price": "82",
+  "31277": {
+    "name": "Петрушка, 100 г",
+    "price": "60",
+    "old_price": "100",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/bulochki-sdobnye-48604/"
+    "link": "https://vkusvill.ru/goods/petrushka-31277/"
   },
   "119016": {
     "name": "Микс из капусты краснокочанной, капусты белокочанной и моркови, нарезка",
@@ -111,12 +104,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bliny-s-klubnikoy-71623/"
   },
-  "125068": {
-    "name": "Круассан \"Калининградский\" с марципановой начинкой",
-    "price": "119",
-    "old_price": "198",
+  "127599": {
+    "name": "Проростки микс основа для салата, 115г",
+    "price": "105",
+    "old_price": "175",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kruassan-kaliningradskiy-s-martsipanovoy-nachinkoy-125068/"
+    "link": "https://vkusvill.ru/goods/prorostki-miks-osnova-dlya-salata-127599/"
   },
   "121893": {
     "name": "Салака неразделанная холодного копчения, 200 г",
@@ -124,6 +117,13 @@
     "old_price": "175",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salaka-nerazdelannaya-kholodnogo-kopcheniya-121893/"
+  },
+  "118202": {
+    "name": "Микрозелень (ростки) брокколи, 30 г",
+    "price": "99",
+    "old_price": "165",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/mikrozelen-rostki-brokkoli-118202/"
   },
   "115112": {
     "name": "Жаркое из кролика со сметаной",
