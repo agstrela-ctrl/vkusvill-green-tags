@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/file-grudki-tsyplenka-broylera-488/"
   },
-  "128166": {
-    "name": "Куриное филе с овощами и лимонным айоли",
-    "price": "216",
-    "old_price": "360",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kurinoe-file-s-ovoshchami-i-limonnym-ayoli-128166/"
-  },
   "61483": {
     "name": "Салат \"Цезарь\" с курицей и пекинской капустой",
     "price": "181",
@@ -33,20 +26,6 @@
     "old_price": "188",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-koul-slou-postnyy-89458/"
-  },
-  "53516": {
-    "name": "Курица в сливочном соусе с гречкой",
-    "price": "186",
-    "old_price": "310",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kuritsa-v-slivochnom-souse-s-grechkoy-53516/"
-  },
-  "69576": {
-    "name": "Фарш \"Домашний по стандарту ВкусВилл\", 360 г",
-    "price": "205",
-    "old_price": "341",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/farsh-domashniy-po-standartu-vkusvill-69576/"
   },
   "129898": {
     "name": "Шарики со сливочно-рыбным риетом с икрой сельди",
@@ -111,27 +90,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/boul-50-25-25-s-bulgurom-127069/"
   },
-  "118658": {
-    "name": "Йогурт греческий 2%",
-    "price": "41",
-    "old_price": "68",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yogurt-grecheskiy-2-118658/"
-  },
-  "28997": {
-    "name": "Оладьи куриные",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/oladi-kurinye-28997/"
-  },
-  "36208": {
-    "name": "Желе фруктовое мандарин, виноград, яблоко, ананас",
-    "price": "114",
-    "old_price": "190",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zhele-fruktovoe-mandarin-36208/"
-  },
   "20234": {
     "name": "Салат Шпинат, 50 г",
     "price": "119",
@@ -145,13 +103,6 @@
     "old_price": "470",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/skumbriya-atlantich-solenaya-kusochki-22297/"
-  },
-  "64044": {
-    "name": "Суп \"Чечевичный\"",
-    "price": "119",
-    "old_price": "198",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-chechevichnyy-64044/"
   },
   "52515": {
     "name": "Омлет белковый с куриным филе, овощами и мягким сыром",
@@ -209,13 +160,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shnitsel-kurinyy-v-yaytse-s-kartofelnym-pyure-62637/"
   },
-  "75938": {
-    "name": "Круассан с малиной, кафе",
-    "price": "100",
-    "old_price": "166",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kruassan-s-malinoy-75938/"
-  },
   "65461": {
     "name": "Изделие х/б \"Скандинавский\" цельнозерн. на закваске",
     "price": "71",
@@ -236,13 +180,6 @@
     "old_price": "330",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shrimp-roll-s-krevetkami-i-sousom-amay-teriyaki-125038/"
-  },
-  "17718": {
-    "name": "Горбуша филе кусочки в масле, 180 г",
-    "price": "269",
-    "old_price": "448",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/gorbusha-file-kusochki-v-masle-17718/"
   },
   "125696": {
     "name": "Яйцо куриное Окское С1 10 шт",
@@ -265,13 +202,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/govyadina-oguzok-59728/"
   },
-  "123171": {
-    "name": "Клаб-сэндвич с бужениной и Коул Слоу",
-    "price": "191",
-    "old_price": "318",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/klab-sendvich-s-buzheninoy-i-koul-slou-123171/"
-  },
   "62810": {
     "name": "Бефстроганов, 360 г",
     "price": "380",
@@ -293,13 +223,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-mimoza-39461/"
   },
-  "126126": {
-    "name": "Курица с овощами и рисом по-корейски \"Топпаб с курицей\"",
-    "price": "203",
-    "old_price": "338",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kuritsa-s-ovoshchami-i-risom-po-koreyski-toppab-s-kuritsey-126126/"
-  },
   "115112": {
     "name": "Жаркое из кролика со сметаной",
     "price": "499",
@@ -313,13 +236,6 @@
     "old_price": "1120",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sheya-svinaya-v-marinade-126681/"
-  },
-  "122839": {
-    "name": "Куриное филе гриль",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kurinoe-file-gril-122839/"
   },
   "112444": {
     "name": "Салат рыбный с неркой",
