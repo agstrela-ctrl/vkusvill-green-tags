@@ -1,4 +1,11 @@
 {
+  "619": {
+    "name": "Кабачки",
+    "price": "276",
+    "old_price": "460",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kabachki-619/"
+  },
   "119570": {
     "name": "Огурцы с цветочком, 450 г",
     "price": "231",
@@ -41,13 +48,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/vyrezka-iz-yagnenka-khalyal-122743/"
   },
-  "113775": {
-    "name": "Мякоть ягненка без кости Халяль",
-    "price": "599",
-    "old_price": "998",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/myakot-yagnenka-bez-kosti-khalyal-113775/"
-  },
   "24643": {
     "name": "Напиток \"Лимон-Имбирь\", 500 мл",
     "price": "51",
@@ -62,19 +62,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pechene-rozovye-lepestki-s-vanilnoy-nachinkoy-100214/"
   },
+  "303": {
+    "name": "Мороженое \"Клубника со сливками\"",
+    "price": "82",
+    "old_price": "137",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/morozhenoe-klubnika-so-slivkami-303/"
+  },
   "121893": {
     "name": "Салака неразделанная холодного копчения, 200 г",
     "price": "105",
     "old_price": "175",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salaka-nerazdelannaya-kholodnogo-kopcheniya-121893/"
-  },
-  "118202": {
-    "name": "Микрозелень (ростки) брокколи, 30 г",
-    "price": "99",
-    "old_price": "165",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/mikrozelen-rostki-brokkoli-118202/"
   },
   "112444": {
     "name": "Салат рыбный с неркой",
