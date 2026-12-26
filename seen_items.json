@@ -1,86 +1,37 @@
 {
-  "619": {
-    "name": "Кабачки",
-    "price": "276",
-    "old_price": "460",
+  "29450": {
+    "name": "Яблоко Медовый хруст",
+    "price": "135",
+    "old_price": "225",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kabachki-619/"
+    "link": "https://vkusvill.ru/goods/yabloko-medovyy-khrust-29450/"
   },
-  "119570": {
-    "name": "Огурцы с цветочком, 450 г",
-    "price": "231",
-    "old_price": "385",
+  "605": {
+    "name": "Лук репчатый",
+    "price": "47",
+    "old_price": "78",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/ogurtsy-s-tsvetochkom-119570/"
+    "link": "https://vkusvill.ru/goods/luk-repchatyy-605/"
   },
-  "44309": {
-    "name": "Капуста белокочанная резаная \"Свежая капуста\"",
-    "price": "75",
-    "old_price": "125",
+  "606": {
+    "name": "Морковь",
+    "price": "41",
+    "old_price": "68",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
+    "link": "https://vkusvill.ru/goods/morkov-606/"
   },
-  "123464": {
-    "name": "Щи из свежей капусты с курицей, 270 г",
-    "price": "137",
-    "old_price": "228",
+  "117956": {
+    "name": "Перец острый ассорти, 100 г",
+    "price": "99",
+    "old_price": "165",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/shchi-iz-svezhey-kapusty-s-kuritsey-123464/"
+    "link": "https://vkusvill.ru/goods/perets-ostryy-assorti-117956/"
   },
-  "125855": {
-    "name": "Напиток \"Тоник\" с лаймом, 1 л",
-    "price": "102",
-    "old_price": "170",
+  "88558": {
+    "name": "Салат маслянистый зеленый в горшочке",
+    "price": "111",
+    "old_price": "185",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/napitok-tonik-s-laymom-125855/"
-  },
-  "119016": {
-    "name": "Микс из капусты краснокочанной, капусты белокочанной и моркови, нарезка",
-    "price": "66",
-    "old_price": "110",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-krasnokochannoy-119016/"
-  },
-  "122743": {
-    "name": "Вырезка из ягненка Халяль",
-    "price": "660",
-    "old_price": "1100",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/vyrezka-iz-yagnenka-khalyal-122743/"
-  },
-  "24643": {
-    "name": "Напиток \"Лимон-Имбирь\", 500 мл",
-    "price": "51",
-    "old_price": "85",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/napitok-limon-imbir-24643/"
-  },
-  "100214": {
-    "name": "Печенье \"Розовые лепестки\" с ванильной начинкой",
-    "price": "157",
-    "old_price": "262",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pechene-rozovye-lepestki-s-vanilnoy-nachinkoy-100214/"
-  },
-  "303": {
-    "name": "Мороженое \"Клубника со сливками\"",
-    "price": "82",
-    "old_price": "137",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/morozhenoe-klubnika-so-slivkami-303/"
-  },
-  "121893": {
-    "name": "Салака неразделанная холодного копчения, 200 г",
-    "price": "105",
-    "old_price": "175",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salaka-nerazdelannaya-kholodnogo-kopcheniya-121893/"
-  },
-  "112444": {
-    "name": "Салат рыбный с неркой",
-    "price": "245",
-    "old_price": "408",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-rybnyy-s-nerkoy-112444/"
+    "link": "https://vkusvill.ru/goods/salat-maslyanistyy-zelenyy-v-gorshochke-88558/"
   }
 }
