@@ -34,6 +34,20 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
   },
+  "38215": {
+    "name": "Филе грудки цыпленка-бройлера для запекания в маринаде \"Сливочно-пряный\"",
+    "price": "389",
+    "old_price": "648",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/file-grudki-tsyplenka-broylera-dlya-zapekaniya-v-marinade-slivochno-pryanyy-38215/"
+  },
+  "61885": {
+    "name": "Говядина филей, 550 г",
+    "price": "536",
+    "old_price": "894",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/govyadina-filey-61885/"
+  },
   "123464": {
     "name": "Щи из свежей капусты с курицей, 270 г",
     "price": "137",
@@ -48,6 +62,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-dlya-bruskett-grano-s-semenami-lna-126451/"
   },
+  "48604": {
+    "name": "Булочки сдобные, 2 шт",
+    "price": "49",
+    "old_price": "82",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bulochki-sdobnye-48604/"
+  },
   "119016": {
     "name": "Микс из капусты краснокочанной, капусты белокочанной и моркови, нарезка",
     "price": "66",
@@ -55,12 +76,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-iz-kapusty-krasnokochannoy-119016/"
   },
+  "122743": {
+    "name": "Вырезка из ягненка Халяль",
+    "price": "660",
+    "old_price": "1100",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/vyrezka-iz-yagnenka-khalyal-122743/"
+  },
   "62637": {
     "name": "Шницель куриный в яйце с картофельным пюре",
     "price": "198",
     "old_price": "330",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shnitsel-kurinyy-v-yaytse-s-kartofelnym-pyure-62637/"
+  },
+  "113775": {
+    "name": "Мякоть ягненка без кости Халяль",
+    "price": "599",
+    "old_price": "998",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/myakot-yagnenka-bez-kosti-khalyal-113775/"
   },
   "65461": {
     "name": "Изделие х/б \"Скандинавский\" цельнозерн. на закваске",
