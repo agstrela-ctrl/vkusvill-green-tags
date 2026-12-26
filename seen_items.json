@@ -1,10 +1,10 @@
 {
-  "89206": {
-    "name": "Салат \"Столичный\", 300 г",
-    "price": "203",
-    "old_price": "338",
+  "16417": {
+    "name": "Суп \"Гороховый\" с копчёностями",
+    "price": "155",
+    "old_price": "258",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-stolichnyy-89206/"
+    "link": "https://vkusvill.ru/goods/sup-gorokhovyy-s-kopchyenostyami-16417/"
   },
   "119570": {
     "name": "Огурцы с цветочком, 450 г",
@@ -20,13 +20,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grechka-s-kotletami-iz-indeyki-46647/"
   },
-  "63729": {
-    "name": "Шаурма с курицей и печеным картофелем",
-    "price": "192",
-    "old_price": "320",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shaurma-s-kuritsey-i-pechenym-kartofelem-63729/"
-  },
   "127069": {
     "name": "Боул \"50/25/25\" с булгуром, киноа и куриным филе су-вид",
     "price": "222",
@@ -40,6 +33,13 @@
     "old_price": "125",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
+  },
+  "123464": {
+    "name": "Щи из свежей капусты с курицей, 270 г",
+    "price": "137",
+    "old_price": "228",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shchi-iz-svezhey-kapusty-s-kuritsey-123464/"
   },
   "126451": {
     "name": "Хлеб для брускетт \"Грано\" с семенами льна",
@@ -68,6 +68,13 @@
     "old_price": "119",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-skandinavskiy-tselnozern-na-zakvaske-65461/"
+  },
+  "71623": {
+    "name": "Блины с клубникой",
+    "price": "137",
+    "old_price": "228",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bliny-s-klubnikoy-71623/"
   },
   "125068": {
     "name": "Круассан \"Калининградский\" с марципановой начинкой",
