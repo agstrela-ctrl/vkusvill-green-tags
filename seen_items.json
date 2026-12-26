@@ -1,24 +1,10 @@
 {
-  "50163": {
-    "name": "Суп-пюре \"Сырный\" с гренками, 260 г",
-    "price": "187",
-    "old_price": "312",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-pyure-syrnyy-s-grenkami-50163/"
-  },
   "95582": {
     "name": "Мини-чиабатта с куриной ветчиной, омлетом и сыром (2 шт)",
     "price": "180",
     "old_price": "300",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/mini-chiabatta-s-kurinoy-vetchinoy-95582/"
-  },
-  "118098": {
-    "name": "Паста \"Карбонара\" со сливками",
-    "price": "222",
-    "old_price": "370",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pasta-karbonara-so-slivkami-118098/"
   },
   "68797": {
     "name": "Картофельное пюре, 500 г",
@@ -54,13 +40,6 @@
     "old_price": "817",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-svetlye-nochi-s-syrnym-kremom-72834/"
-  },
-  "92843": {
-    "name": "Биточки из курицы и сыра с запеченным картофелем",
-    "price": "156",
-    "old_price": "260",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bitochki-iz-kuritsy-i-syra-s-zapechennym-kartofelem-92843/"
   },
   "70074": {
     "name": "Котлеты с сырной начинкой и картофельным пюре",
@@ -103,20 +82,6 @@
     "old_price": "387",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pasta-rizoni-s-forelyu-v-slivochnom-souse-126078/"
-  },
-  "89186": {
-    "name": "Хлеб \"На кефире с сывороткой\", нарезка",
-    "price": "60",
-    "old_price": "100",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-na-kefire-s-syvorotkoy-89186/"
-  },
-  "20835": {
-    "name": "Блины с ветчиной (из свинины) и с сыром",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-s-vetchinoy-iz-svininy-i-s-syrom-20835/"
   },
   "46647": {
     "name": "Гречка с котлетами из индейки",
@@ -167,13 +132,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pasta-tortiloni-s-kuritsey-i-syrom-v-slivochno-tomatnom-souse-121449/"
   },
-  "63727": {
-    "name": "Клаб-сэндвич с курицей и яйцом",
-    "price": "144",
-    "old_price": "240",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/klab-sendvich-s-kuritsey-i-yaytsom-63727/"
-  },
   "68839": {
     "name": "Конвертики с творогом и зеленью",
     "price": "144",
@@ -187,13 +145,6 @@
     "old_price": "58",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bifilayf-detskiy-bez-dob-sakhara-2-272/"
-  },
-  "89997": {
-    "name": "Капуста тушеная с овощами",
-    "price": "114",
-    "old_price": "190",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kapusta-tushenaya-s-ovoshchami-89997/"
   },
   "18336": {
     "name": "Чиабатта",
@@ -230,26 +181,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/steyk-indeyki-po-argentinski-96079/"
   },
-  "70874": {
-    "name": "Шаурма с курицей, 230 г",
-    "price": "192",
-    "old_price": "320",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shaurma-s-kuritsey-70874/"
-  },
   "78481": {
     "name": "Чиабатта с куриным филе и соусом \"Песто\"",
     "price": "186",
     "old_price": "310",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-s-kurinym-file-i-sousom-pesto-78481/"
-  },
-  "123813": {
-    "name": "Крем-суп грибной в бутылке",
-    "price": "144",
-    "old_price": "240",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krem-sup-gribnoy-v-butylke-123813/"
   },
   "65170": {
     "name": "Мойва жареная, 200 г",
@@ -300,6 +237,41 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-glazirovannyy-a-rostagrokompleks-v-molochnom-shokolade-s-mandarinom-26-125825/"
   },
+  "127511": {
+    "name": "Салат \"Большой Цезарь\" с курицей",
+    "price": "666",
+    "old_price": "1110",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-bolshoy-tsezar-s-kuritsey-127511/"
+  },
+  "128717": {
+    "name": "Рулет куриный с грибами и медово-горчичным соусом",
+    "price": "209",
+    "old_price": "348",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/rulet-kurinyy-s-gribami-i-medovo-gorchichnym-sousom-128717/"
+  },
+  "124310": {
+    "name": "Полоска песочная со смородиной, веган",
+    "price": "115",
+    "old_price": "192",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/poloska-pesochnaya-so-smorodinoy-124310/"
+  },
+  "122949": {
+    "name": "Сэндвич на \"гречневом\" хлебе с окороком котто и соусом релиш",
+    "price": "161",
+    "old_price": "268",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sendvich-na-grechnevom-khlebe-s-okorokom-kotto-i-sousom-relish-122949/"
+  },
+  "118039": {
+    "name": "Утка \"Конфи\" в брусничном соусе с яблоком по-деревенски",
+    "price": "780",
+    "old_price": "1300",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/utka-konfi-v-brusnichnom-souse-s-yablokom-po-derevenski-118039/"
+  },
   "83736": {
     "name": "Торт \"Медовик карамельный с черной смородиной\"",
     "price": "446",
@@ -313,6 +285,13 @@
     "old_price": "308",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-shproty-pod-shuboy-104161/"
+  },
+  "116721": {
+    "name": "Фрикадельки куриные с картофельным пюре и брусничным соусом",
+    "price": "245",
+    "old_price": "408",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/frikadelki-kurinye-s-kartofelnym-pyure-i-brusnichnym-sousom-116721/"
   },
   "26198": {
     "name": "Изделие х/б \"Бородинский\" бездрожжевой",
@@ -328,33 +307,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chizkeyk-domashniy-s-vishney-77116/"
   },
+  "118102": {
+    "name": "Шашлык из свиного окорока с аджапсандали",
+    "price": "498",
+    "old_price": "830",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shashlyk-iz-svinogo-okoroka-s-adzhapsandali-118102/"
+  },
   "88810": {
     "name": "Кижуч чилийский слабосоленый ломтики, 100 г",
     "price": "297",
     "old_price": "495",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kizhuch-chiliyskiy-slabosolenyy-lomtiki-88810/"
-  },
-  "127511": {
-    "name": "Салат \"Большой Цезарь\" с курицей",
-    "price": "666",
-    "old_price": "1110",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-bolshoy-tsezar-s-kuritsey-127511/"
-  },
-  "128717": {
-    "name": "Рулет куриный с грибами и медово-горчичным соусом",
-    "price": "209",
-    "old_price": "348",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/rulet-kurinyy-s-gribami-i-medovo-gorchichnym-sousom-128717/"
-  },
-  "122949": {
-    "name": "Сэндвич на \"гречневом\" хлебе с окороком котто и соусом релиш",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-na-grechnevom-khlebe-s-okorokom-kotto-i-sousom-relish-122949/"
   },
   "126612": {
     "name": "Йогурт \"Кокосовый крем\" с миндалем и кокосовой стружкой",
@@ -363,39 +328,11 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/yogurt-kokosovyy-krem-s-mindalem-i-kokosovoy-struzhkoy-126612/"
   },
-  "118039": {
-    "name": "Утка \"Конфи\" в брусничном соусе с яблоком по-деревенски",
-    "price": "780",
-    "old_price": "1300",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/utka-konfi-v-brusnichnom-souse-s-yablokom-po-derevenski-118039/"
-  },
-  "116721": {
-    "name": "Фрикадельки куриные с картофельным пюре и брусничным соусом",
-    "price": "245",
-    "old_price": "408",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/frikadelki-kurinye-s-kartofelnym-pyure-i-brusnichnym-sousom-116721/"
-  },
   "107823": {
     "name": "Брецель на сливочном масле с кунжутом",
     "price": "91",
     "old_price": "152",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bretsel-na-slivochnom-masle-s-kunzhutom-107823/"
-  },
-  "118102": {
-    "name": "Шашлык из свиного окорока с аджапсандали",
-    "price": "498",
-    "old_price": "830",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shashlyk-iz-svinogo-okoroka-s-adzhapsandali-118102/"
-  },
-  "124310": {
-    "name": "Полоска песочная со смородиной, веган",
-    "price": "115",
-    "old_price": "192",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/poloska-pesochnaya-so-smorodinoy-124310/"
   }
 }
