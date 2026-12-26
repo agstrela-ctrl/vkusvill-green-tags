@@ -1,11 +1,4 @@
 {
-  "488": {
-    "name": "Филе грудки цыпленка-бройлера",
-    "price": "426",
-    "old_price": "710",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-grudki-tsyplenka-broylera-488/"
-  },
   "21270": {
     "name": "Авокадо Хасс, 2 шт",
     "price": "171",
@@ -111,13 +104,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-buterfest-s-semenami-podsolnechnika-125861/"
   },
-  "27161": {
-    "name": "Сырники из творога, кафе",
-    "price": "139",
-    "old_price": "232",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/syrniki-iz-tvoroga-27161/"
-  },
   "511": {
     "name": "Окорок свиной, охлажденный",
     "price": "402",
@@ -187,13 +173,6 @@
     "old_price": "420",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/indeyka-su-vid-s-zhyulenom-i-zapechennym-batatom-129252/"
-  },
-  "43098": {
-    "name": "Утенок табака",
-    "price": "465",
-    "old_price": "775",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/utenok-tabaka-43098/"
   },
   "115459": {
     "name": "Котлеты из мяса цыплят-бройлеров с сыром сулугуни и базиликом",
