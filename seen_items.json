@@ -1,11 +1,4 @@
 {
-  "89458": {
-    "name": "Салат \"Коул Слоу\" постный",
-    "price": "113",
-    "old_price": "188",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-koul-slou-postnyy-89458/"
-  },
   "129898": {
     "name": "Шарики со сливочно-рыбным риетом с икрой сельди",
     "price": "185",
@@ -125,6 +118,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-rybnyy-s-nerkoy-112444/"
   },
+  "93006": {
+    "name": "Кефир ЭкоНива 1% 1 л",
+    "price": "83",
+    "old_price": "139",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kefir-ekoniva-1-1-l-93006/"
+  },
   "129252": {
     "name": "Индейка су-вид с жюльеном и запеченным бататом",
     "price": "252",
@@ -152,12 +152,5 @@
     "old_price": "175",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salaka-nerazdelannaya-kholodnogo-kopcheniya-121893/"
-  },
-  "93006": {
-    "name": "Кефир ЭкоНива 1% 1 л",
-    "price": "83",
-    "old_price": "139",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kefir-ekoniva-1-1-l-93006/"
   }
 }
