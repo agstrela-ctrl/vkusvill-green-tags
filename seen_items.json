@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-stolichnyy-89206/"
   },
-  "129898": {
-    "name": "Шарики со сливочно-рыбным риетом с икрой сельди",
-    "price": "185",
-    "old_price": "308",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shariki-so-slivochno-rybnym-rietom-s-ikroy-seldi-129898/"
-  },
   "119570": {
     "name": "Огурцы с цветочком, 450 г",
     "price": "231",
@@ -26,13 +19,6 @@
     "old_price": "320",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grechka-s-kotletami-iz-indeyki-46647/"
-  },
-  "126977": {
-    "name": "Филе грудки утенка в маринаде \"Северные ягоды\", ~340 г",
-    "price": "849",
-    "old_price": "1415",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-grudki-utenka-v-marinade-severnye-yagody-126977/"
   },
   "63729": {
     "name": "Шаурма с курицей и печеным картофелем",
@@ -61,20 +47,6 @@
     "old_price": "352",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-dlya-bruskett-grano-s-semenami-lna-126451/"
-  },
-  "50142": {
-    "name": "Сметана безлактозная 20%, 200 г",
-    "price": "90",
-    "old_price": "150",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/smetana-bezlaktoznaya-20-50142/"
-  },
-  "52515": {
-    "name": "Омлет белковый с куриным филе, овощами и мягким сыром",
-    "price": "172",
-    "old_price": "287",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/omlet-belkovyy-s-kurinym-file-52515/"
   },
   "119016": {
     "name": "Микс из капусты краснокочанной, капусты белокочанной и моркови, нарезка",
@@ -111,20 +83,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salaka-nerazdelannaya-kholodnogo-kopcheniya-121893/"
   },
-  "125696": {
-    "name": "Яйцо куриное Окское С1 10 шт",
-    "price": "107",
-    "old_price": "178",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yaytso-kurinoe-okskoe-s1-10-sht-125696/"
-  },
-  "126681": {
-    "name": "Шея свиная в маринаде",
-    "price": "672",
-    "old_price": "1120",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sheya-svinaya-v-marinade-126681/"
-  },
   "115112": {
     "name": "Жаркое из кролика со сметаной",
     "price": "499",
@@ -138,13 +96,6 @@
     "old_price": "408",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-rybnyy-s-nerkoy-112444/"
-  },
-  "115459": {
-    "name": "Котлеты из мяса цыплят-бройлеров с сыром сулугуни и базиликом",
-    "price": "323",
-    "old_price": "538",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-iz-myasa-tsyplyat-broylerov-s-syrom-suluguni-i-bazilikom-115459/"
   },
   "59728": {
     "name": "Говядина Огузок",
