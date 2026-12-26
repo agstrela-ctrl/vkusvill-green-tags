@@ -34,13 +34,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kurinoe-file-zapechennoe-s-ovoshchami-22929/"
   },
-  "72834": {
-    "name": "Торт \"Светлые ночи\" с сырным кремом, 500 г",
-    "price": "490",
-    "old_price": "817",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-svetlye-nochi-s-syrnym-kremom-72834/"
-  },
   "70074": {
     "name": "Котлеты с сырной начинкой и картофельным пюре",
     "price": "234",
@@ -118,13 +111,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/boul-50-25-25-s-bulgurom-127069/"
   },
-  "61885": {
-    "name": "Говядина филей, 550 г",
-    "price": "536",
-    "old_price": "894",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-filey-61885/"
-  },
   "121449": {
     "name": "Паста Тортильони с курицей и сыром в сливочно-томатном соусе",
     "price": "185",
@@ -153,13 +139,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-18336/"
   },
-  "97552": {
-    "name": "Котлеты из мяса цыплёнка-бройлера и индейки с моцареллой",
-    "price": "263",
-    "old_price": "438",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-iz-myasa-tsyplyenka-broylera-i-indeyki-s-motsarelloy-97552/"
-  },
   "58201": {
     "name": "Кефир 1%, 290 г",
     "price": "42",
@@ -180,13 +159,6 @@
     "old_price": "613",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/steyk-indeyki-po-argentinski-96079/"
-  },
-  "78481": {
-    "name": "Чиабатта с куриным филе и соусом \"Песто\"",
-    "price": "186",
-    "old_price": "310",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chiabatta-s-kurinym-file-i-sousom-pesto-78481/"
   },
   "65170": {
     "name": "Мойва жареная, 200 г",
@@ -223,20 +195,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-rietom-iz-pecheni-treski-i-ikry-moyvy-127541/"
   },
-  "126571": {
-    "name": "Мясо бедра бескостное цыпленка-бройлера Петелинка охл., 800г",
-    "price": "366",
-    "old_price": "610",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/myaso-bedra-beskostnoe-tsyplenka-broylera-petelinka-okhl-126571/"
-  },
-  "125825": {
-    "name": "Десерт глазированный А.Ростагрокомплекс в молочном шоколаде с мандарином 26%, 40г",
-    "price": "65",
-    "old_price": "109",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/desert-glazirovannyy-a-rostagrokompleks-v-molochnom-shokolade-s-mandarinom-26-125825/"
-  },
   "127511": {
     "name": "Салат \"Большой Цезарь\" с курицей",
     "price": "666",
@@ -250,20 +208,6 @@
     "old_price": "348",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/rulet-kurinyy-s-gribami-i-medovo-gorchichnym-sousom-128717/"
-  },
-  "124310": {
-    "name": "Полоска песочная со смородиной, веган",
-    "price": "115",
-    "old_price": "192",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/poloska-pesochnaya-so-smorodinoy-124310/"
-  },
-  "122949": {
-    "name": "Сэндвич на \"гречневом\" хлебе с окороком котто и соусом релиш",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-na-grechnevom-khlebe-s-okorokom-kotto-i-sousom-relish-122949/"
   },
   "118039": {
     "name": "Утка \"Конфи\" в брусничном соусе с яблоком по-деревенски",
@@ -320,19 +264,5 @@
     "old_price": "495",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kizhuch-chiliyskiy-slabosolenyy-lomtiki-88810/"
-  },
-  "126612": {
-    "name": "Йогурт \"Кокосовый крем\" с миндалем и кокосовой стружкой",
-    "price": "85",
-    "old_price": "142",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yogurt-kokosovyy-krem-s-mindalem-i-kokosovoy-struzhkoy-126612/"
-  },
-  "107823": {
-    "name": "Брецель на сливочном масле с кунжутом",
-    "price": "91",
-    "old_price": "152",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bretsel-na-slivochnom-masle-s-kunzhutom-107823/"
   }
 }
