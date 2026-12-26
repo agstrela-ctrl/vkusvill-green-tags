@@ -146,20 +146,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/yaytso-kurinoe-okskoe-s1-10-sht-125696/"
   },
-  "129252": {
-    "name": "Индейка су-вид с жюльеном и запеченным бататом",
-    "price": "252",
-    "old_price": "420",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/indeyka-su-vid-s-zhyulenom-i-zapechennym-batatom-129252/"
-  },
-  "59728": {
-    "name": "Говядина Огузок",
-    "price": "936",
-    "old_price": "1560",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-oguzok-59728/"
-  },
   "39461": {
     "name": "Салат мимоза, 300 г",
     "price": "293",
@@ -188,12 +174,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-rybnyy-s-nerkoy-112444/"
   },
-  "93006": {
-    "name": "Кефир ЭкоНива 1% 1 л",
-    "price": "83",
-    "old_price": "139",
+  "129252": {
+    "name": "Индейка су-вид с жюльеном и запеченным бататом",
+    "price": "252",
+    "old_price": "420",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kefir-ekoniva-1-1-l-93006/"
+    "link": "https://vkusvill.ru/goods/indeyka-su-vid-s-zhyulenom-i-zapechennym-batatom-129252/"
   },
   "43098": {
     "name": "Утенок табака",
@@ -209,11 +195,25 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotlety-iz-myasa-tsyplyat-broylerov-s-syrom-suluguni-i-bazilikom-115459/"
   },
+  "59728": {
+    "name": "Говядина Огузок",
+    "price": "936",
+    "old_price": "1560",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/govyadina-oguzok-59728/"
+  },
   "121893": {
     "name": "Салака неразделанная холодного копчения, 200 г",
     "price": "105",
     "old_price": "175",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salaka-nerazdelannaya-kholodnogo-kopcheniya-121893/"
+  },
+  "93006": {
+    "name": "Кефир ЭкоНива 1% 1 л",
+    "price": "83",
+    "old_price": "139",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kefir-ekoniva-1-1-l-93006/"
   }
 }
