@@ -27,26 +27,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
   },
-  "67188": {
-    "name": "Лук зеленый, 50 г",
-    "price": "59",
-    "old_price": "98",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/luk-zelenyy-67188/"
-  },
   "123464": {
     "name": "Щи из свежей капусты с курицей, 270 г",
     "price": "137",
     "old_price": "228",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shchi-iz-svezhey-kapusty-s-kuritsey-123464/"
-  },
-  "31275": {
-    "name": "Укроп, 100 г",
-    "price": "63",
-    "old_price": "105",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ukrop-31275/"
   },
   "126451": {
     "name": "Хлеб для брускетт \"Грано\" с семенами льна",
@@ -97,20 +83,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-skandinavskiy-tselnozern-na-zakvaske-65461/"
   },
-  "71623": {
-    "name": "Блины с клубникой",
-    "price": "137",
-    "old_price": "228",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-s-klubnikoy-71623/"
-  },
-  "127599": {
-    "name": "Проростки микс основа для салата, 115г",
-    "price": "105",
-    "old_price": "175",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/prorostki-miks-osnova-dlya-salata-127599/"
-  },
   "121893": {
     "name": "Салака неразделанная холодного копчения, 200 г",
     "price": "105",
@@ -131,13 +103,6 @@
     "old_price": "408",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-rybnyy-s-nerkoy-112444/"
-  },
-  "59728": {
-    "name": "Говядина Огузок",
-    "price": "936",
-    "old_price": "1560",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-oguzok-59728/"
   },
   "17718": {
     "name": "Горбуша филе кусочки в масле, 180 г",
