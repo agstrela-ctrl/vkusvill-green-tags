@@ -34,13 +34,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kurinoe-file-zapechennoe-s-ovoshchami-22929/"
   },
-  "70074": {
-    "name": "Котлеты с сырной начинкой и картофельным пюре",
-    "price": "234",
-    "old_price": "390",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-s-syrnoy-nachinkoy-i-kartofelnym-pyure-70074/"
-  },
   "105270": {
     "name": "Комбо-набор: Котлета куриная с картофельным пюре и Салат \"Витаминный\" с лимонной заправкой",
     "price": "240",
@@ -90,13 +83,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pasta-tselnozernovaya-s-tuntsom-i-zapechennymi-tomatami-122564/"
   },
-  "122034": {
-    "name": "Крыло индейки в маринаде с лимоном и перцем",
-    "price": "384",
-    "old_price": "640",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krylo-indeyki-v-marinade-s-limonom-i-pertsem-122034/"
-  },
   "127069": {
     "name": "Боул \"50/25/25\" с булгуром, киноа и куриным филе су-вид",
     "price": "222",
@@ -125,13 +111,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-18336/"
   },
-  "58201": {
-    "name": "Кефир 1%, 290 г",
-    "price": "42",
-    "old_price": "70",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kefir-1-58201/"
-  },
   "104701": {
     "name": "Закрытый омлет с ветчиной и сыром, кафе",
     "price": "161",
@@ -146,26 +125,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/steyk-indeyki-po-argentinski-96079/"
   },
-  "15924": {
-    "name": "Котлеты из щуки охл., 300 г",
-    "price": "210",
-    "old_price": "350",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-iz-shchuki-okhl-15924/"
-  },
   "102642": {
     "name": "Сэндвич-ролл с курицей и сливочным сыром",
     "price": "150",
     "old_price": "250",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-roll-s-kuritsey-i-slivochnym-syrom-102642/"
-  },
-  "86566": {
-    "name": "Сельдь тихоокеан. филе без кожи соленая с петрушкой, 200 г",
-    "price": "138",
-    "old_price": "230",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/seld-tikhookean-file-bez-kozhi-solenaya-s-petrushkoy-86566/"
   },
   "127541": {
     "name": "Профитроли открытые с риетом из печени трески и икры мойвы",
@@ -181,20 +146,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/rulet-kurinyy-s-gribami-i-medovo-gorchichnym-sousom-128717/"
   },
-  "118039": {
-    "name": "Утка \"Конфи\" в брусничном соусе с яблоком по-деревенски",
-    "price": "780",
-    "old_price": "1300",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/utka-konfi-v-brusnichnom-souse-s-yablokom-po-derevenski-118039/"
-  },
-  "83736": {
-    "name": "Торт \"Медовик карамельный с черной смородиной\"",
-    "price": "446",
-    "old_price": "744",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-medovik-karamelnyy-s-chernoy-smorodinoy-83736/"
-  },
   "104161": {
     "name": "Салат \"Шпроты под шубой\"",
     "price": "185",
@@ -209,6 +160,27 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/frikadelki-kurinye-s-kartofelnym-pyure-i-brusnichnym-sousom-116721/"
   },
+  "88810": {
+    "name": "Кижуч чилийский слабосоленый ломтики, 100 г",
+    "price": "297",
+    "old_price": "495",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kizhuch-chiliyskiy-slabosolenyy-lomtiki-88810/"
+  },
+  "118039": {
+    "name": "Утка \"Конфи\" в брусничном соусе с яблоком по-деревенски",
+    "price": "780",
+    "old_price": "1300",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/utka-konfi-v-brusnichnom-souse-s-yablokom-po-derevenski-118039/"
+  },
+  "83736": {
+    "name": "Торт \"Медовик карамельный с черной смородиной\"",
+    "price": "446",
+    "old_price": "744",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-medovik-karamelnyy-s-chernoy-smorodinoy-83736/"
+  },
   "26198": {
     "name": "Изделие х/б \"Бородинский\" бездрожжевой",
     "price": "49",
@@ -216,25 +188,11 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-borodinskiy-bezdrozhzhevoy-26198/"
   },
-  "77116": {
-    "name": "Чизкейк \"Домашний\" с вишней",
-    "price": "437",
-    "old_price": "728",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chizkeyk-domashniy-s-vishney-77116/"
-  },
   "118102": {
     "name": "Шашлык из свиного окорока с аджапсандали",
     "price": "498",
     "old_price": "830",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shashlyk-iz-svinogo-okoroka-s-adzhapsandali-118102/"
-  },
-  "88810": {
-    "name": "Кижуч чилийский слабосоленый ломтики, 100 г",
-    "price": "297",
-    "old_price": "495",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kizhuch-chiliyskiy-slabosolenyy-lomtiki-88810/"
   }
 }
