@@ -34,13 +34,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/plov-s-kuritsey-28799/"
   },
-  "23995": {
-    "name": "Стейк из филе грудки цыпленка-бройлера",
-    "price": "224",
-    "old_price": "373",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/steyk-iz-file-grudki-tsyplenka-broylera-23995/"
-  },
   "67492": {
     "name": "Рис с куриной бризолью",
     "price": "198",
@@ -160,13 +153,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-salatnyy-tsezar-140-g-69912/"
   },
-  "74272": {
-    "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
-    "price": "77",
-    "old_price": "128",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
-  },
   "128321": {
     "name": "Хлеб \"Солнечный\" со льном, на закваске",
     "price": "71",
@@ -180,13 +166,6 @@
     "old_price": "536",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-tiramisu-69161/"
-  },
-  "60334": {
-    "name": "Огурцы гладкие, 600 г",
-    "price": "189",
-    "old_price": "315",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ogurtsy-gladkie-60334/"
   },
   "37319": {
     "name": "Сэндвич ролл с лососем и шпинатом",
@@ -292,13 +271,6 @@
     "old_price": "268",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zakrytyy-omlet-s-vetchinoy-i-syrom-104701/"
-  },
-  "43088": {
-    "name": "Блины с грушей и мягким сыром",
-    "price": "137",
-    "old_price": "228",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-s-grushey-i-myagkim-syrom-43088/"
   },
   "103754": {
     "name": "Сосиски куриные с картофельным пюре и салат винегрет, 390 г",
@@ -474,13 +446,6 @@
     "old_price": "78",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-solodovyy-s-grechnevoy-mukoy-123009/"
-  },
-  "126622": {
-    "name": "Бедро цыпленка-бройлера Петелинка охл., ~ 900г",
-    "price": "269",
-    "old_price": "448",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bedro-tsyplenka-broylera-petelinka-okhl-126622/"
   },
   "21394": {
     "name": "Кукуруза мини",
