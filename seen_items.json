@@ -27,13 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/boul-50-25-25-s-bulgurom-127069/"
   },
-  "18336": {
-    "name": "Чиабатта",
-    "price": "76",
-    "old_price": "127",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chiabatta-18336/"
-  },
   "127541": {
     "name": "Профитроли открытые с риетом из печени трески и икры мойвы",
     "price": "528",
@@ -68,12 +61,5 @@
     "old_price": "82",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-borodinskiy-bezdrozhzhevoy-26198/"
-  },
-  "118102": {
-    "name": "Шашлык из свиного окорока с аджапсандали",
-    "price": "498",
-    "old_price": "830",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shashlyk-iz-svinogo-okoroka-s-adzhapsandali-118102/"
   }
 }
