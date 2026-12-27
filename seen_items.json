@@ -1,11 +1,4 @@
 {
-  "70323": {
-    "name": "Форель малосоленая ломтики с укропом, 100 г",
-    "price": "218",
-    "old_price": "363",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/forel-malosolenaya-lomtiki-s-ukropom-70323/"
-  },
   "129898": {
     "name": "Шарики со сливочно-рыбным риетом с икрой сельди",
     "price": "185",
@@ -40,13 +33,6 @@
     "old_price": "320",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grechka-s-kotletami-iz-indeyki-46647/"
-  },
-  "66903": {
-    "name": "Гречка по-купечески",
-    "price": "150",
-    "old_price": "250",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/grechka-po-kupecheski-66903/"
   },
   "62775": {
     "name": "Поджарка из говядины, 300 г",
@@ -97,13 +83,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sochniki-s-tvorogom-nabor-250-g-65395/"
   },
-  "78790": {
-    "name": "Суп \"Грибной\" с домашней лапшой",
-    "price": "127",
-    "old_price": "211",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-gribnoy-s-domashney-lapshoy-78790/"
-  },
   "125183": {
     "name": "Омлет \"Школьный\"",
     "price": "117",
@@ -118,26 +97,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/vertuta-s-kartofelem-i-gribami-postnaya-108520/"
   },
-  "99359": {
-    "name": "Шаурма с курицей и соусом \"Бургер\"",
-    "price": "192",
-    "old_price": "320",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shaurma-s-kuritsey-i-sousom-burger-99359/"
-  },
   "81642": {
     "name": "Тостовый круассан с курицей и соусом цезарь, кафе",
     "price": "161",
     "old_price": "268",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tostovyy-kruassan-s-kuritsey-i-sousom-tsezar-81642/"
-  },
-  "1680": {
-    "name": "Бифштекс рубленый, 400 г",
-    "price": "395",
-    "old_price": "658",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bifshteks-rublenyy-1680/"
   },
   "98251": {
     "name": "Творог рассыпчатый \"Малина\" 4%",
@@ -187,13 +152,6 @@
     "old_price": "280",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-roll-s-govyadinoy-su-vid-93910/"
-  },
-  "117221": {
-    "name": "Сэндвич ролл \"Цезарь\" с креветками",
-    "price": "192",
-    "old_price": "320",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-tsezar-s-krevetkami-117221/"
   },
   "127541": {
     "name": "Профитроли открытые с риетом из печени трески и икры мойвы",
