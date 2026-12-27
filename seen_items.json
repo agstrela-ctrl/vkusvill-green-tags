@@ -27,13 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-iz-svekly-s-chernoslivom-i-gretskimi-orekhami-79208/"
   },
-  "46647": {
-    "name": "Гречка с котлетами из индейки",
-    "price": "192",
-    "old_price": "320",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/grechka-s-kotletami-iz-indeyki-46647/"
-  },
   "26305": {
     "name": "Хлеб \"Романовский\", нарезка",
     "price": "181",
@@ -69,13 +62,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/boul-50-25-25-s-bulgurom-127069/"
   },
-  "65395": {
-    "name": "Сочники с творогом (набор 250 г)",
-    "price": "222",
-    "old_price": "370",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sochniki-s-tvorogom-nabor-250-g-65395/"
-  },
   "78790": {
     "name": "Суп \"Грибной\" с домашней лапшой",
     "price": "127",
@@ -90,20 +76,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tostovyy-kruassan-s-kuritsey-i-sousom-tsezar-81642/"
   },
-  "98251": {
-    "name": "Творог рассыпчатый \"Малина\" 4%",
-    "price": "88",
-    "old_price": "146",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-rassypchatyy-malina-4-98251/"
-  },
-  "123910": {
-    "name": "Сэндвич \"Вкусмаффин\" с яйцом и беконом",
-    "price": "144",
-    "old_price": "240",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-vkusmaffin-s-yaytsom-i-bekonom-123910/"
-  },
   "43060": {
     "name": "Творог с изюмом без доб. сахара 9%, 90 г",
     "price": "53",
@@ -111,26 +83,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-s-izyumom-bez-dob-sakhara-9-43060/"
   },
-  "127541": {
-    "name": "Профитроли открытые с риетом из печени трески и икры мойвы",
-    "price": "528",
-    "old_price": "880",
+  "78481": {
+    "name": "Чиабатта с куриным филе и соусом \"Песто\"",
+    "price": "186",
+    "old_price": "310",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-rietom-iz-pecheni-treski-i-ikry-moyvy-127541/"
-  },
-  "104554": {
-    "name": "Хлеб Коломенское Бородинский нарезка 400 г",
-    "price": "56",
-    "old_price": "94",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-kolomenskoe-borodinskiy-narezka-400-g-104554/"
-  },
-  "88810": {
-    "name": "Кижуч чилийский слабосоленый ломтики, 100 г",
-    "price": "297",
-    "old_price": "495",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kizhuch-chiliyskiy-slabosolenyy-lomtiki-88810/"
+    "link": "https://vkusvill.ru/goods/chiabatta-s-kurinym-file-i-sousom-pesto-78481/"
   },
   "118039": {
     "name": "Утка \"Конфи\" в брусничном соусе с яблоком по-деревенски",
@@ -145,5 +103,26 @@
     "old_price": "82",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-borodinskiy-bezdrozhzhevoy-26198/"
+  },
+  "127541": {
+    "name": "Профитроли открытые с риетом из печени трески и икры мойвы",
+    "price": "528",
+    "old_price": "880",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-rietom-iz-pecheni-treski-i-ikry-moyvy-127541/"
+  },
+  "88810": {
+    "name": "Кижуч чилийский слабосоленый ломтики, 100 г",
+    "price": "297",
+    "old_price": "495",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kizhuch-chiliyskiy-slabosolenyy-lomtiki-88810/"
+  },
+  "104554": {
+    "name": "Хлеб Коломенское Бородинский нарезка 400 г",
+    "price": "56",
+    "old_price": "94",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-kolomenskoe-borodinskiy-narezka-400-g-104554/"
   }
 }
