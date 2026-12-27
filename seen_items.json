@@ -34,13 +34,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-s-izyumom-bez-dob-sakhara-9-43060/"
   },
-  "26198": {
-    "name": "Изделие х/б \"Бородинский\" бездрожжевой",
-    "price": "49",
-    "old_price": "82",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-borodinskiy-bezdrozhzhevoy-26198/"
-  },
   "127541": {
     "name": "Профитроли открытые с риетом из печени трески и икры мойвы",
     "price": "528",
@@ -54,19 +47,5 @@
     "old_price": "94",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-kolomenskoe-borodinskiy-narezka-400-g-104554/"
-  },
-  "88810": {
-    "name": "Кижуч чилийский слабосоленый ломтики, 100 г",
-    "price": "297",
-    "old_price": "495",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kizhuch-chiliyskiy-slabosolenyy-lomtiki-88810/"
-  },
-  "118039": {
-    "name": "Утка \"Конфи\" в брусничном соусе с яблоком по-деревенски",
-    "price": "780",
-    "old_price": "1300",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/utka-konfi-v-brusnichnom-souse-s-yablokom-po-derevenski-118039/"
   }
 }
