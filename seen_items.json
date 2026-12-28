@@ -1,18 +1,4 @@
 {
-  "111616": {
-    "name": "Паста \"Тальятелле\" с лимонной курицей",
-    "price": "198",
-    "old_price": "330",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pasta-talyatelle-s-limonnoy-kuritsey-111616/"
-  },
-  "75130": {
-    "name": "Филе форели на пару",
-    "price": "353",
-    "old_price": "588",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-foreli-na-paru-75130/"
-  },
   "125732": {
     "name": "Рулетики из йогурта с творожным кремом и вишневой начинкой",
     "price": "197",
@@ -33,13 +19,6 @@
     "old_price": "155",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-dvukhsolodovyy-s-proroshchennym-zernom-115131/"
-  },
-  "83024": {
-    "name": "Филе грудки цыпленка-бройлера на зерновом откорме",
-    "price": "435",
-    "old_price": "725",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-grudki-tsyplenka-broylera-na-zernovom-otkorme-83024/"
   },
   "16943": {
     "name": "Блины с творогом, 210 г",
@@ -125,13 +104,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lavash-armyanskiy-tandyrnyy-60272/"
   },
-  "68228": {
-    "name": "Творог \"Пластовой\" из топленого молока 9%, 200 г",
-    "price": "117",
-    "old_price": "195",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-plastovoy-iz-toplenogo-moloka-9-68228/"
-  },
   "71220": {
     "name": "Каша рисовая безмолочная на кокосе, 250 г",
     "price": "145",
@@ -202,40 +174,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sosiski-kurinye-s-kartofelnym-pyure-79479/"
   },
-  "73318": {
-    "name": "Котлеты рубленые говяжьи",
-    "price": "229",
-    "old_price": "381",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-rublenye-govyazhi-73318/"
-  },
   "93525": {
     "name": "Шашлычок из бедра цыпленка-бройлера с паприкой",
     "price": "236",
     "old_price": "394",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shashlychok-iz-bedra-tsyplenka-broylera-s-paprikoy-93525/"
-  },
-  "62810": {
-    "name": "Бефстроганов, 360 г",
-    "price": "380",
-    "old_price": "633",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/befstroganov-62810/"
-  },
-  "122563": {
-    "name": "Масса творожная с шоколадной крошкой 16,5%",
-    "price": "65",
-    "old_price": "108",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/massa-tvorozhnaya-s-shokoladnoy-kroshkoy-16-122563/"
-  },
-  "126407": {
-    "name": "Десерт молочный \"Наполеон\" без добавления сахара",
-    "price": "163",
-    "old_price": "272",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/desert-molochnyy-napoleon-bez-dobavleniya-sakhara-126407/"
   },
   "112643": {
     "name": "Бедра цыплят-бройлеров в чесночном маринаде",
@@ -244,20 +188,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bedra-tsyplyat-broylerov-v-chesnochnom-marinade-112643/"
   },
-  "102303": {
-    "name": "Пирог Тирольские пироги Вишня-Клубника 690 г",
-    "price": "537",
-    "old_price": "895",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirog-tirolskie-pirogi-vishnya-klubnika-690-g-102303/"
-  },
-  "123060": {
-    "name": "Масса творожная Ростагроэкспорт Особая Шоколад и Изюм 23% 180 г",
-    "price": "107",
-    "old_price": "179",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/massa-tvorozhnaya-rostagroeksport-osobaya-shokolad-i-izyum-23-180-g-123060/"
-  },
   "122739": {
     "name": "Куриное филе с кускусом и зеленым горошком",
     "price": "215",
@@ -265,12 +195,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kurinoe-file-s-kuskusom-i-zelenym-goroshkom-122739/"
   },
-  "102642": {
-    "name": "Сэндвич-ролл с курицей и сливочным сыром",
-    "price": "150",
-    "old_price": "250",
+  "126407": {
+    "name": "Десерт молочный \"Наполеон\" без добавления сахара",
+    "price": "163",
+    "old_price": "272",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-s-kuritsey-i-slivochnym-syrom-102642/"
+    "link": "https://vkusvill.ru/goods/desert-molochnyy-napoleon-bez-dobavleniya-sakhara-126407/"
   },
   "101030": {
     "name": "Говядина тушеная с лисичками и пастой Ризо в сливочно-грибном соусе",
@@ -286,12 +216,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kurinoe-file-gril-122839/"
   },
-  "125078": {
-    "name": "Биойогурт \"Клубника-банан\" на сиропе топинамбура\" 5,3%, 180 г",
-    "price": "60",
-    "old_price": "100",
+  "102303": {
+    "name": "Пирог Тирольские пироги Вишня-Клубника 690 г",
+    "price": "537",
+    "old_price": "895",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/bioyogurt-klubnika-banan-na-sirope-topinambura-5-125078/"
+    "link": "https://vkusvill.ru/goods/pirog-tirolskie-pirogi-vishnya-klubnika-690-g-102303/"
+  },
+  "123060": {
+    "name": "Масса творожная Ростагроэкспорт Особая Шоколад и Изюм 23% 180 г",
+    "price": "107",
+    "old_price": "179",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/massa-tvorozhnaya-rostagroeksport-osobaya-shokolad-i-izyum-23-180-g-123060/"
   },
   "129040": {
     "name": "Утенок табака в маринаде \"Пряное манго\" Озерка охл., ~2,2 кг",
@@ -299,6 +236,13 @@
     "old_price": "880",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/utenok-tabaka-v-marinade-pryanoe-mango-ozerka-okhl-129040/"
+  },
+  "62810": {
+    "name": "Бефстроганов, 360 г",
+    "price": "380",
+    "old_price": "633",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/befstroganov-62810/"
   },
   "125081": {
     "name": "Крокеты по-французски с грибами и творожным сыром",
