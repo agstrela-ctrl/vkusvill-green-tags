@@ -6,20 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pasta-rizoni-s-syrnym-sousom-i-kuritsey-112440/"
   },
-  "38977": {
-    "name": "Салат свекольный с грецким орехом",
-    "price": "124",
-    "old_price": "206",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-svekolnyy-s-gretskim-orekhom-38977/"
-  },
-  "124126": {
-    "name": "Десерт \"Тирамису\" с семенами чиа, 120 г",
-    "price": "139",
-    "old_price": "232",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/desert-tiramisu-s-semenami-chia-124126/"
-  },
   "58178": {
     "name": "Крем-суп с тыквой и индейкой",
     "price": "137",
@@ -34,26 +20,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-na-kefire-s-syvorotkoy-89186/"
   },
-  "128321": {
-    "name": "Хлеб \"Солнечный\" со льном, на закваске",
-    "price": "71",
-    "old_price": "118",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-solnechnyy-so-lnom-128321/"
-  },
   "91332": {
     "name": "Суп Фо Бо",
     "price": "216",
     "old_price": "360",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-fo-bo-91332/"
-  },
-  "126451": {
-    "name": "Хлеб для брускетт \"Грано\" с семенами льна",
-    "price": "211",
-    "old_price": "352",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-dlya-bruskett-grano-s-semenami-lna-126451/"
   },
   "129913": {
     "name": "Чиабатта с тунцом, яйцом и соусом цезарь",
