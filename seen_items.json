@@ -237,20 +237,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/file-indeyki-gril-s-kuskusom-i-brokkoli-122736/"
   },
-  "121009": {
-    "name": "Гнезда из цыпленка-бройлера и индейки \"По-итальянски\"",
-    "price": "204",
-    "old_price": "340",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/gnezda-iz-tsyplenka-broylera-i-indeyki-po-italyanski-121009/"
-  },
-  "127069": {
-    "name": "Боул \"50/25/25\" с булгуром, киноа и куриным филе су-вид",
-    "price": "222",
-    "old_price": "370",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/boul-50-25-25-s-bulgurom-127069/"
-  },
   "69997": {
     "name": "Рулет для запекания с черносливом и грецким орехом",
     "price": "699",
@@ -258,33 +244,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/rulet-dlya-zapekaniya-s-chernoslivom-i-gretskim-orekhom-69997/"
   },
-  "73475": {
-    "name": "Торт \"Бенто\" с клубникой (С Днем Рождения)",
-    "price": "332",
-    "old_price": "554",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-bento-s-klubnikoy-s-dnem-rozhdeniya-73475/"
-  },
-  "18640": {
-    "name": "Ежевика, 125 г",
-    "price": "342",
-    "old_price": "570",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ezhevika-18640/"
-  },
   "88463": {
     "name": "Голубика \"Сердце\", 125 г",
     "price": "239",
     "old_price": "398",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/golubika-serdtse-88463/"
-  },
-  "122910": {
-    "name": "Фруктовый микс (ананас, киви, клубника), 140 г",
-    "price": "198",
-    "old_price": "330",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/fruktovyy-miks-ananas-122910/"
   },
   "20324": {
     "name": "Котлеты из трески охл., 300 г",
@@ -300,26 +265,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bioyogurt-koziy-pitevoy-s-zemlyanikoy-3-4-12191/"
   },
-  "125477": {
-    "name": "Салат с фасолью и куриной ветчиной",
-    "price": "159",
-    "old_price": "265",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
-  },
   "127541": {
     "name": "Профитроли открытые с риетом из печени трески и икры мойвы",
     "price": "528",
     "old_price": "880",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-rietom-iz-pecheni-treski-i-ikry-moyvy-127541/"
-  },
-  "119817": {
-    "name": "Пирожок \"Карельский\" с куриной печенью",
-    "price": "88",
-    "old_price": "147",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhok-karelskiy-s-kurinoy-pechenyu-119817/"
   },
   "74914": {
     "name": "Шашлык из мяса бедра цыпленка-бройлера \"По-деревенски\"",
@@ -335,11 +286,60 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grissini-s-syrom-palermo-121600/"
   },
+  "121009": {
+    "name": "Гнезда из цыпленка-бройлера и индейки \"По-итальянски\"",
+    "price": "204",
+    "old_price": "340",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/gnezda-iz-tsyplenka-broylera-i-indeyki-po-italyanski-121009/"
+  },
+  "127069": {
+    "name": "Боул \"50/25/25\" с булгуром, киноа и куриным филе су-вид",
+    "price": "222",
+    "old_price": "370",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/boul-50-25-25-s-bulgurom-127069/"
+  },
+  "18640": {
+    "name": "Ежевика, 125 г",
+    "price": "342",
+    "old_price": "570",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ezhevika-18640/"
+  },
+  "122910": {
+    "name": "Фруктовый микс (ананас, киви, клубника), 140 г",
+    "price": "198",
+    "old_price": "330",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/fruktovyy-miks-ananas-122910/"
+  },
+  "125477": {
+    "name": "Салат с фасолью и куриной ветчиной",
+    "price": "159",
+    "old_price": "265",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-s-fasolyu-i-kurinoy-vetchinoy-125477/"
+  },
+  "119817": {
+    "name": "Пирожок \"Карельский\" с куриной печенью",
+    "price": "88",
+    "old_price": "147",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pirozhok-karelskiy-s-kurinoy-pechenyu-119817/"
+  },
   "123009": {
     "name": "Хлеб \"Солодовый\" с гречневой мукой, нарезка",
     "price": "47",
     "old_price": "78",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-solodovyy-s-grechnevoy-mukoy-123009/"
+  },
+  "73475": {
+    "name": "Торт \"Бенто\" с клубникой (С Днем Рождения)",
+    "price": "332",
+    "old_price": "554",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-bento-s-klubnikoy-s-dnem-rozhdeniya-73475/"
   }
 }
