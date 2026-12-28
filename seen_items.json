@@ -20,26 +20,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/krem-sup-s-tykvoy-i-indeykoy-58178/"
   },
-  "122737": {
-    "name": "Куриное филе гриль с киноа и овощами",
-    "price": "251",
-    "old_price": "418",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kurinoe-file-gril-s-kinoa-i-ovoshchami-122737/"
-  },
   "89186": {
     "name": "Хлеб \"На кефире с сывороткой\", нарезка",
     "price": "60",
     "old_price": "100",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-na-kefire-s-syvorotkoy-89186/"
-  },
-  "46647": {
-    "name": "Гречка с котлетами из индейки",
-    "price": "192",
-    "old_price": "320",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/grechka-s-kotletami-iz-indeyki-46647/"
   },
   "19080": {
     "name": "Хлеб \"Донской\", нарезка",
@@ -89,13 +75,6 @@
     "old_price": "260",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-s-tuntsom-129913/"
-  },
-  "103754": {
-    "name": "Сосиски куриные с картофельным пюре и салат винегрет, 390 г",
-    "price": "234",
-    "old_price": "390",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sosiski-kurinye-s-kartofelnym-pyure-i-salat-vinegret-103754/"
   },
   "37319": {
     "name": "Сэндвич ролл с лососем и шпинатом",
