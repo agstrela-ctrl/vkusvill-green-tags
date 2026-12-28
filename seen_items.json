@@ -27,13 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-pyure-syrnyy-s-grenkami-50163/"
   },
-  "28799": {
-    "name": "Плов с курицей",
-    "price": "156",
-    "old_price": "260",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/plov-s-kuritsey-28799/"
-  },
   "67492": {
     "name": "Рис с куриной бризолью",
     "price": "198",
@@ -118,26 +111,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grechka-s-kotletami-iz-indeyki-46647/"
   },
-  "82338": {
-    "name": "Наггетсы куриные, 500 г",
-    "price": "311",
-    "old_price": "518",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/naggetsy-kurinye-82338/"
-  },
   "98596": {
     "name": "Салат \"Морковь по-корейски\", 180 г",
     "price": "75",
     "old_price": "125",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-morkov-po-koreyski-98596/"
-  },
-  "14993": {
-    "name": "Морковь-мини",
-    "price": "78",
-    "old_price": "130",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/morkov-mini-14993/"
   },
   "126598": {
     "name": "Онигири \"Крабовый салат\"",
@@ -159,13 +138,6 @@
     "old_price": "118",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-solnechnyy-so-lnom-128321/"
-  },
-  "69161": {
-    "name": "Десерт \"Тирамису\", 300 г",
-    "price": "322",
-    "old_price": "536",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/desert-tiramisu-69161/"
   },
   "37319": {
     "name": "Сэндвич ролл с лососем и шпинатом",
@@ -223,13 +195,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bedro-beskostnoe-tsyplenka-broylera-v-marinade-mango-chili-120571/"
   },
-  "125236": {
-    "name": "Галета \"Вишневая\" без добавления сахара",
-    "price": "148",
-    "old_price": "246",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/galeta-vishnevaya-bez-dobavleniya-sakhara-125236/"
-  },
   "126451": {
     "name": "Хлеб для брускетт \"Грано\" с семенами льна",
     "price": "211",
@@ -285,13 +250,6 @@
     "old_price": "250",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/granat-zerna-84710/"
-  },
-  "90296": {
-    "name": "Котлета для бургера из говядины с сыром",
-    "price": "254",
-    "old_price": "423",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotleta-dlya-burgera-iz-govyadiny-s-syrom-90296/"
   },
   "129913": {
     "name": "Чиабатта с тунцом, яйцом и соусом цезарь",
@@ -446,12 +404,5 @@
     "old_price": "78",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-solodovyy-s-grechnevoy-mukoy-123009/"
-  },
-  "21394": {
-    "name": "Кукуруза мини",
-    "price": "141",
-    "old_price": "235",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kukuruza-mini-21394/"
   }
 }
