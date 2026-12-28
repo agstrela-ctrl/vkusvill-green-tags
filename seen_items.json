@@ -27,13 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-na-kefire-s-syvorotkoy-89186/"
   },
-  "19080": {
-    "name": "Хлеб \"Донской\", нарезка",
-    "price": "30",
-    "old_price": "50",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
-  },
   "69912": {
     "name": "Микс салатный \"Цезарь\" 140 г",
     "price": "131",
@@ -48,20 +41,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-solnechnyy-so-lnom-128321/"
   },
-  "127287": {
-    "name": "Фрикадельки из мяса цыплят-бройлеров для супа",
-    "price": "159",
-    "old_price": "265",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/frikadelki-iz-myasa-tsyplyat-broylerov-dlya-supa-127287/"
-  },
-  "36430": {
-    "name": "Биточки из мяса цыплят-бройлеров с сыром",
-    "price": "275",
-    "old_price": "458",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bitochki-iz-myasa-tsyplyat-broylerov-s-syrom-36430/"
-  },
   "126451": {
     "name": "Хлеб для брускетт \"Грано\" с семенами льна",
     "price": "211",
@@ -75,13 +54,6 @@
     "old_price": "260",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-s-tuntsom-129913/"
-  },
-  "37319": {
-    "name": "Сэндвич ролл с лососем и шпинатом",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-s-lososem-i-shpinatom-37319/"
   },
   "17398": {
     "name": "Проростки Фасоли (маш)",
@@ -103,13 +75,6 @@
     "old_price": "880",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-rietom-iz-pecheni-treski-i-ikry-moyvy-127541/"
-  },
-  "74914": {
-    "name": "Шашлык из мяса бедра цыпленка-бройлера \"По-деревенски\"",
-    "price": "513",
-    "old_price": "855",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shashlyk-iz-myasa-bedra-tsyplenka-broylera-po-derevenski-74914/"
   },
   "122910": {
     "name": "Фруктовый микс (ананас, киви, клубника), 140 г",
@@ -145,13 +110,6 @@
     "old_price": "147",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pirozhok-karelskiy-s-kurinoy-pechenyu-119817/"
-  },
-  "121600": {
-    "name": "Гриссини с сыром \"Палермо\"",
-    "price": "155",
-    "old_price": "258",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/grissini-s-syrom-palermo-121600/"
   },
   "123009": {
     "name": "Хлеб \"Солодовый\" с гречневой мукой, нарезка",
