@@ -6,26 +6,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ruletiki-iz-yogurta-s-tvorozhnym-kremom-i-vishnevoy-nachinkoy-125732/"
   },
-  "61688": {
-    "name": "Котлета рыбная с картофельным пюре",
-    "price": "173",
-    "old_price": "288",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotleta-rybnaya-s-kartofelnym-pyure-61688/"
-  },
   "115131": {
     "name": "Хлеб \"Двухсолодовый\" с пророщенным зерном, нарезка",
     "price": "93",
     "old_price": "155",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-dvukhsolodovyy-s-proroshchennym-zernom-115131/"
-  },
-  "16943": {
-    "name": "Блины с творогом, 210 г",
-    "price": "132",
-    "old_price": "220",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-s-tvorogom-16943/"
   },
   "58728": {
     "name": "Хлеб цельнозерновой с отрубями",
@@ -104,13 +90,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kasha-risovaya-na-kokosovoy-osnove-s-s-frukt-33785/"
   },
-  "94990": {
-    "name": "Трайфл \"Морковный\" с сырно-сливочным кремом",
-    "price": "141",
-    "old_price": "235",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/trayfl-morkovnyy-s-syrno-slivochnym-kremom-94990/"
-  },
   "94646": {
     "name": "Рис с куриной бризолью, 400 г",
     "price": "264",
@@ -160,25 +139,11 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-molochnyy-napoleon-bez-dobavleniya-sakhara-126407/"
   },
-  "101030": {
-    "name": "Говядина тушеная с лисичками и пастой Ризо в сливочно-грибном соусе",
-    "price": "234",
-    "old_price": "390",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-tushenaya-s-lisichkami-i-pastoy-rizo-v-slivochno-gribnom-souse-101030/"
-  },
   "123060": {
     "name": "Масса творожная Ростагроэкспорт Особая Шоколад и Изюм 23% 180 г",
     "price": "107",
     "old_price": "179",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/massa-tvorozhnaya-rostagroeksport-osobaya-shokolad-i-izyum-23-180-g-123060/"
-  },
-  "62810": {
-    "name": "Бефстроганов, 360 г",
-    "price": "380",
-    "old_price": "633",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/befstroganov-62810/"
   }
 }
