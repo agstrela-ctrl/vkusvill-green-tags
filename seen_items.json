@@ -83,13 +83,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grechka-s-kotletami-iz-indeyki-46647/"
   },
-  "98596": {
-    "name": "Салат \"Морковь по-корейски\", 180 г",
-    "price": "75",
-    "old_price": "125",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-morkov-po-koreyski-98596/"
-  },
   "126598": {
     "name": "Онигири \"Крабовый салат\"",
     "price": "131",
@@ -125,13 +118,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-fo-bo-91332/"
   },
-  "123464": {
-    "name": "Щи из свежей капусты с курицей, 270 г",
-    "price": "137",
-    "old_price": "228",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shchi-iz-svezhey-kapusty-s-kuritsey-123464/"
-  },
   "127287": {
     "name": "Фрикадельки из мяса цыплят-бройлеров для супа",
     "price": "159",
@@ -146,26 +132,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bitochki-iz-myasa-tsyplyat-broylerov-s-syrom-36430/"
   },
-  "120571": {
-    "name": "Бедро бескостное цыпленка-бройлера в маринаде \"Манго-чили\"",
-    "price": "414",
-    "old_price": "690",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bedro-beskostnoe-tsyplenka-broylera-v-marinade-mango-chili-120571/"
-  },
   "126451": {
     "name": "Хлеб для брускетт \"Грано\" с семенами льна",
     "price": "211",
     "old_price": "352",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-dlya-bruskett-grano-s-semenami-lna-126451/"
-  },
-  "117672": {
-    "name": "Рис \"Басмати\" отварной",
-    "price": "155",
-    "old_price": "258",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ris-basmati-otvarnoy-117672/"
   },
   "114787": {
     "name": "Комбо-набор: Котлета рыбная с картофельным пюре и Салат \"Коул Слоу\" постный",
@@ -215,13 +187,6 @@
     "old_price": "842",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/myaso-po-frantsuzski-118104/"
-  },
-  "65513": {
-    "name": "Биточки из мяса индейки",
-    "price": "237",
-    "old_price": "395",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bitochki-iz-myasa-indeyki-65513/"
   },
   "122736": {
     "name": "Филе индейки гриль с кускусом и брокколи",
