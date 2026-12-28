@@ -181,27 +181,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shashlyk-iz-myasa-bedra-tsyplenka-broylera-po-derevenski-74914/"
   },
-  "121009": {
-    "name": "Гнезда из цыпленка-бройлера и индейки \"По-итальянски\"",
-    "price": "204",
-    "old_price": "340",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/gnezda-iz-tsyplenka-broylera-i-indeyki-po-italyanski-121009/"
-  },
-  "127069": {
-    "name": "Боул \"50/25/25\" с булгуром, киноа и куриным филе су-вид",
-    "price": "222",
-    "old_price": "370",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/boul-50-25-25-s-bulgurom-127069/"
-  },
-  "18640": {
-    "name": "Ежевика, 125 г",
-    "price": "342",
-    "old_price": "570",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ezhevika-18640/"
-  },
   "122910": {
     "name": "Фруктовый микс (ананас, киви, клубника), 140 г",
     "price": "198",
@@ -215,6 +194,20 @@
     "old_price": "297",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotlety-iz-treski-okhl-20324/"
+  },
+  "121009": {
+    "name": "Гнезда из цыпленка-бройлера и индейки \"По-итальянски\"",
+    "price": "204",
+    "old_price": "340",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/gnezda-iz-tsyplenka-broylera-i-indeyki-po-italyanski-121009/"
+  },
+  "127069": {
+    "name": "Боул \"50/25/25\" с булгуром, киноа и куриным филе су-вид",
+    "price": "222",
+    "old_price": "370",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/boul-50-25-25-s-bulgurom-127069/"
   },
   "125477": {
     "name": "Салат с фасолью и куриной ветчиной",
