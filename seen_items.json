@@ -1,31 +1,10 @@
 {
-  "16589": {
-    "name": "Форель малосоленая ломтики, 150 г",
-    "price": "315",
-    "old_price": "525",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/forel-malosolenaya-lomtiki-16589/"
-  },
   "38977": {
     "name": "Салат свекольный с грецким орехом",
     "price": "124",
     "old_price": "206",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-svekolnyy-s-gretskim-orekhom-38977/"
-  },
-  "67492": {
-    "name": "Рис с куриной бризолью",
-    "price": "198",
-    "old_price": "330",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ris-s-kurinoy-brizolyu-67492/"
-  },
-  "106756": {
-    "name": "Хлеб \"Монж\", нарезка",
-    "price": "77",
-    "old_price": "128",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-monzh-106756/"
   },
   "112775": {
     "name": "Изделие х/б \"Зерновой\" с куркумой",
@@ -55,13 +34,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kurinoe-file-gril-s-kinoa-i-ovoshchami-122737/"
   },
-  "89186": {
-    "name": "Хлеб \"На кефире с сывороткой\", нарезка",
-    "price": "60",
-    "old_price": "100",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-na-kefire-s-syvorotkoy-89186/"
-  },
   "120495": {
     "name": "Мак-н-шницель",
     "price": "209",
@@ -69,12 +41,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/mak-n-shnitsel-120495/"
   },
-  "19080": {
-    "name": "Хлеб \"Донской\", нарезка",
-    "price": "30",
-    "old_price": "50",
+  "89186": {
+    "name": "Хлеб \"На кефире с сывороткой\", нарезка",
+    "price": "60",
+    "old_price": "100",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
+    "link": "https://vkusvill.ru/goods/khleb-na-kefire-s-syvorotkoy-89186/"
   },
   "46647": {
     "name": "Гречка с котлетами из индейки",
@@ -82,6 +54,13 @@
     "old_price": "320",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grechka-s-kotletami-iz-indeyki-46647/"
+  },
+  "19080": {
+    "name": "Хлеб \"Донской\", нарезка",
+    "price": "30",
+    "old_price": "50",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
   },
   "69912": {
     "name": "Микс салатный \"Цезарь\" 140 г",
@@ -96,13 +75,6 @@
     "old_price": "118",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-solnechnyy-so-lnom-128321/"
-  },
-  "37319": {
-    "name": "Сэндвич ролл с лососем и шпинатом",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-s-lososem-i-shpinatom-37319/"
   },
   "91332": {
     "name": "Суп Фо Бо",
@@ -146,6 +118,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-vozdushnyy-polet-108638/"
   },
+  "129913": {
+    "name": "Чиабатта с тунцом, яйцом и соусом цезарь",
+    "price": "156",
+    "old_price": "260",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/chiabatta-s-tuntsom-129913/"
+  },
   "103754": {
     "name": "Сосиски куриные с картофельным пюре и салат винегрет, 390 г",
     "price": "234",
@@ -153,19 +132,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sosiski-kurinye-s-kartofelnym-pyure-i-salat-vinegret-103754/"
   },
+  "37319": {
+    "name": "Сэндвич ролл с лососем и шпинатом",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sendvich-roll-s-lososem-i-shpinatom-37319/"
+  },
   "84710": {
     "name": "Гранат зерна, 100 г",
     "price": "150",
     "old_price": "250",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/granat-zerna-84710/"
-  },
-  "129913": {
-    "name": "Чиабатта с тунцом, яйцом и соусом цезарь",
-    "price": "156",
-    "old_price": "260",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chiabatta-s-tuntsom-129913/"
   },
   "17398": {
     "name": "Проростки Фасоли (маш)",
@@ -181,12 +160,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/myaso-po-frantsuzski-118104/"
   },
-  "122736": {
-    "name": "Филе индейки гриль с кускусом и брокколи",
-    "price": "234",
-    "old_price": "390",
+  "127541": {
+    "name": "Профитроли открытые с риетом из печени трески и икры мойвы",
+    "price": "528",
+    "old_price": "880",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-indeyki-gril-s-kuskusom-i-brokkoli-122736/"
+    "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-rietom-iz-pecheni-treski-i-ikry-moyvy-127541/"
   },
   "88463": {
     "name": "Голубика \"Сердце\", 125 г",
@@ -194,13 +173,6 @@
     "old_price": "398",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/golubika-serdtse-88463/"
-  },
-  "127541": {
-    "name": "Профитроли открытые с риетом из печени трески и икры мойвы",
-    "price": "528",
-    "old_price": "880",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-rietom-iz-pecheni-treski-i-ikry-moyvy-127541/"
   },
   "74914": {
     "name": "Шашлык из мяса бедра цыпленка-бройлера \"По-деревенски\"",
@@ -258,18 +230,18 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pirozhok-karelskiy-s-kurinoy-pechenyu-119817/"
   },
-  "123009": {
-    "name": "Хлеб \"Солодовый\" с гречневой мукой, нарезка",
-    "price": "47",
-    "old_price": "78",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-solodovyy-s-grechnevoy-mukoy-123009/"
-  },
   "121600": {
     "name": "Гриссини с сыром \"Палермо\"",
     "price": "155",
     "old_price": "258",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grissini-s-syrom-palermo-121600/"
+  },
+  "123009": {
+    "name": "Хлеб \"Солодовый\" с гречневой мукой, нарезка",
+    "price": "47",
+    "old_price": "78",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-solodovyy-s-grechnevoy-mukoy-123009/"
   }
 }
