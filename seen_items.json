@@ -202,13 +202,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sosiski-kurinye-s-kartofelnym-pyure-i-salat-vinegret-103754/"
   },
-  "20324": {
-    "name": "Котлеты из трески охл., 300 г",
-    "price": "178",
-    "old_price": "297",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-iz-treski-okhl-20324/"
-  },
   "84710": {
     "name": "Гранат зерна, 100 г",
     "price": "150",
@@ -250,13 +243,6 @@
     "old_price": "390",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/file-indeyki-gril-s-kuskusom-i-brokkoli-122736/"
-  },
-  "121600": {
-    "name": "Гриссини с сыром \"Палермо\"",
-    "price": "155",
-    "old_price": "258",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/grissini-s-syrom-palermo-121600/"
   },
   "121009": {
     "name": "Гнезда из цыпленка-бройлера и индейки \"По-итальянски\"",
@@ -307,6 +293,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/fruktovyy-miks-ananas-122910/"
   },
+  "20324": {
+    "name": "Котлеты из трески охл., 300 г",
+    "price": "178",
+    "old_price": "297",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kotlety-iz-treski-okhl-20324/"
+  },
   "12191": {
     "name": "Биойогурт козий питьевой с земляникой 3-4,5%",
     "price": "95",
@@ -341,6 +334,13 @@
     "old_price": "855",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shashlyk-iz-myasa-bedra-tsyplenka-broylera-po-derevenski-74914/"
+  },
+  "121600": {
+    "name": "Гриссини с сыром \"Палермо\"",
+    "price": "155",
+    "old_price": "258",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/grissini-s-syrom-palermo-121600/"
   },
   "123009": {
     "name": "Хлеб \"Солодовый\" с гречневой мукой, нарезка",
