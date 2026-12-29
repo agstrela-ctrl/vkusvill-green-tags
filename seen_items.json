@@ -1,4 +1,11 @@
 {
+  "731": {
+    "name": "Бананы",
+    "price": "103",
+    "old_price": "172",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/banany-731/"
+  },
   "106756": {
     "name": "Хлеб \"Монж\", нарезка",
     "price": "77",
@@ -12,27 +19,6 @@
     "old_price": "68",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morkov-606/"
-  },
-  "21005": {
-    "name": "Перец красный сладкий",
-    "price": "221",
-    "old_price": "368",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/perets-krasnyy-sladkiy-21005/"
-  },
-  "115131": {
-    "name": "Хлеб \"Двухсолодовый\" с пророщенным зерном, нарезка",
-    "price": "93",
-    "old_price": "155",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-dvukhsolodovyy-s-proroshchennym-zernom-115131/"
-  },
-  "39250": {
-    "name": "Чиабатта с курицей, пармезаном и соусом цезарь, кафе",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chiabatta-s-kuritsey-39250/"
   },
   "32931": {
     "name": "Тартин пшенично-ржаной, половинка",
@@ -68,12 +54,5 @@
     "old_price": "50",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
-  },
-  "123729": {
-    "name": "Чиабатта оливковая с ветчиной из индейки, омлетом и сырным соусом, кафе",
-    "price": "169",
-    "old_price": "282",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chiabatta-olivkovaya-s-vetchinoy-iz-indeyki-123729/"
   }
 }
