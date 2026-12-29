@@ -13,6 +13,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morkov-606/"
   },
+  "21005": {
+    "name": "Перец красный сладкий",
+    "price": "221",
+    "old_price": "368",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/perets-krasnyy-sladkiy-21005/"
+  },
   "115131": {
     "name": "Хлеб \"Двухсолодовый\" с пророщенным зерном, нарезка",
     "price": "93",
@@ -26,13 +33,6 @@
     "old_price": "298",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-s-kuritsey-39250/"
-  },
-  "91179": {
-    "name": "Панини с курицей-гриль, моцареллой и огуречным релишем, кафе",
-    "price": "167",
-    "old_price": "278",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/panini-s-kuritsey-gril-91179/"
   },
   "32931": {
     "name": "Тартин пшенично-ржаной, половинка",
