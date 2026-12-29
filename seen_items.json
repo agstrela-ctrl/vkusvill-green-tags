@@ -1,11 +1,4 @@
 {
-  "488": {
-    "name": "Филе грудки цыпленка-бройлера",
-    "price": "426",
-    "old_price": "710",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-grudki-tsyplenka-broylera-488/"
-  },
   "18580": {
     "name": "Бедро цыпленка бройлера",
     "price": "307",
@@ -26,13 +19,6 @@
     "old_price": "310",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kuritsa-v-slivochnom-souse-s-grechkoy-53516/"
-  },
-  "128141": {
-    "name": "Булочка \"Маритоццо\" с воздушным кремом и начинкой манго-маракуйя",
-    "price": "130",
-    "old_price": "217",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bulochka-maritotstso-s-vozdushnym-kremom-i-nachinkoy-mango-marakuyya-128141/"
   },
   "58178": {
     "name": "Крем-суп с тыквой и индейкой",
@@ -61,13 +47,6 @@
     "old_price": "278",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bliny-s-vetchinoy-iz-svininy-i-s-syrom-20835/"
-  },
-  "21096": {
-    "name": "Коржик молочный",
-    "price": "52",
-    "old_price": "86",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/korzhik-molochnyy-21096/"
   },
   "22459": {
     "name": "Хлебцы \"Зерновые\"",
@@ -146,20 +125,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shaurma-s-rastitelnym-myasom-i-pechenym-kartofelem-108295/"
   },
-  "98595": {
-    "name": "Шашлык куриный с соусом айоли",
-    "price": "191",
-    "old_price": "318",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shashlyk-kurinyy-s-sousom-ayoli-98595/"
-  },
-  "73392": {
-    "name": "Творог \"Зернышко\" 9%, 500 г",
-    "price": "195",
-    "old_price": "325",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-zernyshko-9-73392/"
-  },
   "122426": {
     "name": "Слайсы из грудки цыпленка-бройлера в маринаде для жарки",
     "price": "212",
@@ -188,13 +153,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-18336/"
   },
-  "65384": {
-    "name": "Изделие х/б \"Для тостов\" зерновое, 250 г",
-    "price": "66",
-    "old_price": "110",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-dlya-tostov-zernovoe-65384/"
-  },
   "100821": {
     "name": "Печень жареная с луком с гречкой",
     "price": "174",
@@ -202,26 +160,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pechen-zharenaya-s-lukom-s-grechkoy-100821/"
   },
-  "124993": {
-    "name": "Рулетики из ветчины с сырной начинкой и укропом",
-    "price": "167",
-    "old_price": "278",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ruletiki-iz-vetchiny-s-syrnoy-nachinkoy-i-ukropom-124993/"
-  },
   "38522": {
     "name": "Тарталетка веганская \"Карамель с орехами\"",
     "price": "139",
     "old_price": "232",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tartaletka-veganskaya-karamel-s-orekhami-38522/"
-  },
-  "65460": {
-    "name": "Изделие х/б из зеленой гречки (на закваске)",
-    "price": "86",
-    "old_price": "144",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-iz-zelenoy-grechki-na-zakvaske-65460/"
   },
   "17143": {
     "name": "Кускус с овощами",
@@ -236,13 +180,6 @@
     "old_price": "242",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/konvertiki-s-kuritsey-i-marinovannym-ogurchikom-96262/"
-  },
-  "65461": {
-    "name": "Изделие х/б \"Скандинавский\" цельнозерн. на закваске",
-    "price": "71",
-    "old_price": "119",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-skandinavskiy-tselnozern-na-zakvaske-65461/"
   },
   "126624": {
     "name": "Пирожное \"Трес Лечес\"",
@@ -286,20 +223,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/myakot-yagnenka-bez-kosti-khalyal-113775/"
   },
-  "78365": {
-    "name": "Фарш говяжий Халяль",
-    "price": "266",
-    "old_price": "444",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/farsh-govyazhiy-khalyal-78365/"
-  },
-  "126579": {
-    "name": "Тарт \"Арахисовая нуга с карамелью\"",
-    "price": "382",
-    "old_price": "636",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tart-arakhisovaya-nuga-s-karamelyu-126579/"
-  },
   "118038": {
     "name": "Нэмы с курицей и манговым майонезом",
     "price": "198",
@@ -335,13 +258,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zharkoe-iz-yagnenka-khalyal-113787/"
   },
-  "118705": {
-    "name": "Масса творожная фисташковая 23%",
-    "price": "68",
-    "old_price": "114",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/massa-tvorozhnaya-fistashkovaya-23-118705/"
-  },
   "126720": {
     "name": "Боул с курицей, бататом, брокколи и соусом Дзадзики",
     "price": "257",
@@ -376,13 +292,6 @@
     "old_price": "459",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/golen-tsyplenka-broylera-petelinka-okhl-126625/"
-  },
-  "129671": {
-    "name": "Подарочный набор фруктов \"Тропики\"",
-    "price": "1530",
-    "old_price": "2550",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/podarochnyy-nabor-fruktov-tropiki-129671/"
   },
   "82086": {
     "name": "Суп \"Уха\" (с горбушей, судаком, палтусом), 270 г",
@@ -433,13 +342,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/semga-steyk-okhl-63583/"
   },
-  "119124": {
-    "name": "Креветки \"Королевские\" очищ. с хвостом вареные подкопченные 41/50 охл., 150 г",
-    "price": "273",
-    "old_price": "455",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krevetki-korolevskie-ochishch-s-khvostom-varenye-podkopchennye-41-50-okhl-119124/"
-  },
   "78481": {
     "name": "Чиабатта с куриным филе и соусом \"Песто\"",
     "price": "186",
@@ -481,13 +383,6 @@
     "old_price": "190",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pokhlebka-gribnaya-24796/"
-  },
-  "123372": {
-    "name": "Торт \"Сливочный пломбир\"",
-    "price": "621",
-    "old_price": "1035",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-slivochnyy-plombir-123372/"
   },
   "125034": {
     "name": "Блины с бананом и ореховой пастой",
