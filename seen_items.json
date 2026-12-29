@@ -13,13 +13,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-tselnozernovoy-s-otrubyami-58728/"
   },
-  "16416": {
-    "name": "Суп с фрикадельками из индейки",
-    "price": "136",
-    "old_price": "226",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-s-frikadelkami-iz-indeyki-16416/"
-  },
   "43719": {
     "name": "Ежики мясные с отварной гречкой",
     "price": "162",
@@ -27,19 +20,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ezhiki-myasnye-s-otvarnoy-grechkoy-43719/"
   },
-  "46647": {
-    "name": "Гречка с котлетами из индейки",
-    "price": "192",
-    "old_price": "320",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/grechka-s-kotletami-iz-indeyki-46647/"
-  },
   "19080": {
     "name": "Хлеб \"Донской\", нарезка",
     "price": "30",
     "old_price": "50",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
+  },
+  "46647": {
+    "name": "Гречка с котлетами из индейки",
+    "price": "192",
+    "old_price": "320",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/grechka-s-kotletami-iz-indeyki-46647/"
   },
   "26305": {
     "name": "Хлеб \"Романовский\", нарезка",
@@ -61,13 +54,6 @@
     "old_price": "144",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-iz-zelenoy-grechki-na-zakvaske-65460/"
-  },
-  "118814": {
-    "name": "Печенье песочное \"Эфин\"",
-    "price": "101",
-    "old_price": "168",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pechene-pesochnoe-efin-118814/"
   },
   "121343": {
     "name": "Мармелад \"Пина Колада\" ананас-кокос",
