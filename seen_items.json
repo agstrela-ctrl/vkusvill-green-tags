@@ -62,12 +62,33 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-iz-zelenoy-grechki-na-zakvaske-65460/"
   },
-  "122739": {
-    "name": "Куриное филе с кускусом и зеленым горошком",
-    "price": "215",
-    "old_price": "358",
+  "118236": {
+    "name": "Печенье песочное \"Палочки\" шоколадные",
+    "price": "174",
+    "old_price": "290",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kurinoe-file-s-kuskusom-i-zelenym-goroshkom-122739/"
+    "link": "https://vkusvill.ru/goods/pechene-pesochnoe-palochki-shokoladnye-118236/"
+  },
+  "118814": {
+    "name": "Печенье песочное \"Эфин\"",
+    "price": "101",
+    "old_price": "168",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pechene-pesochnoe-efin-118814/"
+  },
+  "121343": {
+    "name": "Мармелад \"Пина Колада\" ананас-кокос",
+    "price": "119",
+    "old_price": "198",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/marmelad-pina-kolada-ananas-kokos-121343/"
+  },
+  "118815": {
+    "name": "Печенье песочное \"Эфин\" с какао",
+    "price": "105",
+    "old_price": "175",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pechene-pesochnoe-efin-s-kakao-118815/"
   },
   "123060": {
     "name": "Масса творожная Ростагроэкспорт Особая Шоколад и Изюм 23% 180 г",
