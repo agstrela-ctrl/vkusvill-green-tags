@@ -1,11 +1,4 @@
 {
-  "18580": {
-    "name": "Бедро цыпленка бройлера",
-    "price": "307",
-    "old_price": "511",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bedro-tsyplenka-broylera-18580/"
-  },
   "30220": {
     "name": "Паста с лососем в сливочном соусе",
     "price": "213",
@@ -26,13 +19,6 @@
     "old_price": "228",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/krem-sup-s-tykvoy-i-indeykoy-58178/"
-  },
-  "82233": {
-    "name": "Пирожное блинное шоколадное",
-    "price": "122",
-    "old_price": "204",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhnoe-blinnoe-shokoladnoe-82233/"
   },
   "21159": {
     "name": "Блины с начинкой \"Жюльен\"",
@@ -68,13 +54,6 @@
     "old_price": "395",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/gorbusha-slabosolenaya-lomtiki-66659/"
-  },
-  "14577": {
-    "name": "Морковь по-корейски",
-    "price": "83",
-    "old_price": "138",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/morkov-po-koreyski-14577/"
   },
   "19071": {
     "name": "Скумбрия холодного копчения кусочки, 300 г",
@@ -181,13 +160,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/konvertiki-s-kuritsey-i-marinovannym-ogurchikom-96262/"
   },
-  "126624": {
-    "name": "Пирожное \"Трес Лечес\"",
-    "price": "125",
-    "old_price": "209",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhnoe-tres-leches-126624/"
-  },
   "91332": {
     "name": "Суп Фо Бо",
     "price": "216",
@@ -229,13 +201,6 @@
     "old_price": "330",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/nemy-s-kuritsey-i-mangovym-mayonezom-118038/"
-  },
-  "70125": {
-    "name": "Картофель запеченный с прованскими травами",
-    "price": "154",
-    "old_price": "256",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kartofel-zapechennyy-s-provanskimi-travami-70125/"
   },
   "125132": {
     "name": "Рулетики из цукини с творожным сыром и базиликом",
@@ -335,33 +300,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-zharenyy-s-gribami-109046/"
   },
-  "63583": {
-    "name": "Семга стейк охл., 450 г",
-    "price": "960",
-    "old_price": "1600",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/semga-steyk-okhl-63583/"
-  },
   "78481": {
     "name": "Чиабатта с куриным филе и соусом \"Песто\"",
     "price": "186",
     "old_price": "310",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-s-kurinym-file-i-sousom-pesto-78481/"
-  },
-  "92250": {
-    "name": "Йогурт питьевой с персиком и маракуйей 2,5%",
-    "price": "59",
-    "old_price": "99",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yogurt-pitevoy-s-persikom-i-marakuyey-2-92250/"
-  },
-  "41142": {
-    "name": "Сырники с малиновой начинкой",
-    "price": "132",
-    "old_price": "220",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/syrniki-s-malinovoy-nachinkoy-41142/"
   },
   "112952": {
     "name": "Спагетти \"Том ям\" с морепродуктами",
