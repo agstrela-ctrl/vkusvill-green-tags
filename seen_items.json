@@ -62,13 +62,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-iz-zelenoy-grechki-na-zakvaske-65460/"
   },
-  "118236": {
-    "name": "Печенье песочное \"Палочки\" шоколадные",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pechene-pesochnoe-palochki-shokoladnye-118236/"
-  },
   "118814": {
     "name": "Печенье песочное \"Эфин\"",
     "price": "101",
@@ -82,6 +75,13 @@
     "old_price": "198",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/marmelad-pina-kolada-ananas-kokos-121343/"
+  },
+  "118236": {
+    "name": "Печенье песочное \"Палочки\" шоколадные",
+    "price": "174",
+    "old_price": "290",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pechene-pesochnoe-palochki-shokoladnye-118236/"
   },
   "118815": {
     "name": "Печенье песочное \"Эфин\" с какао",
