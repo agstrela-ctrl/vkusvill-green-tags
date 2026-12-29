@@ -1,11 +1,4 @@
 {
-  "30220": {
-    "name": "Паста с лососем в сливочном соусе",
-    "price": "213",
-    "old_price": "355",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pasta-s-lososem-v-slivochnom-souse-30220/"
-  },
   "53516": {
     "name": "Курица в сливочном соусе с гречкой",
     "price": "186",
@@ -34,13 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/gorbusha-slabosolenaya-lomtiki-66659/"
   },
-  "19071": {
-    "name": "Скумбрия холодного копчения кусочки, 300 г",
-    "price": "315",
-    "old_price": "525",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/skumbriya-kholodnogo-kopcheniya-kusochki-19071/"
-  },
   "74272": {
     "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
     "price": "77",
@@ -68,13 +54,6 @@
     "old_price": "268",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tostovyy-kruassan-s-kuritsey-i-sousom-tsezar-81642/"
-  },
-  "122426": {
-    "name": "Слайсы из грудки цыпленка-бройлера в маринаде для жарки",
-    "price": "212",
-    "old_price": "354",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/slaysy-iz-grudki-tsyplenka-broylera-v-marinade-dlya-zharki-122426/"
   },
   "15196": {
     "name": "Петрушка, 50 г",
@@ -132,26 +111,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/golen-tsyplenka-broylera-petelinka-okhl-126625/"
   },
-  "91332": {
-    "name": "Суп Фо Бо",
-    "price": "216",
-    "old_price": "360",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-fo-bo-91332/"
-  },
   "39543": {
     "name": "Котлета куриная в панировке из сухарей с картофельным пюре",
     "price": "192",
     "old_price": "320",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-kurinaya-v-panirovke-iz-sukharey-s-kartofelnym-pyure-39543/"
-  },
-  "112952": {
-    "name": "Спагетти \"Том ям\" с морепродуктами",
-    "price": "228",
-    "old_price": "380",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/spagetti-tom-yam-s-moreproduktami-112952/"
   },
   "81523": {
     "name": "Круассан пшеничный с куриной ветчиной и сыром \"Моцарелла\"",
