@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-astrakhan-97355/"
   },
-  "22939": {
-    "name": "Виноград Кишмиш черный без косточки",
-    "price": "246",
-    "old_price": "410",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/vinograd-kishmish-chernyy-bez-kostochki-22939/"
-  },
   "15197": {
     "name": "Ассорти из зелени, 100 г",
     "price": "75",
@@ -33,5 +26,12 @@
     "old_price": "225",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/yabloko-medovyy-khrust-29450/"
+  },
+  "22939": {
+    "name": "Виноград Кишмиш черный без косточки",
+    "price": "246",
+    "old_price": "410",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/vinograd-kishmish-chernyy-bez-kostochki-22939/"
   }
 }
