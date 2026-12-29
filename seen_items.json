@@ -1,37 +1,23 @@
 {
-  "97355": {
-    "name": "Картофель Астрахань",
-    "price": "63",
-    "old_price": "105",
+  "37018": {
+    "name": "Фарш из индейки, 500 г",
+    "price": "275",
+    "old_price": "458",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kartofel-astrakhan-97355/"
+    "link": "https://vkusvill.ru/goods/farsh-iz-indeyki-37018/"
   },
-  "15197": {
-    "name": "Ассорти из зелени, 100 г",
-    "price": "75",
-    "old_price": "125",
+  "78790": {
+    "name": "Суп \"Грибной\" с домашней лапшой",
+    "price": "127",
+    "old_price": "211",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/assorti-iz-zeleni-15197/"
+    "link": "https://vkusvill.ru/goods/sup-gribnoy-s-domashney-lapshoy-78790/"
   },
-  "31277": {
-    "name": "Петрушка, 100 г",
-    "price": "60",
-    "old_price": "100",
+  "119741": {
+    "name": "Навага жареная, 200 г",
+    "price": "165",
+    "old_price": "275",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/petrushka-31277/"
-  },
-  "29450": {
-    "name": "Яблоко Медовый хруст",
-    "price": "135",
-    "old_price": "225",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yabloko-medovyy-khrust-29450/"
-  },
-  "22939": {
-    "name": "Виноград Кишмиш черный без косточки",
-    "price": "246",
-    "old_price": "410",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/vinograd-kishmish-chernyy-bez-kostochki-22939/"
+    "link": "https://vkusvill.ru/goods/navaga-zharenaya-119741/"
   }
 }
