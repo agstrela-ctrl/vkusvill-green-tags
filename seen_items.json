@@ -27,13 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bliny-s-nachinkoy-zhyulen-21159/"
   },
-  "20835": {
-    "name": "Блины с ветчиной (из свинины) и с сыром",
-    "price": "167",
-    "old_price": "278",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bliny-s-vetchinoy-iz-svininy-i-s-syrom-20835/"
-  },
   "22459": {
     "name": "Хлебцы \"Зерновые\"",
     "price": "89",
@@ -90,13 +83,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tostovyy-kruassan-s-kuritsey-i-sousom-tsezar-81642/"
   },
-  "125085": {
-    "name": "Икра минтая соленая ст/б охл., 90 г",
-    "price": "100",
-    "old_price": "167",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ikra-mintaya-solenaya-st-b-okhl-125085/"
-  },
   "108295": {
     "name": "Шаурма с растительным \"мясом\" и печеным картофелем",
     "price": "174",
@@ -131,13 +117,6 @@
     "old_price": "127",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-18336/"
-  },
-  "100821": {
-    "name": "Печень жареная с луком с гречкой",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pechen-zharenaya-s-lukom-s-grechkoy-100821/"
   },
   "38522": {
     "name": "Тарталетка веганская \"Карамель с орехами\"",
@@ -209,13 +188,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ruletiki-iz-tsukini-s-tvorozhnym-syrom-i-bazilikom-125132/"
   },
-  "126323": {
-    "name": "Творог со сливками \"Финик\" 3%",
-    "price": "80",
-    "old_price": "133",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-so-slivkami-finik-3-126323/"
-  },
   "113787": {
     "name": "Жаркое из ягненка Халяль",
     "price": "456",
@@ -237,33 +209,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/blin-omlet-s-kurinym-file-38118/"
   },
-  "37782": {
-    "name": "Вок рамен с курицей в апельсиново-имбирном соусе",
-    "price": "239",
-    "old_price": "398",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/vok-ramen-s-kuritsey-v-apelsinovo-imbirnom-souse-37782/"
-  },
-  "119744": {
-    "name": "Икра минтая подкопченая в масле, 150 г",
-    "price": "119",
-    "old_price": "198",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ikra-mintaya-podkopchenaya-v-masle-119744/"
-  },
   "126625": {
     "name": "Голень цыпленка-бройлера Петелинка охл., ~ 850г",
     "price": "275",
     "old_price": "459",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/golen-tsyplenka-broylera-petelinka-okhl-126625/"
-  },
-  "82086": {
-    "name": "Суп \"Уха\" (с горбушей, судаком, палтусом), 270 г",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-ukha-s-gorbushey-82086/"
   },
   "123464": {
     "name": "Щи из свежей капусты с курицей, 270 г",
@@ -292,20 +243,6 @@
     "old_price": "407",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/mintay-zharenyy-file-63774/"
-  },
-  "109046": {
-    "name": "Картофель жареный с грибами, 200 г",
-    "price": "150",
-    "old_price": "250",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kartofel-zharenyy-s-gribami-109046/"
-  },
-  "78481": {
-    "name": "Чиабатта с куриным филе и соусом \"Песто\"",
-    "price": "186",
-    "old_price": "310",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chiabatta-s-kurinym-file-i-sousom-pesto-78481/"
   },
   "112952": {
     "name": "Спагетти \"Том ям\" с морепродуктами",
