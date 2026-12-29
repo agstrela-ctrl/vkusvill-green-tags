@@ -62,20 +62,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-romanovskiy-26305/"
   },
-  "83512": {
-    "name": "Хлеб \"Домашний на закваске\" с сем. льна, нарезка",
-    "price": "71",
-    "old_price": "118",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-domashniy-na-zakvaske-s-sem-lna-83512/"
-  },
-  "25053": {
-    "name": "Лаваш \"Армянский\", 160 г",
-    "price": "43",
-    "old_price": "72",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lavash-armyanskiy-25053/"
-  },
   "125598": {
     "name": "Хлеб для брускетт \"Ароматный\" с травами и семен., на закваске",
     "price": "86",
@@ -90,25 +76,11 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-tostovyy-narezka-67713/"
   },
-  "65460": {
-    "name": "Изделие х/б из зеленой гречки (на закваске)",
-    "price": "86",
-    "old_price": "144",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/izdelie-kh-b-iz-zelenoy-grechki-na-zakvaske-65460/"
-  },
   "110479": {
     "name": "Лимонад \"Манго\", 320 мл",
     "price": "92",
     "old_price": "153",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/limonad-mango-110479/"
-  },
-  "121343": {
-    "name": "Мармелад \"Пина Колада\" ананас-кокос",
-    "price": "119",
-    "old_price": "198",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/marmelad-pina-kolada-ananas-kokos-121343/"
   }
 }
