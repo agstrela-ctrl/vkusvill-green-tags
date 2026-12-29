@@ -13,6 +13,20 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-dvukhsolodovyy-s-proroshchennym-zernom-115131/"
   },
+  "39250": {
+    "name": "Чиабатта с курицей, пармезаном и соусом цезарь, кафе",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/chiabatta-s-kuritsey-39250/"
+  },
+  "91179": {
+    "name": "Панини с курицей-гриль, моцареллой и огуречным релишем, кафе",
+    "price": "167",
+    "old_price": "278",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/panini-s-kuritsey-gril-91179/"
+  },
   "32931": {
     "name": "Тартин пшенично-ржаной, половинка",
     "price": "50",
@@ -55,6 +69,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
   },
+  "106480": {
+    "name": "Лепешка с куриной ветчиной и сыром на гриле, кафе",
+    "price": "112",
+    "old_price": "186",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/lepeshka-s-kurinoy-vetchinoy-i-syrom-na-grile-106480/"
+  },
   "125598": {
     "name": "Хлеб для брускетт \"Ароматный\" с травами и семен., на закваске",
     "price": "86",
@@ -68,5 +89,12 @@
     "old_price": "104",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-tostovyy-narezka-67713/"
+  },
+  "123729": {
+    "name": "Чиабатта оливковая с ветчиной из индейки, омлетом и сырным соусом, кафе",
+    "price": "169",
+    "old_price": "282",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/chiabatta-olivkovaya-s-vetchinoy-iz-indeyki-123729/"
   }
 }
