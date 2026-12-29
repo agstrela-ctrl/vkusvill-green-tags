@@ -55,13 +55,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
   },
-  "26305": {
-    "name": "Хлеб \"Романовский\", нарезка",
-    "price": "181",
-    "old_price": "302",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-romanovskiy-26305/"
-  },
   "125598": {
     "name": "Хлеб для брускетт \"Ароматный\" с травами и семен., на закваске",
     "price": "86",
@@ -75,12 +68,5 @@
     "old_price": "104",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-tostovyy-narezka-67713/"
-  },
-  "110479": {
-    "name": "Лимонад \"Манго\", 320 мл",
-    "price": "92",
-    "old_price": "153",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/limonad-mango-110479/"
   }
 }
