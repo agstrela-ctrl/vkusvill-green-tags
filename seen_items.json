@@ -1,24 +1,10 @@
 {
-  "611": {
-    "name": "Свекла",
-    "price": "35",
-    "old_price": "58",
+  "31854": {
+    "name": "Лепешка с сыром сулугуни на гриле, кафе",
+    "price": "113",
+    "old_price": "188",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/svekla-611/"
-  },
-  "122737": {
-    "name": "Куриное филе гриль с киноа и овощами",
-    "price": "251",
-    "old_price": "418",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kurinoe-file-gril-s-kinoa-i-ovoshchami-122737/"
-  },
-  "96067": {
-    "name": "Конвертики с яйцом и луком",
-    "price": "137",
-    "old_price": "229",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/konvertiki-s-yaytsom-i-lukom-96067/"
+    "link": "https://vkusvill.ru/goods/lepeshka-s-syrom-suluguni-na-grile-31854/"
   },
   "105273": {
     "name": "Каша овсяная на безлактозном молоке с ягодами и миндальными лепестками, кафе",
@@ -26,20 +12,6 @@
     "old_price": "220",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kasha-ovsyanaya-na-bezlaktoznom-moloke-s-yagodami-i-mindalnymi-lepestkami-105273/"
-  },
-  "129636": {
-    "name": "Торт муссовый \"Ёлочка Желаний\" сливочная карамель",
-    "price": "651",
-    "old_price": "1085",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-mussovyy-yelochka-zhelaniy-slivochnaya-karamel-129636/"
-  },
-  "29048": {
-    "name": "Питахайя красная, шт",
-    "price": "267",
-    "old_price": "445",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pitakhayya-krasnaya-29048/"
   },
   "16025": {
     "name": "Яблоко Симиренко",
