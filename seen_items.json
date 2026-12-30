@@ -27,20 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
   },
-  "123936": {
-    "name": "Напиток \"Шорли\" яблочный (Сербия), 0,4 л",
-    "price": "106",
-    "old_price": "177",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/napitok-shorli-yablochnyy-serbiya-123936/"
-  },
-  "55294": {
-    "name": "Сок детский Сады Придонья яблоко прямого отжима осветленный с 4 месяцев 200 мл",
-    "price": "28",
-    "old_price": "47",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sok-detskiy-sady-pridonya-yabloko-pryamogo-otzhima-osvetlennyy-s-4-mesyatsev-200-ml-55294/"
-  },
   "39250": {
     "name": "Чиабатта с курицей, пармезаном и соусом цезарь, кафе",
     "price": "179",
@@ -69,13 +55,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-s-kuritsey-39249/"
   },
-  "22985": {
-    "name": "Смузи \"Манго-банан-маракуйя\" на яблочной основе, 250 мл",
-    "price": "87",
-    "old_price": "145",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/smuzi-mango-banan-marakuyya-na-yablochnoy-osnove-22985/"
-  },
   "122489": {
     "name": "Чиабатта с куриной ветчиной и соусом \"Цезарь\", кафе",
     "price": "173",
@@ -89,12 +68,5 @@
     "old_price": "490",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/nabor-iz-pryanikov-igra-slova-12-sht-91256/"
-  },
-  "119744": {
-    "name": "Икра минтая подкопченая в масле, 150 г",
-    "price": "119",
-    "old_price": "198",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ikra-mintaya-podkopchenaya-v-masle-119744/"
   }
 }
