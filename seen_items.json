@@ -13,13 +13,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morkov-mytaya-18735/"
   },
-  "22939": {
-    "name": "Виноград Кишмиш черный без косточки",
-    "price": "246",
-    "old_price": "410",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/vinograd-kishmish-chernyy-bez-kostochki-22939/"
-  },
   "39250": {
     "name": "Чиабатта с курицей, пармезаном и соусом цезарь, кафе",
     "price": "179",
@@ -47,20 +40,6 @@
     "old_price": "288",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-rzhanaya-s-indeykoy-i-sousom-pesto-60022/"
-  },
-  "106480": {
-    "name": "Лепешка с куриной ветчиной и сыром на гриле, кафе",
-    "price": "112",
-    "old_price": "186",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lepeshka-s-kurinoy-vetchinoy-i-syrom-na-grile-106480/"
-  },
-  "81978": {
-    "name": "Сэндвич \"Рубен\" с пастрами из индейки, кафе",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-ruben-s-pastrami-iz-indeyki-81978/"
   },
   "39249": {
     "name": "Чиабатта с курицей, моцареллой и омлетом, кафе",
