@@ -1,11 +1,4 @@
 {
-  "53516": {
-    "name": "Курица в сливочном соусе с гречкой",
-    "price": "186",
-    "old_price": "310",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kuritsa-v-slivochnom-souse-s-grechkoy-53516/"
-  },
   "58178": {
     "name": "Крем-суп с тыквой и индейкой",
     "price": "137",
@@ -48,13 +41,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
   },
-  "81642": {
-    "name": "Тостовый круассан с курицей и соусом цезарь, кафе",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tostovyy-kruassan-s-kuritsey-i-sousom-tsezar-81642/"
-  },
   "18336": {
     "name": "Чиабатта",
     "price": "76",
@@ -96,12 +82,5 @@
     "old_price": "459",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/golen-tsyplenka-broylera-petelinka-okhl-126625/"
-  },
-  "39543": {
-    "name": "Котлета куриная в панировке из сухарей с картофельным пюре",
-    "price": "192",
-    "old_price": "320",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-v-panirovke-iz-sukharey-s-kartofelnym-pyure-39543/"
   }
 }
