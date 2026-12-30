@@ -1,11 +1,4 @@
 {
-  "127892": {
-    "name": "Пицца \"Прошутто и песто\" на мультизлаковом тесте",
-    "price": "479",
-    "old_price": "798",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pitstsa-proshutto-i-pesto-na-multizlakovom-teste-127892/"
-  },
   "128166": {
     "name": "Куриное филе с овощами и лимонным айоли",
     "price": "216",
@@ -27,13 +20,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kruassany-mini-smorodina-chernika-123426/"
   },
-  "63121": {
-    "name": "Форель стейк охл., 450 г",
-    "price": "774",
-    "old_price": "1290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/forel-steyk-okhl-63121/"
-  },
   "63575": {
     "name": "Форель филе-кусок на коже охл., 350 г",
     "price": "594",
@@ -54,13 +40,6 @@
     "old_price": "128",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
-  },
-  "125214": {
-    "name": "Сэндвич ролл \"Греческий\"",
-    "price": "160",
-    "old_price": "267",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sendvich-roll-grecheskiy-125214/"
   },
   "81642": {
     "name": "Тостовый круассан с курицей и соусом цезарь, кафе",
@@ -201,13 +180,6 @@
     "old_price": "395",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bitochki-iz-myasa-indeyki-65513/"
-  },
-  "45519": {
-    "name": "Плов с овощами и нутом",
-    "price": "131",
-    "old_price": "218",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/plov-s-ovoshchami-i-nutom-45519/"
   },
   "63414": {
     "name": "\"Кебаб\" из мраморной говядины, 400 г",
