@@ -1,17 +1,10 @@
 {
-  "102450": {
-    "name": "Салат \"Гнездо глухаря\" с копченой курицей, 260 г.",
-    "price": "198",
-    "old_price": "330",
+  "611": {
+    "name": "Свекла",
+    "price": "35",
+    "old_price": "58",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-gnezdo-glukharya-s-kopchenoy-kuritsey-102450/"
-  },
-  "106904": {
-    "name": "Макароны с тушёной говядиной",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/makarony-s-tushyenoy-govyadinoy-106904/"
+    "link": "https://vkusvill.ru/goods/svekla-611/"
   },
   "122737": {
     "name": "Куриное филе гриль с киноа и овощами",
@@ -26,6 +19,13 @@
     "old_price": "229",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/konvertiki-s-yaytsom-i-lukom-96067/"
+  },
+  "16025": {
+    "name": "Яблоко Симиренко",
+    "price": "117",
+    "old_price": "195",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/yabloko-simirenko-16025/"
   },
   "116207": {
     "name": "Утка конфи с картофельным пюре и сливовым соусом",
@@ -48,20 +48,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-morkovnyy-na-dvoikh-s-syrno-slivochnym-kremom-76248/"
   },
-  "41137": {
-    "name": "Гречневая лапша с индейкой",
-    "price": "210",
-    "old_price": "350",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/grechnevaya-lapsha-s-indeykoy-41137/"
-  },
-  "72937": {
-    "name": "Картофель отварной с укропом, 500 г",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kartofel-otvarnoy-s-ukropom-72937/"
-  },
   "78470": {
     "name": "Котлеты рыбные жареные, 400 г",
     "price": "324",
@@ -69,12 +55,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotlety-rybnye-zharenye-78470/"
   },
-  "17143": {
-    "name": "Кускус с овощами",
-    "price": "120",
-    "old_price": "200",
+  "72937": {
+    "name": "Картофель отварной с укропом, 500 г",
+    "price": "174",
+    "old_price": "290",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kuskus-s-ovoshchami-17143/"
+    "link": "https://vkusvill.ru/goods/kartofel-otvarnoy-s-ukropom-72937/"
   },
   "126720": {
     "name": "Боул с курицей, бататом, брокколи и соусом Дзадзики",
