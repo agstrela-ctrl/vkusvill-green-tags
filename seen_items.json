@@ -13,12 +13,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morkov-mytaya-18735/"
   },
+  "68084": {
+    "name": "Каша овсяная молочная с яблоком и корицей, 215 г",
+    "price": "124",
+    "old_price": "207",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kasha-ovsyanaya-molochnaya-s-yablokom-i-koritsey-68084/"
+  },
   "14993": {
     "name": "Морковь-мини",
     "price": "78",
     "old_price": "130",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morkov-mini-14993/"
+  },
+  "56160": {
+    "name": "Вода минеральная \"Нарзан\" природной газации , 1 л",
+    "price": "55",
+    "old_price": "91",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/voda-mineralnaya-narzan-prirodnoy-gazatsii--56160/"
   },
   "44309": {
     "name": "Капуста белокочанная резаная \"Свежая капуста\"",
@@ -27,12 +41,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
   },
-  "22985": {
-    "name": "Смузи \"Манго-банан-маракуйя\" на яблочной основе, 250 мл",
-    "price": "87",
-    "old_price": "145",
+  "15759": {
+    "name": "Варенье малиновое",
+    "price": "158",
+    "old_price": "264",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/smuzi-mango-banan-marakuyya-na-yablochnoy-osnove-22985/"
+    "link": "https://vkusvill.ru/goods/varene-malinovoe-15759/"
   },
   "121227": {
     "name": "Напиток \"Целебный сбор\" газ., 1 л",
@@ -47,6 +61,13 @@
     "old_price": "177",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/napitok-shorli-yablochnyy-serbiya-123936/"
+  },
+  "46182": {
+    "name": "Огурцы Дядя Ваня маринованные с/б 950 г",
+    "price": "196",
+    "old_price": "327",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ogurtsy-dyadya-vanya-marinovannye-s-b-950-g-46182/"
   },
   "55294": {
     "name": "Сок детский Сады Придонья яблоко прямого отжима осветленный с 4 месяцев 200 мл",
@@ -83,12 +104,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-s-kuritsey-39249/"
   },
+  "22985": {
+    "name": "Смузи \"Манго-банан-маракуйя\" на яблочной основе, 250 мл",
+    "price": "87",
+    "old_price": "145",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/smuzi-mango-banan-marakuyya-na-yablochnoy-osnove-22985/"
+  },
   "122489": {
     "name": "Чиабатта с куриной ветчиной и соусом \"Цезарь\", кафе",
     "price": "173",
     "old_price": "288",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-s-kurinoy-vetchinoy-i-sousom-tsezar-122489/"
+  },
+  "91256": {
+    "name": "Набор из пряников \"Игра-Слова\" (12 шт)",
+    "price": "294",
+    "old_price": "490",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/nabor-iz-pryanikov-igra-slova-12-sht-91256/"
   },
   "119744": {
     "name": "Икра минтая подкопченая в масле, 150 г",
