@@ -1,10 +1,10 @@
 {
-  "606": {
-    "name": "Морковь",
-    "price": "41",
-    "old_price": "68",
+  "21270": {
+    "name": "Авокадо Хасс, 2 шт",
+    "price": "171",
+    "old_price": "285",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/morkov-606/"
+    "link": "https://vkusvill.ru/goods/avokado-khass-21270/"
   },
   "18735": {
     "name": "Морковь мытая",
@@ -12,6 +12,48 @@
     "old_price": "98",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/morkov-mytaya-18735/"
+  },
+  "14993": {
+    "name": "Морковь-мини",
+    "price": "78",
+    "old_price": "130",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/morkov-mini-14993/"
+  },
+  "44309": {
+    "name": "Капуста белокочанная резаная \"Свежая капуста\"",
+    "price": "75",
+    "old_price": "125",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
+  },
+  "22985": {
+    "name": "Смузи \"Манго-банан-маракуйя\" на яблочной основе, 250 мл",
+    "price": "87",
+    "old_price": "145",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/smuzi-mango-banan-marakuyya-na-yablochnoy-osnove-22985/"
+  },
+  "121227": {
+    "name": "Напиток \"Целебный сбор\" газ., 1 л",
+    "price": "84",
+    "old_price": "140",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/napitok-tselebnyy-sbor-gaz-121227/"
+  },
+  "123936": {
+    "name": "Напиток \"Шорли\" яблочный (Сербия), 0,4 л",
+    "price": "106",
+    "old_price": "177",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/napitok-shorli-yablochnyy-serbiya-123936/"
+  },
+  "55294": {
+    "name": "Сок детский Сады Придонья яблоко прямого отжима осветленный с 4 месяцев 200 мл",
+    "price": "28",
+    "old_price": "47",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sok-detskiy-sady-pridonya-yabloko-pryamogo-otzhima-osvetlennyy-s-4-mesyatsev-200-ml-55294/"
   },
   "39250": {
     "name": "Чиабатта с курицей, пармезаном и соусом цезарь, кафе",
@@ -26,13 +68,6 @@
     "old_price": "278",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/panini-s-kuritsey-gril-91179/"
-  },
-  "31854": {
-    "name": "Лепешка с сыром сулугуни на гриле, кафе",
-    "price": "113",
-    "old_price": "188",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lepeshka-s-syrom-suluguni-na-grile-31854/"
   },
   "60022": {
     "name": "Чиабатта ржаная с индейкой и соусом песто, кафе",
