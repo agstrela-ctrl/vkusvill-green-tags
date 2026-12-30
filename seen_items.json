@@ -20,20 +20,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/vinograd-kishmish-chernyy-bez-kostochki-22939/"
   },
-  "106480": {
-    "name": "Лепешка с куриной ветчиной и сыром на гриле, кафе",
-    "price": "112",
-    "old_price": "186",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lepeshka-s-kurinoy-vetchinoy-i-syrom-na-grile-106480/"
-  },
-  "124469": {
-    "name": "Цикорий со сливками",
-    "price": "126",
-    "old_price": "210",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tsikoriy-so-slivkami-124469/"
-  },
   "39250": {
     "name": "Чиабатта с курицей, пармезаном и соусом цезарь, кафе",
     "price": "179",
@@ -62,6 +48,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-rzhanaya-s-indeykoy-i-sousom-pesto-60022/"
   },
+  "106480": {
+    "name": "Лепешка с куриной ветчиной и сыром на гриле, кафе",
+    "price": "112",
+    "old_price": "186",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/lepeshka-s-kurinoy-vetchinoy-i-syrom-na-grile-106480/"
+  },
   "81978": {
     "name": "Сэндвич \"Рубен\" с пастрами из индейки, кафе",
     "price": "161",
@@ -82,19 +75,5 @@
     "old_price": "288",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-s-kurinoy-vetchinoy-i-sousom-tsezar-122489/"
-  },
-  "113057": {
-    "name": "Дыня резаная полукольца, 300 г",
-    "price": "293",
-    "old_price": "488",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/dynya-rezanaya-polukoltsa-113057/"
-  },
-  "119744": {
-    "name": "Икра минтая подкопченая в масле, 150 г",
-    "price": "119",
-    "old_price": "198",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ikra-mintaya-podkopchenaya-v-masle-119744/"
   }
 }
