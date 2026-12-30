@@ -20,20 +20,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/konvertiki-s-yaytsom-i-lukom-96067/"
   },
-  "16025": {
-    "name": "Яблоко Симиренко",
-    "price": "117",
-    "old_price": "195",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yabloko-simirenko-16025/"
-  },
-  "116207": {
-    "name": "Утка конфи с картофельным пюре и сливовым соусом",
-    "price": "377",
-    "old_price": "628",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/utka-konfi-s-kartofelnym-pyure-i-slivovym-sousom-116207/"
-  },
   "105273": {
     "name": "Каша овсяная на безлактозном молоке с ягодами и миндальными лепестками, кафе",
     "price": "132",
@@ -48,12 +34,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-morkovnyy-na-dvoikh-s-syrno-slivochnym-kremom-76248/"
   },
-  "78470": {
-    "name": "Котлеты рыбные жареные, 400 г",
-    "price": "324",
-    "old_price": "540",
+  "16025": {
+    "name": "Яблоко Симиренко",
+    "price": "117",
+    "old_price": "195",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-rybnye-zharenye-78470/"
+    "link": "https://vkusvill.ru/goods/yabloko-simirenko-16025/"
   },
   "72937": {
     "name": "Картофель отварной с укропом, 500 г",
@@ -61,12 +47,5 @@
     "old_price": "290",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-otvarnoy-s-ukropom-72937/"
-  },
-  "126720": {
-    "name": "Боул с курицей, бататом, брокколи и соусом Дзадзики",
-    "price": "257",
-    "old_price": "428",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/boul-s-kuritsey-126720/"
   }
 }
