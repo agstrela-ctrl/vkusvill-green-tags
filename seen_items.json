@@ -1,18 +1,4 @@
 {
-  "22646": {
-    "name": "Киви Голд, шт",
-    "price": "57",
-    "old_price": "95",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kivi-gold-22646/"
-  },
-  "55606": {
-    "name": "Майонез Московский провансаль классический 67% 390 мл",
-    "price": "101",
-    "old_price": "168",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/mayonez-moskovskiy-provansal-klassicheskiy-67-390-ml-55606/"
-  },
   "123997": {
     "name": "Вода минеральная природная столовая питьевая \"Пилигрим\" негазированная 1,5л",
     "price": "34",
@@ -26,5 +12,12 @@
     "old_price": "151",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/voda-pitevaya-detskaya-senezhskaya-malyutka-5-l-71991/"
+  },
+  "22646": {
+    "name": "Киви Голд, шт",
+    "price": "57",
+    "old_price": "95",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kivi-gold-22646/"
   }
 }
