@@ -1,11 +1,4 @@
 {
-  "119583": {
-    "name": "Куриное филе гриль с овощами",
-    "price": "197",
-    "old_price": "328",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kurinoe-file-gril-s-ovoshchami-119583/"
-  },
   "66659": {
     "name": "Горбуша слабосоленая ломтики, 100 г",
     "price": "237",
@@ -27,12 +20,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
   },
+  "105273": {
+    "name": "Каша овсяная на безлактозном молоке с ягодами и миндальными лепестками, кафе",
+    "price": "132",
+    "old_price": "220",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kasha-ovsyanaya-na-bezlaktoznom-moloke-s-yagodami-i-mindalnymi-lepestkami-105273/"
+  },
   "17143": {
     "name": "Кускус с овощами",
     "price": "120",
     "old_price": "200",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kuskus-s-ovoshchami-17143/"
+  },
+  "119583": {
+    "name": "Куриное филе гриль с овощами",
+    "price": "197",
+    "old_price": "328",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kurinoe-file-gril-s-ovoshchami-119583/"
   },
   "118038": {
     "name": "Нэмы с курицей и манговым майонезом",
