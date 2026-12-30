@@ -27,20 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kasha-ovsyanaya-na-bezlaktoznom-moloke-s-yagodami-i-mindalnymi-lepestkami-105273/"
   },
-  "21335": {
-    "name": "Томаты розовые Азербайджан",
-    "price": "221",
-    "old_price": "368",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tomaty-rozovye-azerbaydzhan-21335/"
-  },
-  "129628": {
-    "name": "Чизкейк “Новогодний” с апельсином, корицей, тыквой",
-    "price": "696",
-    "old_price": "1160",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chizkeyk-novogodniy-s-apelsinom-129628/"
-  },
   "129636": {
     "name": "Торт муссовый \"Ёлочка Желаний\" сливочная карамель",
     "price": "651",
@@ -61,5 +47,19 @@
     "old_price": "195",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/yabloko-simirenko-16025/"
+  },
+  "21335": {
+    "name": "Томаты розовые Азербайджан",
+    "price": "221",
+    "old_price": "368",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tomaty-rozovye-azerbaydzhan-21335/"
+  },
+  "15198": {
+    "name": "Яблоко Гольден",
+    "price": "111",
+    "old_price": "185",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/yabloko-golden-15198/"
   }
 }
