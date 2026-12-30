@@ -13,13 +13,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tostovyy-kruassan-s-kuritsey-i-sousom-tsezar-81642/"
   },
-  "126281": {
-    "name": "Салат руккола с креветкой, 450 г",
-    "price": "521",
-    "old_price": "868",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-rukkola-s-krevetkoy-126281/"
-  },
   "105273": {
     "name": "Каша овсяная на безлактозном молоке с ягодами и миндальными лепестками, кафе",
     "price": "132",
@@ -54,13 +47,6 @@
     "old_price": "185",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/yogurt-bezlaktoznyy-vysokobelkovyy-kokos-vanil-s-kollagenom-125554/"
-  },
-  "23598": {
-    "name": "Сосиски из индейки с брокколи и морковью",
-    "price": "267",
-    "old_price": "445",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sosiski-iz-indeyki-s-brokkoli-i-morkovyu-23598/"
   },
   "112920": {
     "name": "Салат \"Зеленый\" с брынзой, эдамаме и медово-горчичным соусом, 450 г",
@@ -124,12 +110,5 @@
     "old_price": "470",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sparzha-24008/"
-  },
-  "67490": {
-    "name": "Песочная корзиночка Хлебный дом Ягодное лукошко с вишней 140 г",
-    "price": "105",
-    "old_price": "175",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pesochnaya-korzinochka-khlebnyy-dom-yagodnoe-lukoshko-s-vishney-140-g-67490/"
   }
 }
