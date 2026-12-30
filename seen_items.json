@@ -1,11 +1,4 @@
 {
-  "118098": {
-    "name": "Паста \"Карбонара\" со сливками",
-    "price": "222",
-    "old_price": "370",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pasta-karbonara-so-slivkami-118098/"
-  },
   "102450": {
     "name": "Салат \"Гнездо глухаря\" с копченой курицей, 260 г.",
     "price": "198",
@@ -26,13 +19,6 @@
     "old_price": "220",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/oladi-kurinye-s-kabachkom-97075/"
-  },
-  "92843": {
-    "name": "Биточки из курицы и сыра с запеченным картофелем",
-    "price": "156",
-    "old_price": "260",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bitochki-iz-kuritsy-i-syra-s-zapechennym-kartofelem-92843/"
   },
   "122737": {
     "name": "Куриное филе гриль с киноа и овощами",
@@ -83,13 +69,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-belokochannaya-rezanaya-svezhaya-kapusta-44309/"
   },
-  "41137": {
-    "name": "Гречневая лапша с индейкой",
-    "price": "210",
-    "old_price": "350",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/grechnevaya-lapsha-s-indeykoy-41137/"
-  },
   "105273": {
     "name": "Каша овсяная на безлактозном молоке с ягодами и миндальными лепестками, кафе",
     "price": "132",
@@ -104,19 +83,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-morkovnyy-na-dvoikh-s-syrno-slivochnym-kremom-76248/"
   },
-  "66833": {
-    "name": "Набор для супа из индейки",
-    "price": "197",
-    "old_price": "329",
+  "92843": {
+    "name": "Биточки из курицы и сыра с запеченным картофелем",
+    "price": "156",
+    "old_price": "260",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/nabor-dlya-supa-iz-indeyki-66833/"
+    "link": "https://vkusvill.ru/goods/bitochki-iz-kuritsy-i-syra-s-zapechennym-kartofelem-92843/"
   },
-  "124903": {
-    "name": "Форель Форель Горная стейк охл, 400 г",
-    "price": "498",
-    "old_price": "830",
+  "41137": {
+    "name": "Гречневая лапша с индейкой",
+    "price": "210",
+    "old_price": "350",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/forel-forel-gornaya-steyk-okhl-124903/"
+    "link": "https://vkusvill.ru/goods/grechnevaya-lapsha-s-indeykoy-41137/"
   },
   "72937": {
     "name": "Картофель отварной с укропом, 500 г",
@@ -125,12 +104,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-otvarnoy-s-ukropom-72937/"
   },
-  "129632": {
-    "name": "Торт муссовый \"Мешок подарков\" ванил. лесная ягода",
-    "price": "556",
-    "old_price": "927",
+  "124903": {
+    "name": "Форель Форель Горная стейк охл, 400 г",
+    "price": "498",
+    "old_price": "830",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-mussovyy-meshok-podarkov-vanil-lesnaya-yagoda-129632/"
+    "link": "https://vkusvill.ru/goods/forel-forel-gornaya-steyk-okhl-124903/"
   },
   "78470": {
     "name": "Котлеты рыбные жареные, 400 г",
@@ -152,12 +131,5 @@
     "old_price": "428",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/boul-s-kuritsey-126720/"
-  },
-  "125794": {
-    "name": "Ковурма-лагман с говядиной и соусом Лаза",
-    "price": "287",
-    "old_price": "478",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kovurma-lagman-s-govyadinoy-i-sousom-laza-125794/"
   }
 }
