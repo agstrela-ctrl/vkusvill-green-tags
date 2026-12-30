@@ -27,12 +27,33 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kasha-ovsyanaya-na-bezlaktoznom-moloke-s-yagodami-i-mindalnymi-lepestkami-105273/"
   },
-  "76248": {
-    "name": "Десерт \"Морковный на двоих\" с сырно-сливочным кремом, 300 г",
-    "price": "307",
-    "old_price": "512",
+  "21335": {
+    "name": "Томаты розовые Азербайджан",
+    "price": "221",
+    "old_price": "368",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/desert-morkovnyy-na-dvoikh-s-syrno-slivochnym-kremom-76248/"
+    "link": "https://vkusvill.ru/goods/tomaty-rozovye-azerbaydzhan-21335/"
+  },
+  "129628": {
+    "name": "Чизкейк “Новогодний” с апельсином, корицей, тыквой",
+    "price": "696",
+    "old_price": "1160",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/chizkeyk-novogodniy-s-apelsinom-129628/"
+  },
+  "129636": {
+    "name": "Торт муссовый \"Ёлочка Желаний\" сливочная карамель",
+    "price": "651",
+    "old_price": "1085",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-mussovyy-yelochka-zhelaniy-slivochnaya-karamel-129636/"
+  },
+  "29048": {
+    "name": "Питахайя красная, шт",
+    "price": "267",
+    "old_price": "445",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pitakhayya-krasnaya-29048/"
   },
   "16025": {
     "name": "Яблоко Симиренко",
@@ -40,12 +61,5 @@
     "old_price": "195",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/yabloko-simirenko-16025/"
-  },
-  "72937": {
-    "name": "Картофель отварной с укропом, 500 г",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kartofel-otvarnoy-s-ukropom-72937/"
   }
 }
