@@ -1,4 +1,39 @@
 {
+  "62840": {
+    "name": "Пельмени \"Домашние\"",
+    "price": "286",
+    "old_price": "477",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pelmeni-domashnie-62840/"
+  },
+  "557": {
+    "name": "Вареники с творогом",
+    "price": "195",
+    "old_price": "325",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/vareniki-s-tvorogom-557/"
+  },
+  "86546": {
+    "name": "Торт \"Чизкейк Ассорти\" зам. 1,1 кг",
+    "price": "1119",
+    "old_price": "1865",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-chizkeyk-assorti-zam-1-86546/"
+  },
+  "54179": {
+    "name": "Пельмени микро с говядиной и свининой",
+    "price": "217",
+    "old_price": "362",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pelmeni-mikro-s-govyadinoy-i-svininoy-54179/"
+  },
+  "105483": {
+    "name": "Форель филе-кусок (хвост. часть) с кожей малосоленая зам., 500 г",
+    "price": "630",
+    "old_price": "1050",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/forel-file-kusok-khvost-chast-s-kozhey-malosolenaya-zam-105483/"
+  },
   "18735": {
     "name": "Морковь мытая",
     "price": "59",
