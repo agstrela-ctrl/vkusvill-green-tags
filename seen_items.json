@@ -1,10 +1,24 @@
 {
-  "74272": {
-    "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
-    "price": "77",
-    "old_price": "128",
+  "127541": {
+    "name": "Профитроли открытые с риетом из печени трески и икры мойвы",
+    "price": "528",
+    "old_price": "880",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
+    "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-rietom-iz-pecheni-treski-i-ikry-moyvy-127541/"
+  },
+  "63579": {
+    "name": "Нерка слабосоленая ломтик, 100 г",
+    "price": "249",
+    "old_price": "415",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/nerka-slabosolenaya-lomtik-63579/"
+  },
+  "75069": {
+    "name": "Кекс \" Домашний\" с какао, нарезка",
+    "price": "113",
+    "old_price": "188",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/keks-domashniy-s-kakao-75069/"
   },
   "65460": {
     "name": "Изделие х/б из зеленой гречки (на закваске)",
@@ -20,13 +34,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-rybnyy-s-nerkoy-112444/"
   },
-  "24008": {
-    "name": "Спаржа, 150 г",
-    "price": "282",
-    "old_price": "470",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sparzha-24008/"
-  },
   "118336": {
     "name": "Перепела в беконе с картофелем мини",
     "price": "960",
@@ -34,11 +41,32 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/perepela-v-bekone-s-kartofelem-mini-118336/"
   },
+  "33452": {
+    "name": "Конфеты \"Сливочная помадка\"",
+    "price": "180",
+    "old_price": "300",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/konfety-slivochnaya-pomadka-33452/"
+  },
   "115097": {
     "name": "Форель с картофелем и цукини",
     "price": "900",
     "old_price": "1500",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/forel-s-kartofelem-i-tsukini-115097/"
+  },
+  "24008": {
+    "name": "Спаржа, 150 г",
+    "price": "282",
+    "old_price": "470",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sparzha-24008/"
+  },
+  "26305": {
+    "name": "Хлеб \"Романовский\", нарезка",
+    "price": "181",
+    "old_price": "302",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-romanovskiy-26305/"
   }
 }
