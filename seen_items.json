@@ -13,27 +13,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
   },
-  "24949": {
-    "name": "Тушка цыпленка-бройлера Халяль.",
-    "price": "255",
-    "old_price": "425",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tushka-tsyplenka-broylera-khalyal-24949/"
-  },
-  "100116": {
-    "name": "Пирожное \"Рикейк\" с черносливом и грецким орехом",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhnoe-rikeyk-s-chernoslivom-i-gretskim-orekhom-100116/"
-  },
-  "19435": {
-    "name": "Суп-пюре с грибами",
-    "price": "132",
-    "old_price": "220",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-pyure-s-gribami-19435/"
-  },
   "12191": {
     "name": "Биойогурт козий питьевой с земляникой 3-4,5%",
     "price": "95",
@@ -47,12 +26,5 @@
     "old_price": "209",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-iz-kozego-moloka-beloe-zoloto-naturalnyy-bez-sakhara-5-100-g-93168/"
-  },
-  "118336": {
-    "name": "Перепела в беконе с картофелем мини",
-    "price": "960",
-    "old_price": "1600",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/perepela-v-bekone-s-kartofelem-mini-118336/"
   }
 }
