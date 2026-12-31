@@ -41,13 +41,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kombo-nabor-kotleta-kurinaya-s-kartofelnym-pyure-i-salat-vitaminnyy-s-limonnoy-zapravkoy-105270/"
   },
-  "78790": {
-    "name": "Суп \"Грибной\" с домашней лапшой",
-    "price": "127",
-    "old_price": "211",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-gribnoy-s-domashney-lapshoy-78790/"
-  },
   "18336": {
     "name": "Чиабатта",
     "price": "76",
@@ -62,26 +55,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shchi-iz-svezhey-kapusty-s-kuritsey-123464/"
   },
-  "89766": {
-    "name": "Шаурма с печеными вешенками и картофелем",
-    "price": "162",
-    "old_price": "270",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shaurma-s-pechenymi-veshenkami-i-kartofelem-89766/"
-  },
   "122694": {
     "name": "Творог безлактозный рассыпчатый 5%, 350 г",
     "price": "129",
     "old_price": "215",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-bezlaktoznyy-rassypchatyy-5-122694/"
-  },
-  "24796": {
-    "name": "Похлебка грибная",
-    "price": "114",
-    "old_price": "190",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pokhlebka-gribnaya-24796/"
   },
   "93168": {
     "name": "Творог из козьего молока Белое золото натуральный без сахара 5% 100 г",
