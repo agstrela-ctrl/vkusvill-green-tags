@@ -20,6 +20,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-rybnyy-s-nerkoy-112444/"
   },
+  "24008": {
+    "name": "Спаржа, 150 г",
+    "price": "282",
+    "old_price": "470",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sparzha-24008/"
+  },
   "118336": {
     "name": "Перепела в беконе с картофелем мини",
     "price": "960",
@@ -33,12 +40,5 @@
     "old_price": "1500",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/forel-s-kartofelem-i-tsukini-115097/"
-  },
-  "24008": {
-    "name": "Спаржа, 150 г",
-    "price": "282",
-    "old_price": "470",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sparzha-24008/"
   }
 }
