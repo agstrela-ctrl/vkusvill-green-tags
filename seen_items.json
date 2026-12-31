@@ -1,18 +1,4 @@
 {
-  "731": {
-    "name": "Бананы",
-    "price": "103",
-    "old_price": "172",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/banany-731/"
-  },
-  "22459": {
-    "name": "Хлебцы \"Зерновые\"",
-    "price": "89",
-    "old_price": "148",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khlebtsy-zernovye-22459/"
-  },
   "74272": {
     "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
     "price": "77",
@@ -26,13 +12,6 @@
     "old_price": "400",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kombo-nabor-kotleta-kurinaya-s-kartofelnym-pyure-i-salat-vitaminnyy-s-limonnoy-zapravkoy-105270/"
-  },
-  "18336": {
-    "name": "Чиабатта",
-    "price": "76",
-    "old_price": "127",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chiabatta-18336/"
   },
   "93168": {
     "name": "Творог из козьего молока Белое золото натуральный без сахара 5% 100 г",
