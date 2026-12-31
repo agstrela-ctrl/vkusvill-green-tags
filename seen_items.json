@@ -1,4 +1,53 @@
 {
+  "22459": {
+    "name": "Хлебцы \"Зерновые\"",
+    "price": "89",
+    "old_price": "148",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khlebtsy-zernovye-22459/"
+  },
+  "74272": {
+    "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
+    "price": "77",
+    "old_price": "128",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
+  },
+  "24949": {
+    "name": "Тушка цыпленка-бройлера Халяль.",
+    "price": "255",
+    "old_price": "425",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tushka-tsyplenka-broylera-khalyal-24949/"
+  },
+  "100116": {
+    "name": "Пирожное \"Рикейк\" с черносливом и грецким орехом",
+    "price": "161",
+    "old_price": "268",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pirozhnoe-rikeyk-s-chernoslivom-i-gretskim-orekhom-100116/"
+  },
+  "19435": {
+    "name": "Суп-пюре с грибами",
+    "price": "132",
+    "old_price": "220",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sup-pyure-s-gribami-19435/"
+  },
+  "12191": {
+    "name": "Биойогурт козий питьевой с земляникой 3-4,5%",
+    "price": "95",
+    "old_price": "158",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bioyogurt-koziy-pitevoy-s-zemlyanikoy-3-4-12191/"
+  },
+  "93168": {
+    "name": "Творог из козьего молока Белое золото натуральный без сахара 5% 100 г",
+    "price": "125",
+    "old_price": "209",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tvorog-iz-kozego-moloka-beloe-zoloto-naturalnyy-bez-sakhara-5-100-g-93168/"
+  },
   "118336": {
     "name": "Перепела в беконе с картофелем мини",
     "price": "960",
