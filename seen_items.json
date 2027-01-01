@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-kurinaya-s-kartofelnym-pyure-20969/"
   },
-  "129462": {
-    "name": "Торт \"Новогодний\" медовый",
-    "price": "570",
-    "old_price": "950",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-novogodniy-medovyy-129462/"
-  },
   "111616": {
     "name": "Паста \"Тальятелле\" с лимонной курицей",
     "price": "198",
@@ -132,13 +125,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kurinoe-file-gril-s-kinoa-i-ovoshchami-122737/"
   },
-  "16416": {
-    "name": "Суп с фрикадельками из индейки",
-    "price": "136",
-    "old_price": "226",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-s-frikadelkami-iz-indeyki-16416/"
-  },
   "21096": {
     "name": "Коржик молочный",
     "price": "52",
@@ -173,13 +159,6 @@
     "old_price": "498",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-morkovnyy-na-dvoikh-s-syrno-slivochnym-kremom-96522/"
-  },
-  "119677": {
-    "name": "Торт \"Банан-карамель\" с вареной сгущенкой",
-    "price": "512",
-    "old_price": "854",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-banan-karamel-s-varenoy-sgushchenkoy-119677/"
   },
   "97288": {
     "name": "Напиток кисломолочный PROTEIN+ \"Манго-персик\", 200 г",
@@ -222,13 +201,6 @@
     "old_price": "104",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/yogurt-pitevoy-madagaskarskaya-vanil-118635/"
-  },
-  "112906": {
-    "name": "Рулет \"Классический\" с рикоттой, 250 г",
-    "price": "191",
-    "old_price": "318",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/rulet-klassicheskiy-s-rikottoy-112906/"
   },
   "123818": {
     "name": "Крем-суп сырный в бутылке",
@@ -320,6 +292,13 @@
     "old_price": "278",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvisty-mini-s-syrom-98704/"
+  },
+  "129462": {
+    "name": "Торт \"Новогодний\" медовый",
+    "price": "570",
+    "old_price": "950",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-novogodniy-medovyy-129462/"
   },
   "93949": {
     "name": "Куриное филе в хрустящей корочке с кисло-сладким соусом",
@@ -446,12 +425,5 @@
     "old_price": "286",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lepeshka-s-syrom-i-kartofelem-100737/"
-  },
-  "298": {
-    "name": "Бифилайф детский \"Черника\" 2,5%",
-    "price": "36",
-    "old_price": "60",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/bifilayf-detskiy-chernika-2-298/"
   }
 }
