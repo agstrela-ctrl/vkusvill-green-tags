@@ -132,33 +132,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-myagkiy-vysokobelkovyy-proteinovyy-vishnya-chereshnya-shock-milk-1-127573/"
   },
-  "128821": {
-    "name": "Профитроли с риетом из тунца",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/profitroli-s-rietom-iz-tuntsa-128821/"
-  },
-  "61046": {
-    "name": "Суп \"Куриный\" с домашней лапшой, 390 грамм",
-    "price": "125",
-    "old_price": "208",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-kurinyy-s-domashney-lapshoy-61046/"
-  },
   "67492": {
     "name": "Рис с куриной бризолью",
     "price": "198",
     "old_price": "330",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ris-s-kurinoy-brizolyu-67492/"
-  },
-  "30218": {
-    "name": "Запеканка картофельная с мясом",
-    "price": "227",
-    "old_price": "378",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/zapekanka-kartofelnaya-s-myasom-30218/"
   },
   "28799": {
     "name": "Плов с курицей",
@@ -223,6 +202,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/panini-s-kuritsey-gril-91179/"
   },
+  "128821": {
+    "name": "Профитроли с риетом из тунца",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/profitroli-s-rietom-iz-tuntsa-128821/"
+  },
   "123942": {
     "name": "Салат с куриной печенью и морковью по-корейски",
     "price": "131",
@@ -272,19 +258,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/oladi-kurinye-28997/"
   },
-  "114282": {
-    "name": "Баклажаны по-сычуаньски, 200 г",
-    "price": "173",
-    "old_price": "288",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/baklazhany-po-sychuanski-114282/"
-  },
   "41137": {
     "name": "Гречневая лапша с индейкой",
     "price": "210",
     "old_price": "350",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grechnevaya-lapsha-s-indeykoy-41137/"
+  },
+  "61046": {
+    "name": "Суп \"Куриный\" с домашней лапшой, 390 грамм",
+    "price": "125",
+    "old_price": "208",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sup-kurinyy-s-domashney-lapshoy-61046/"
   },
   "119527": {
     "name": "Шницель куриный с пряным маслом и лимоном, 400 г",
