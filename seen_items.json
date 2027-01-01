@@ -13,13 +13,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pasta-talyatelle-s-limonnoy-kuritsey-111616/"
   },
-  "24734": {
-    "name": "Торт \"Морковный с пеканом\" постный",
-    "price": "365",
-    "old_price": "608",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-morkovnyy-s-pekanom-postnyy-24734/"
-  },
   "97075": {
     "name": "Оладьи куриные с кабачком, 130 г",
     "price": "132",
@@ -61,20 +54,6 @@
     "old_price": "543",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kviso-tsyplenka-broylera-v-tsitrusovom-marinade-116990/"
-  },
-  "37968": {
-    "name": "Флэнк стейк",
-    "price": "352",
-    "old_price": "586",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/flenk-steyk-37968/"
-  },
-  "123846": {
-    "name": "Клубника и ревень протертые с сахаром",
-    "price": "101",
-    "old_price": "168",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/klubnika-i-reven-protertye-s-sakharom-123846/"
   },
   "112440": {
     "name": "Паста Ризони с сырным соусом и курицей",
@@ -152,12 +131,5 @@
     "old_price": "962",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/azu-iz-molodogo-barashka-125684/"
-  },
-  "111932": {
-    "name": "Батончик шоколад. \"Дубайский\" с фисташкой и катаифи",
-    "price": "178",
-    "old_price": "297",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/batonchik-shokolad-dubayskiy-s-fistashkoy-i-kataifi-111932/"
   }
 }
