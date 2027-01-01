@@ -1,11 +1,4 @@
 {
-  "20969": {
-    "name": "Котлета куриная с картофельным пюре",
-    "price": "173",
-    "old_price": "288",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-s-kartofelnym-pyure-20969/"
-  },
   "111616": {
     "name": "Паста \"Тальятелле\" с лимонной курицей",
     "price": "198",
@@ -146,13 +139,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-morkovnyy-na-dvoikh-s-syrno-slivochnym-kremom-96522/"
   },
-  "97288": {
-    "name": "Напиток кисломолочный PROTEIN+ \"Манго-персик\", 200 г",
-    "price": "111",
-    "old_price": "185",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/napitok-kislomolochnyy-protein-mango-persik-97288/"
-  },
   "113987": {
     "name": "Каша манная в наборе с клубничным топпингом",
     "price": "126",
@@ -243,13 +229,6 @@
     "old_price": "308",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pasta-tortiloni-s-kuritsey-i-syrom-v-slivochno-tomatnom-souse-121449/"
-  },
-  "124387": {
-    "name": "Торт \"Поздравляем!\" медово-сметанный с брусникой",
-    "price": "701",
-    "old_price": "1168",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-pozdravlyaem-medovo-smetannyy-s-brusnikoy-124387/"
   },
   "98704": {
     "name": "Твисты-мини с сыром",
