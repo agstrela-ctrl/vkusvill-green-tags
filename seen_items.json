@@ -55,26 +55,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-svekolnyy-s-gretskim-orekhom-38977/"
   },
-  "127449": {
-    "name": "Профитроли открытые бородинские с сельдью",
-    "price": "444",
-    "old_price": "740",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/profitroli-otkrytye-borodinskie-s-seldyu-127449/"
-  },
-  "75130": {
-    "name": "Филе форели на пару",
-    "price": "353",
-    "old_price": "588",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-foreli-na-paru-75130/"
-  },
   "61688": {
     "name": "Котлета рыбная с картофельным пюре",
     "price": "173",
     "old_price": "288",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-rybnaya-s-kartofelnym-pyure-61688/"
+  },
+  "127449": {
+    "name": "Профитроли открытые бородинские с сельдью",
+    "price": "444",
+    "old_price": "740",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/profitroli-otkrytye-borodinskie-s-seldyu-127449/"
   },
   "129669": {
     "name": "Фрикадельки из говядины на подушке из овощного рагу",
