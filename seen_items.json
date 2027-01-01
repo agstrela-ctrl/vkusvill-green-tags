@@ -55,13 +55,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pasta-rizoni-s-syrnym-sousom-i-kuritsey-112440/"
   },
-  "19363": {
-    "name": "Салат \"Цезарь\"",
-    "price": "205",
-    "old_price": "342",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-tsezar-19363/"
-  },
   "38977": {
     "name": "Салат свекольный с грецким орехом",
     "price": "124",
@@ -89,12 +82,5 @@
     "old_price": "308",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pasta-tortiloni-s-kuritsey-i-syrom-v-slivochno-tomatnom-souse-121449/"
-  },
-  "112920": {
-    "name": "Салат \"Зеленый\" с брынзой, эдамаме и медово-горчичным соусом, 450 г",
-    "price": "330",
-    "old_price": "550",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-zelenyy-s-brynzoy-112920/"
   }
 }
