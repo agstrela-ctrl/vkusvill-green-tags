@@ -62,13 +62,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-pyure-syrnyy-s-grenkami-50163/"
   },
-  "29522": {
-    "name": "Голубцы ленивые в сметанном соусе",
-    "price": "150",
-    "old_price": "250",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/golubtsy-lenivye-v-smetannom-souse-29522/"
-  },
   "53515": {
     "name": "Котлеты куриные с моцареллой с булгуром, киноа и овощами",
     "price": "210",
@@ -138,13 +131,6 @@
     "old_price": "678",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-brauni-101137/"
-  },
-  "88960": {
-    "name": "Творог мягкий безлактозный \"Черника-Голубика\" 3,8%",
-    "price": "55",
-    "old_price": "91",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-myagkiy-bezlaktoznyy-chernika-golubika-3-88960/"
   },
   "121881": {
     "name": "Котлеты для бургера из мяса цыплят-бройлеров \"Формула фитнеса\"",
@@ -222,6 +208,13 @@
     "old_price": "260",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/plov-s-kuritsey-28799/"
+  },
+  "29522": {
+    "name": "Голубцы ленивые в сметанном соусе",
+    "price": "150",
+    "old_price": "250",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/golubtsy-lenivye-v-smetannom-souse-29522/"
   },
   "38253": {
     "name": "Запеканка творожная с клубникой без добавленного сахара",
@@ -369,13 +362,6 @@
     "old_price": "350",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grechnevaya-lapsha-s-indeykoy-41137/"
-  },
-  "119469": {
-    "name": "Пирожное \"Наполеон с вареной сгущенкой\" домашний",
-    "price": "131",
-    "old_price": "218",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhnoe-napoleon-s-varenoy-sgushchenkoy-domashniy-119469/"
   },
   "68412": {
     "name": "Сэндвич ролл \"Сельдь под шубой\"",
