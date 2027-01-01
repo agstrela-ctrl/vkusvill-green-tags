@@ -90,13 +90,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-zelenyy-s-brynzoy-111102/"
   },
-  "29566": {
-    "name": "Йогурт высокобелковый 2,1%",
-    "price": "47",
-    "old_price": "78",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/yogurt-vysokobelkovyy-2-29566/"
-  },
   "89458": {
     "name": "Салат \"Коул Слоу\" постный",
     "price": "113",
@@ -146,13 +139,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-plastovoy-9-51360/"
   },
-  "101137": {
-    "name": "Торт \"Брауни\", веган",
-    "price": "407",
-    "old_price": "678",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-brauni-101137/"
-  },
   "96522": {
     "name": "Десерт \"Морковный на двоих\" с сырно-сливочным кремом",
     "price": "299",
@@ -201,27 +187,6 @@
     "old_price": "104",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/yogurt-pitevoy-madagaskarskaya-vanil-118635/"
-  },
-  "123818": {
-    "name": "Крем-суп сырный в бутылке",
-    "price": "172",
-    "old_price": "287",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krem-sup-syrnyy-v-butylke-123818/"
-  },
-  "118013": {
-    "name": "Сыр творожный \"Шеф-крем\" с белыми грибами, 170 г",
-    "price": "146",
-    "old_price": "244",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/syr-tvorozhnyy-shef-krem-s-belymi-gribami-118013/"
-  },
-  "119527": {
-    "name": "Шницель куриный с пряным маслом и лимоном, 400 г",
-    "price": "324",
-    "old_price": "540",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/shnitsel-kurinyy-s-pryanym-maslom-i-limonom-119527/"
   },
   "82209": {
     "name": "Молоко Вкуснотеево пастеризованное цельное 3,5-6% 900 г",
@@ -293,13 +258,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvisty-mini-s-syrom-98704/"
   },
-  "129462": {
-    "name": "Торт \"Новогодний\" медовый",
-    "price": "570",
-    "old_price": "950",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tort-novogodniy-medovyy-129462/"
-  },
   "93949": {
     "name": "Куриное филе в хрустящей корочке с кисло-сладким соусом",
     "price": "168",
@@ -320,13 +278,6 @@
     "old_price": "310",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kuritsa-v-slivochnom-souse-s-grechkoy-53516/"
-  },
-  "82233": {
-    "name": "Пирожное блинное шоколадное",
-    "price": "122",
-    "old_price": "204",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pirozhnoe-blinnoe-shokoladnoe-82233/"
   },
   "50389": {
     "name": "Ролл \"Симфония классики\" с креветкой",
@@ -362,13 +313,6 @@
     "old_price": "58",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/bifilayf-detskiy-bez-dob-sakhara-2-272/"
-  },
-  "1225": {
-    "name": "Сливки 10%, 450 мл",
-    "price": "91",
-    "old_price": "152",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/slivki-10-1225/"
   },
   "105273": {
     "name": "Каша овсяная на безлактозном молоке с ягодами и миндальными лепестками, кафе",
