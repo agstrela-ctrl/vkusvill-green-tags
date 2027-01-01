@@ -6,6 +6,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pasta-talyatelle-s-limonnoy-kuritsey-111616/"
   },
+  "28799": {
+    "name": "Плов с курицей",
+    "price": "156",
+    "old_price": "260",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/plov-s-kuritsey-28799/"
+  },
   "29812": {
     "name": "Капуста квашеная, 300 г",
     "price": "90",
@@ -75,13 +82,6 @@
     "old_price": "365",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/frikadelki-iz-govyadiny-na-podushke-iz-ovoshchnogo-ragu-129669/"
-  },
-  "120495": {
-    "name": "Мак-н-шницель",
-    "price": "209",
-    "old_price": "348",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/mak-n-shnitsel-120495/"
   },
   "121449": {
     "name": "Паста Тортильони с курицей и сыром в сливочно-томатном соусе",
