@@ -1,24 +1,10 @@
 {
-  "75130": {
-    "name": "Филе форели на пару",
-    "price": "353",
-    "old_price": "588",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-foreli-na-paru-75130/"
-  },
   "28799": {
     "name": "Плов с курицей",
     "price": "156",
     "old_price": "260",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/plov-s-kuritsey-28799/"
-  },
-  "127449": {
-    "name": "Профитроли открытые бородинские с сельдью",
-    "price": "444",
-    "old_price": "740",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/profitroli-otkrytye-borodinskie-s-seldyu-127449/"
   },
   "128821": {
     "name": "Профитроли с риетом из тунца",
@@ -33,13 +19,6 @@
     "old_price": "150",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kapusta-kvashenaya-29812/"
-  },
-  "128312": {
-    "name": "Говядина для запекания в маринаде",
-    "price": "717",
-    "old_price": "1195",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-dlya-zapekaniya-v-marinade-128312/"
   },
   "74272": {
     "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
@@ -75,6 +54,20 @@
     "old_price": "206",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-svekolnyy-s-gretskim-orekhom-38977/"
+  },
+  "127449": {
+    "name": "Профитроли открытые бородинские с сельдью",
+    "price": "444",
+    "old_price": "740",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/profitroli-otkrytye-borodinskie-s-seldyu-127449/"
+  },
+  "75130": {
+    "name": "Филе форели на пару",
+    "price": "353",
+    "old_price": "588",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/file-foreli-na-paru-75130/"
   },
   "61688": {
     "name": "Котлета рыбная с картофельным пюре",
