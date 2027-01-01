@@ -174,19 +174,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/yogurt-pitevoy-madagaskarskaya-vanil-118635/"
   },
-  "82209": {
-    "name": "Молоко Вкуснотеево пастеризованное цельное 3,5-6% 900 г",
-    "price": "119",
-    "old_price": "199",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/moloko-vkusnoteevo-pasterizovannoe-tselnoe-3-82209/"
-  },
   "112440": {
     "name": "Паста Ризони с сырным соусом и курицей",
     "price": "180",
     "old_price": "300",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pasta-rizoni-s-syrnym-sousom-i-kuritsey-112440/"
+  },
+  "93949": {
+    "name": "Куриное филе в хрустящей корочке с кисло-сладким соусом",
+    "price": "168",
+    "old_price": "280",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kurinoe-file-v-khrustyashchey-korochke-s-kislo-sladkim-sousom-93949/"
+  },
+  "128166": {
+    "name": "Куриное филе с овощами и лимонным айоли",
+    "price": "216",
+    "old_price": "360",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kurinoe-file-s-ovoshchami-i-limonnym-ayoli-128166/"
   },
   "16943": {
     "name": "Блины с творогом, 210 г",
@@ -209,6 +216,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-na-bulochke-kayzer-s-buzheninoy-127741/"
   },
+  "53516": {
+    "name": "Курица в сливочном соусе с гречкой",
+    "price": "186",
+    "old_price": "310",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kuritsa-v-slivochnom-souse-s-grechkoy-53516/"
+  },
   "127274": {
     "name": "Профитроли открытые с грибным жюльеном и пармезаном",
     "price": "438",
@@ -222,41 +236,6 @@
     "old_price": "868",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-rukkola-s-krevetkoy-126281/"
-  },
-  "121449": {
-    "name": "Паста Тортильони с курицей и сыром в сливочно-томатном соусе",
-    "price": "185",
-    "old_price": "308",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pasta-tortiloni-s-kuritsey-i-syrom-v-slivochno-tomatnom-souse-121449/"
-  },
-  "98704": {
-    "name": "Твисты-мини с сыром",
-    "price": "167",
-    "old_price": "278",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvisty-mini-s-syrom-98704/"
-  },
-  "93949": {
-    "name": "Куриное филе в хрустящей корочке с кисло-сладким соусом",
-    "price": "168",
-    "old_price": "280",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kurinoe-file-v-khrustyashchey-korochke-s-kislo-sladkim-sousom-93949/"
-  },
-  "128166": {
-    "name": "Куриное филе с овощами и лимонным айоли",
-    "price": "216",
-    "old_price": "360",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kurinoe-file-s-ovoshchami-i-limonnym-ayoli-128166/"
-  },
-  "53516": {
-    "name": "Курица в сливочном соусе с гречкой",
-    "price": "186",
-    "old_price": "310",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kuritsa-v-slivochnom-souse-s-grechkoy-53516/"
   },
   "50389": {
     "name": "Ролл \"Симфония классики\" с креветкой",
@@ -285,6 +264,13 @@
     "old_price": "340",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pasta-boloneze-25044/"
+  },
+  "121449": {
+    "name": "Паста Тортильони с курицей и сыром в сливочно-томатном соусе",
+    "price": "185",
+    "old_price": "308",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pasta-tortiloni-s-kuritsey-i-syrom-v-slivochno-tomatnom-souse-121449/"
   },
   "272": {
     "name": "Бифилайф детский без доб. сахара 2,9%",
@@ -348,5 +334,12 @@
     "old_price": "286",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lepeshka-s-syrom-i-kartofelem-100737/"
+  },
+  "98704": {
+    "name": "Твисты-мини с сыром",
+    "price": "167",
+    "old_price": "278",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tvisty-mini-s-syrom-98704/"
   }
 }
