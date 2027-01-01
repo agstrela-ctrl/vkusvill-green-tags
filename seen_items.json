@@ -132,13 +132,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/govyadina-dlya-zapekaniya-v-marinade-128312/"
   },
-  "51360": {
-    "name": "Творог \"Пластовой\" 9%, 350 г",
-    "price": "150",
-    "old_price": "250",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-plastovoy-9-51360/"
-  },
   "110608": {
     "name": "Клаб-сэндвич на угольном хлебе с пастрами из курицы и соусом \"Пряная паприка\"",
     "price": "162",
@@ -160,13 +153,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-brauni-101137/"
   },
-  "68672": {
-    "name": "Говядина для тушения, 400 г",
-    "price": "293",
-    "old_price": "488",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-dlya-tusheniya-68672/"
-  },
   "96520": {
     "name": "Ветчина из грудки индейки \"Легкая классика\", нарезка",
     "price": "168",
@@ -180,13 +166,6 @@
     "old_price": "91",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-myagkiy-bezlaktoznyy-chernika-golubika-3-88960/"
-  },
-  "115245": {
-    "name": "Фрикадельки \"Сливочные\" из мяса цыплят-бройлеров и индейки",
-    "price": "170",
-    "old_price": "284",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/frikadelki-slivochnye-iz-myasa-tsyplyat-broylerov-i-indeyki-115245/"
   },
   "121881": {
     "name": "Котлеты для бургера из мяса цыплят-бройлеров \"Формула фитнеса\"",
@@ -202,26 +181,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shampinony-farshirovannye-syrom-i-sousom-beshamel-117312/"
   },
-  "93018": {
-    "name": "Фрикадельки из мяса цыплят-бройлеров",
-    "price": "161",
-    "old_price": "268",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/frikadelki-iz-myasa-tsyplyat-broylerov-93018/"
-  },
   "127573": {
     "name": "Творог мягкий высокобелковый протеиновый \"Вишня-черешня\" Shock Milk 1,4% 150г",
     "price": "89",
     "old_price": "149",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-myagkiy-vysokobelkovyy-proteinovyy-vishnya-chereshnya-shock-milk-1-127573/"
-  },
-  "67492": {
-    "name": "Рис с куриной бризолью",
-    "price": "198",
-    "old_price": "330",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/ris-s-kurinoy-brizolyu-67492/"
   },
   "126313": {
     "name": "Торт \"Мумуа\" со сливочно-шоколадным кремом",
@@ -244,13 +209,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/buzhenina-sochnaya-dlya-zapekaniya-103904/"
   },
-  "114282": {
-    "name": "Баклажаны по-сычуаньски, 200 г",
-    "price": "173",
-    "old_price": "288",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/baklazhany-po-sychuanski-114282/"
-  },
   "24293": {
     "name": "Фрикадельки мини из телятины",
     "price": "299",
@@ -265,12 +223,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-kurinyy-s-domashney-lapshoy-61046/"
   },
-  "119527": {
-    "name": "Шницель куриный с пряным маслом и лимоном, 400 г",
-    "price": "324",
-    "old_price": "540",
+  "67492": {
+    "name": "Рис с куриной бризолью",
+    "price": "198",
+    "old_price": "330",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/shnitsel-kurinyy-s-pryanym-maslom-i-limonom-119527/"
+    "link": "https://vkusvill.ru/goods/ris-s-kurinoy-brizolyu-67492/"
   },
   "30218": {
     "name": "Запеканка картофельная с мясом",
@@ -419,12 +377,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/oladi-kurinye-28997/"
   },
-  "66335": {
-    "name": "Творог \"Пластовой\" обезжиренный, 250 г",
-    "price": "99",
-    "old_price": "165",
+  "114282": {
+    "name": "Баклажаны по-сычуаньски, 200 г",
+    "price": "173",
+    "old_price": "288",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-plastovoy-obezzhirennyy-66335/"
+    "link": "https://vkusvill.ru/goods/baklazhany-po-sychuanski-114282/"
   },
   "41137": {
     "name": "Гречневая лапша с индейкой",
@@ -440,18 +398,18 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pirozhnoe-napoleon-s-varenoy-sgushchenkoy-domashniy-119469/"
   },
-  "66833": {
-    "name": "Набор для супа из индейки",
-    "price": "197",
-    "old_price": "329",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/nabor-dlya-supa-iz-indeyki-66833/"
-  },
   "68412": {
     "name": "Сэндвич ролл \"Сельдь под шубой\"",
     "price": "179",
     "old_price": "298",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sendvich-roll-seld-pod-shuboy-68412/"
+  },
+  "119527": {
+    "name": "Шницель куриный с пряным маслом и лимоном, 400 г",
+    "price": "324",
+    "old_price": "540",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shnitsel-kurinyy-s-pryanym-maslom-i-limonom-119527/"
   }
 }
