@@ -1,23 +1,527 @@
 {
-  "74272": {
-    "name": "Микс из капусты белокочанной и моркови, нарезка, 250 г",
-    "price": "77",
-    "old_price": "128",
+  "112440": {
+    "name": "Паста Ризони с сырным соусом и курицей",
+    "price": "180",
+    "old_price": "300",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/miks-iz-kapusty-belokochannoy-i-morkovi-74272/"
+    "link": "https://vkusvill.ru/goods/pasta-rizoni-s-syrnym-sousom-i-kuritsey-112440/"
   },
-  "105270": {
-    "name": "Комбо-набор: Котлета куриная с картофельным пюре и Салат \"Витаминный\" с лимонной заправкой",
-    "price": "240",
-    "old_price": "400",
+  "20969": {
+    "name": "Котлета куриная с картофельным пюре",
+    "price": "173",
+    "old_price": "288",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kombo-nabor-kotleta-kurinaya-s-kartofelnym-pyure-i-salat-vitaminnyy-s-limonnoy-zapravkoy-105270/"
+    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-s-kartofelnym-pyure-20969/"
   },
-  "93168": {
-    "name": "Творог из козьего молока Белое золото натуральный без сахара 5% 100 г",
-    "price": "125",
-    "old_price": "209",
+  "129462": {
+    "name": "Торт \"Новогодний\" медовый",
+    "price": "570",
+    "old_price": "950",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/tvorog-iz-kozego-moloka-beloe-zoloto-naturalnyy-bez-sakhara-5-100-g-93168/"
+    "link": "https://vkusvill.ru/goods/tort-novogodniy-medovyy-129462/"
+  },
+  "111616": {
+    "name": "Паста \"Тальятелле\" с лимонной курицей",
+    "price": "198",
+    "old_price": "330",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pasta-talyatelle-s-limonnoy-kuritsey-111616/"
+  },
+  "71215": {
+    "name": "Биточек куриный с капустой и картофельным пюре",
+    "price": "150",
+    "old_price": "250",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bitochek-kurinyy-s-kapustoy-i-kartofelnym-pyure-71215/"
+  },
+  "93949": {
+    "name": "Куриное филе в хрустящей корочке с кисло-сладким соусом",
+    "price": "168",
+    "old_price": "280",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kurinoe-file-v-khrustyashchey-korochke-s-kislo-sladkim-sousom-93949/"
+  },
+  "61602": {
+    "name": "Суп с куриными фрикадельками и пастой \"Звездочки\"",
+    "price": "136",
+    "old_price": "226",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sup-s-kurinymi-frikadelkami-i-pastoy-zvezdochki-61602/"
+  },
+  "67243": {
+    "name": "Котлета \"Нежная\" со сливочным маслом и картофельным пюре",
+    "price": "150",
+    "old_price": "250",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kotleta-nezhnaya-so-slivochnym-maslom-i-kartofelnym-pyure-67243/"
+  },
+  "75130": {
+    "name": "Филе форели на пару",
+    "price": "353",
+    "old_price": "588",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/file-foreli-na-paru-75130/"
+  },
+  "128032": {
+    "name": "Слойка \"Татен\" с яблоком и корицей",
+    "price": "149",
+    "old_price": "248",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sloyka-taten-s-yablokom-i-koritsey-128032/"
+  },
+  "18361": {
+    "name": "Борщ \"Украинский\"",
+    "price": "139",
+    "old_price": "232",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/borshch-ukrainskiy-18361/"
+  },
+  "53515": {
+    "name": "Котлеты куриные с моцареллой с булгуром, киноа и овощами",
+    "price": "210",
+    "old_price": "350",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kotlety-kurinye-s-motsarelloy-s-bulgurom-53515/"
+  },
+  "108186": {
+    "name": "Салат с консервированным тунцом и яблоком",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-s-konservirovannym-tuntsom-i-yablokom-108186/"
+  },
+  "128166": {
+    "name": "Куриное филе с овощами и лимонным айоли",
+    "price": "216",
+    "old_price": "360",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kurinoe-file-s-ovoshchami-i-limonnym-ayoli-128166/"
+  },
+  "127449": {
+    "name": "Профитроли открытые бородинские с сельдью",
+    "price": "444",
+    "old_price": "740",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/profitroli-otkrytye-borodinskie-s-seldyu-127449/"
+  },
+  "30084": {
+    "name": "Котлетки рыбные с запеченными овощами",
+    "price": "197",
+    "old_price": "328",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kotletki-rybnye-s-zapechennymi-ovoshchami-30084/"
+  },
+  "27195": {
+    "name": "Суп щавелевый с курицей",
+    "price": "137",
+    "old_price": "228",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sup-shchavelevyy-s-kuritsey-27195/"
+  },
+  "106904": {
+    "name": "Макароны с тушёной говядиной",
+    "price": "174",
+    "old_price": "290",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/makarony-s-tushyenoy-govyadinoy-106904/"
+  },
+  "111102": {
+    "name": "Салат \"Зеленый\" с брынзой, эдамаме и медово-горчичным соусом",
+    "price": "204",
+    "old_price": "340",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-zelenyy-s-brynzoy-111102/"
+  },
+  "16943": {
+    "name": "Блины с творогом, 210 г",
+    "price": "132",
+    "old_price": "220",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bliny-s-tvorogom-16943/"
+  },
+  "29566": {
+    "name": "Йогурт высокобелковый 2,1%",
+    "price": "47",
+    "old_price": "78",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/yogurt-vysokobelkovyy-2-29566/"
+  },
+  "129669": {
+    "name": "Фрикадельки из говядины на подушке из овощного рагу",
+    "price": "219",
+    "old_price": "365",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/frikadelki-iz-govyadiny-na-podushke-iz-ovoshchnogo-ragu-129669/"
+  },
+  "89458": {
+    "name": "Салат \"Коул Слоу\" постный",
+    "price": "113",
+    "old_price": "188",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-koul-slou-postnyy-89458/"
+  },
+  "127741": {
+    "name": "Сэндвич на булочке кайзер с бужениной, омлетом и чеддером",
+    "price": "208",
+    "old_price": "347",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sendvich-na-bulochke-kayzer-s-buzheninoy-127741/"
+  },
+  "53516": {
+    "name": "Курица в сливочном соусе с гречкой",
+    "price": "186",
+    "old_price": "310",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kuritsa-v-slivochnom-souse-s-grechkoy-53516/"
+  },
+  "82233": {
+    "name": "Пирожное блинное шоколадное",
+    "price": "122",
+    "old_price": "204",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pirozhnoe-blinnoe-shokoladnoe-82233/"
+  },
+  "127274": {
+    "name": "Профитроли открытые с грибным жюльеном и пармезаном",
+    "price": "438",
+    "old_price": "730",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/profitroli-otkrytye-s-gribnym-zhyulenom-i-parmezanom-127274/"
+  },
+  "122564": {
+    "name": "Паста цельнозерновая с тунцом и запеченными томатами",
+    "price": "222",
+    "old_price": "370",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pasta-tselnozernovaya-s-tuntsom-i-zapechennymi-tomatami-122564/"
+  },
+  "58178": {
+    "name": "Крем-суп с тыквой и индейкой",
+    "price": "137",
+    "old_price": "228",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/krem-sup-s-tykvoy-i-indeykoy-58178/"
+  },
+  "126281": {
+    "name": "Салат руккола с креветкой, 450 г",
+    "price": "521",
+    "old_price": "868",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-rukkola-s-krevetkoy-126281/"
+  },
+  "122737": {
+    "name": "Куриное филе гриль с киноа и овощами",
+    "price": "251",
+    "old_price": "418",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kurinoe-file-gril-s-kinoa-i-ovoshchami-122737/"
+  },
+  "16416": {
+    "name": "Суп с фрикадельками из индейки",
+    "price": "136",
+    "old_price": "226",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sup-s-frikadelkami-iz-indeyki-16416/"
+  },
+  "21096": {
+    "name": "Коржик молочный",
+    "price": "52",
+    "old_price": "86",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/korzhik-molochnyy-21096/"
+  },
+  "105236": {
+    "name": "Паста-салат с соусом песто, индейкой, сыром и вялеными томатами",
+    "price": "192",
+    "old_price": "320",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pasta-salat-s-sousom-pesto-105236/"
+  },
+  "51360": {
+    "name": "Творог \"Пластовой\" 9%, 350 г",
+    "price": "150",
+    "old_price": "250",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tvorog-plastovoy-9-51360/"
+  },
+  "50389": {
+    "name": "Ролл \"Симфония классики\" с креветкой",
+    "price": "224",
+    "old_price": "374",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/roll-simfoniya-klassiki-s-krevetkoy-50389/"
+  },
+  "26904": {
+    "name": "Сэндвич с форелью.",
+    "price": "180",
+    "old_price": "300",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sendvich-s-forelyu-26904/"
+  },
+  "68084": {
+    "name": "Каша овсяная молочная с яблоком и корицей, 215 г",
+    "price": "124",
+    "old_price": "207",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kasha-ovsyanaya-molochnaya-s-yablokom-i-koritsey-68084/"
+  },
+  "101137": {
+    "name": "Торт \"Брауни\", веган",
+    "price": "407",
+    "old_price": "678",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-brauni-101137/"
+  },
+  "352": {
+    "name": "Творог детский \"Клубника\" 4,2%",
+    "price": "31",
+    "old_price": "52",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tvorog-detskiy-klubnika-4-352/"
+  },
+  "25044": {
+    "name": "Паста \"Болоньезе\"",
+    "price": "204",
+    "old_price": "340",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pasta-boloneze-25044/"
+  },
+  "96522": {
+    "name": "Десерт \"Морковный на двоих\" с сырно-сливочным кремом",
+    "price": "299",
+    "old_price": "498",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/desert-morkovnyy-na-dvoikh-s-syrno-slivochnym-kremom-96522/"
+  },
+  "125214": {
+    "name": "Сэндвич ролл \"Греческий\"",
+    "price": "160",
+    "old_price": "267",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sendvich-roll-grecheskiy-125214/"
+  },
+  "121449": {
+    "name": "Паста Тортильони с курицей и сыром в сливочно-томатном соусе",
+    "price": "185",
+    "old_price": "308",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pasta-tortiloni-s-kuritsey-i-syrom-v-slivochno-tomatnom-souse-121449/"
+  },
+  "28997": {
+    "name": "Оладьи куриные",
+    "price": "174",
+    "old_price": "290",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/oladi-kurinye-28997/"
+  },
+  "119677": {
+    "name": "Торт \"Банан-карамель\" с вареной сгущенкой",
+    "price": "512",
+    "old_price": "854",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-banan-karamel-s-varenoy-sgushchenkoy-119677/"
+  },
+  "272": {
+    "name": "Бифилайф детский без доб. сахара 2,9%",
+    "price": "35",
+    "old_price": "58",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bifilayf-detskiy-bez-dob-sakhara-2-272/"
+  },
+  "114282": {
+    "name": "Баклажаны по-сычуаньски, 200 г",
+    "price": "173",
+    "old_price": "288",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/baklazhany-po-sychuanski-114282/"
+  },
+  "1225": {
+    "name": "Сливки 10%, 450 мл",
+    "price": "91",
+    "old_price": "152",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/slivki-10-1225/"
+  },
+  "105273": {
+    "name": "Каша овсяная на безлактозном молоке с ягодами и миндальными лепестками, кафе",
+    "price": "132",
+    "old_price": "220",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kasha-ovsyanaya-na-bezlaktoznom-moloke-s-yagodami-i-mindalnymi-lepestkami-105273/"
+  },
+  "97288": {
+    "name": "Напиток кисломолочный PROTEIN+ \"Манго-персик\", 200 г",
+    "price": "111",
+    "old_price": "185",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/napitok-kislomolochnyy-protein-mango-persik-97288/"
+  },
+  "18354": {
+    "name": "Рис \"По-тайски\"",
+    "price": "150",
+    "old_price": "250",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ris-po-tayski-18354/"
+  },
+  "24132": {
+    "name": "Блины с вишней",
+    "price": "138",
+    "old_price": "230",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bliny-s-vishney-24132/"
+  },
+  "124387": {
+    "name": "Торт \"Поздравляем!\" медово-сметанный с брусникой",
+    "price": "701",
+    "old_price": "1168",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tort-pozdravlyaem-medovo-smetannyy-s-brusnikoy-124387/"
+  },
+  "89997": {
+    "name": "Капуста тушеная с овощами",
+    "price": "114",
+    "old_price": "190",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kapusta-tushenaya-s-ovoshchami-89997/"
+  },
+  "113987": {
+    "name": "Каша манная в наборе с клубничным топпингом",
+    "price": "126",
+    "old_price": "210",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kasha-mannaya-v-nabore-s-klubnichnym-toppingom-113987/"
+  },
+  "126598": {
+    "name": "Онигири \"Крабовый салат\"",
+    "price": "131",
+    "old_price": "218",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/onigiri-krabovyy-salat-126598/"
+  },
+  "128481": {
+    "name": "Блинчики постные на кокосовом напитке с вишней",
+    "price": "132",
+    "old_price": "220",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/blinchiki-postnye-na-kokosovom-napitke-s-vishney-128481/"
+  },
+  "124691": {
+    "name": "Плюшка \"Домашняя\" с корицей, 150 г",
+    "price": "59",
+    "old_price": "98",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/plyushka-domashnyaya-s-koritsey-124691/"
+  },
+  "65460": {
+    "name": "Изделие х/б из зеленой гречки (на закваске)",
+    "price": "86",
+    "old_price": "144",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/izdelie-kh-b-iz-zelenoy-grechki-na-zakvaske-65460/"
+  },
+  "71212": {
+    "name": "Салат с курицей, сыром \"Фета\" и виноградом",
+    "price": "203",
+    "old_price": "338",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-s-kuritsey-71212/"
+  },
+  "100737": {
+    "name": "Лепешка с сыром и картофелем, 2 шт",
+    "price": "172",
+    "old_price": "286",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/lepeshka-s-syrom-i-kartofelem-100737/"
+  },
+  "43088": {
+    "name": "Блины с грушей и мягким сыром",
+    "price": "137",
+    "old_price": "228",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bliny-s-grushey-i-myagkim-syrom-43088/"
+  },
+  "298": {
+    "name": "Бифилайф детский \"Черника\" 2,5%",
+    "price": "36",
+    "old_price": "60",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/bifilayf-detskiy-chernika-2-298/"
+  },
+  "108605": {
+    "name": "Гата миндальная",
+    "price": "162",
+    "old_price": "270",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/gata-mindalnaya-108605/"
+  },
+  "125235": {
+    "name": "Рулетики с грецким орехом",
+    "price": "167",
+    "old_price": "278",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ruletiki-s-gretskim-orekhom-125235/"
+  },
+  "65992": {
+    "name": "Хлеб \"Гречневый\" с луком, бездрожжевой",
+    "price": "63",
+    "old_price": "105",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-grechnevyy-s-lukom-65992/"
+  },
+  "118635": {
+    "name": "Йогурт питьевой \"Мадагаскарская ваниль\", 1,7%",
+    "price": "62",
+    "old_price": "104",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/yogurt-pitevoy-madagaskarskaya-vanil-118635/"
+  },
+  "112906": {
+    "name": "Рулет \"Классический\" с рикоттой, 250 г",
+    "price": "191",
+    "old_price": "318",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/rulet-klassicheskiy-s-rikottoy-112906/"
+  },
+  "123818": {
+    "name": "Крем-суп сырный в бутылке",
+    "price": "172",
+    "old_price": "287",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/krem-sup-syrnyy-v-butylke-123818/"
+  },
+  "118013": {
+    "name": "Сыр творожный \"Шеф-крем\" с белыми грибами, 170 г",
+    "price": "146",
+    "old_price": "244",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/syr-tvorozhnyy-shef-krem-s-belymi-gribami-118013/"
+  },
+  "98704": {
+    "name": "Твисты-мини с сыром",
+    "price": "167",
+    "old_price": "278",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/tvisty-mini-s-syrom-98704/"
+  },
+  "119527": {
+    "name": "Шницель куриный с пряным маслом и лимоном, 400 г",
+    "price": "324",
+    "old_price": "540",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/shnitsel-kurinyy-s-pryanym-maslom-i-limonom-119527/"
+  },
+  "82209": {
+    "name": "Молоко Вкуснотеево пастеризованное цельное 3,5-6% 900 г",
+    "price": "119",
+    "old_price": "199",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/moloko-vkusnoteevo-pasterizovannoe-tselnoe-3-82209/"
+  },
+  "128228": {
+    "name": "Йогурт детский Мама Лама со вкусом земляничного печенья 3,8% 100г",
+    "price": "29",
+    "old_price": "49",
+    "discount": "41",
+    "link": "https://vkusvill.ru/goods/yogurt-detskiy-mama-lama-so-vkusom-zemlyanichnogo-pechenya-3-128228/"
   }
 }
