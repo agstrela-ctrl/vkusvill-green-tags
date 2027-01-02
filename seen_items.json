@@ -41,6 +41,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
   },
+  "91179": {
+    "name": "Панини с курицей-гриль, моцареллой и огуречным релишем, кафе",
+    "price": "167",
+    "old_price": "278",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/panini-s-kuritsey-gril-91179/"
+  },
   "128312": {
     "name": "Говядина для запекания в маринаде",
     "price": "717",
@@ -83,13 +90,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lakomstvo-dlya-sobak-koziy-rog-na-verevke-97445/"
   },
-  "111616": {
-    "name": "Паста \"Тальятелле\" с лимонной курицей",
-    "price": "198",
-    "old_price": "330",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pasta-talyatelle-s-limonnoy-kuritsey-111616/"
-  },
   "127673": {
     "name": "Салат с тунцом, яйцом и слоеным тестом",
     "price": "233",
@@ -111,13 +111,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/plov-s-kuritsey-28799/"
   },
-  "61483": {
-    "name": "Салат \"Цезарь\" с курицей и пекинской капустой",
-    "price": "181",
-    "old_price": "301",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-tsezar-s-kuritsey-i-pekinskoy-kapustoy-61483/"
-  },
   "108186": {
     "name": "Салат с консервированным тунцом и яблоком",
     "price": "179",
@@ -138,13 +131,6 @@
     "old_price": "112",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-zernovoy-s-kurkumoy-112775/"
-  },
-  "113856": {
-    "name": "Салат из запеченной свеклы с сыром фета",
-    "price": "142",
-    "old_price": "236",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-iz-zapechennoy-svekly-s-syrom-feta-113856/"
   },
   "127541": {
     "name": "Профитроли открытые с риетом из печени трески и икры мойвы",
@@ -180,20 +166,6 @@
     "old_price": "298",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/profitroli-s-rietom-iz-tuntsa-128821/"
-  },
-  "39250": {
-    "name": "Чиабатта с курицей, пармезаном и соусом цезарь, кафе",
-    "price": "179",
-    "old_price": "298",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chiabatta-s-kuritsey-39250/"
-  },
-  "91179": {
-    "name": "Панини с курицей-гриль, моцареллой и огуречным релишем, кафе",
-    "price": "167",
-    "old_price": "278",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/panini-s-kuritsey-gril-91179/"
   },
   "89458": {
     "name": "Салат \"Коул Слоу\" постный",
@@ -257,20 +229,6 @@
     "old_price": "360",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kartofel-zharenyy-so-svininoy-i-gribami-v-smetannom-souse-68461/"
-  },
-  "117192": {
-    "name": "Филе лосося запеченное со сливочным пюре из шпината и кускусом",
-    "price": "287",
-    "old_price": "478",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/file-lososya-zapechennoe-so-slivochnym-pyure-iz-shpinata-i-kuskusom-117192/"
-  },
-  "39249": {
-    "name": "Чиабатта с курицей, моцареллой и омлетом, кафе",
-    "price": "173",
-    "old_price": "288",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/chiabatta-s-kuritsey-39249/"
   },
   "41137": {
     "name": "Гречневая лапша с индейкой",
