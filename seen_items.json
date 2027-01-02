@@ -1,4 +1,11 @@
 {
+  "128966": {
+    "name": "Икра форели из охлажденного сырья соленая пласт/б охл., 100 г",
+    "price": "1374",
+    "old_price": "2290",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/ikra-foreli-iz-okhlazhdennogo-syrya-solenaya-plast-b-okhl-128966/"
+  },
   "20969": {
     "name": "Котлета куриная с картофельным пюре",
     "price": "173",
@@ -19,6 +26,13 @@
     "old_price": "330",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ris-s-kurinoy-brizolyu-67492/"
+  },
+  "61483": {
+    "name": "Салат \"Цезарь\" с курицей и пекинской капустой",
+    "price": "181",
+    "old_price": "301",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-tsezar-s-kuritsey-i-pekinskoy-kapustoy-61483/"
   },
   "108186": {
     "name": "Салат с консервированным тунцом и яблоком",
@@ -68,5 +82,12 @@
     "old_price": "418",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kurinoe-file-gril-s-kinoa-i-ovoshchami-122737/"
+  },
+  "96332": {
+    "name": "Сырники на миндальной муке с сиропом топинамбура",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/syrniki-na-mindalnoy-muke-s-siropom-topinambura-96332/"
   }
 }
