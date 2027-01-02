@@ -1,4 +1,11 @@
 {
+  "731": {
+    "name": "Бананы",
+    "price": "103",
+    "old_price": "172",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/banany-731/"
+  },
   "20969": {
     "name": "Котлета куриная с картофельным пюре",
     "price": "173",
@@ -40,13 +47,6 @@
     "old_price": "50",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
-  },
-  "128312": {
-    "name": "Говядина для запекания в маринаде",
-    "price": "717",
-    "old_price": "1195",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/govyadina-dlya-zapekaniya-v-marinade-128312/"
   },
   "97445": {
     "name": "Лакомство для собак \"Козий рог\" на веревке",
