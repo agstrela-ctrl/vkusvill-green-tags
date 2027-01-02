@@ -13,13 +13,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-kurinyy-s-domashney-lapshoy-19434/"
   },
-  "113571": {
-    "name": "Батон \"Молодежная классика\", нарезка",
-    "price": "38",
-    "old_price": "63",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/baton-molodezhnaya-klassika-113571/"
-  },
   "106756": {
     "name": "Хлеб \"Монж\", нарезка",
     "price": "77",
@@ -33,13 +26,6 @@
     "old_price": "226",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-s-kurinymi-frikadelkami-i-pastoy-zvezdochki-61602/"
-  },
-  "67243": {
-    "name": "Котлета \"Нежная\" со сливочным маслом и картофельным пюре",
-    "price": "150",
-    "old_price": "250",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotleta-nezhnaya-so-slivochnym-maslom-i-kartofelnym-pyure-67243/"
   },
   "50163": {
     "name": "Суп-пюре \"Сырный\" с гренками, 260 г",
@@ -103,6 +89,20 @@
     "old_price": "262",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/pechene-rozovye-lepestki-s-vanilnoy-nachinkoy-100214/"
+  },
+  "97445": {
+    "name": "Лакомство для собак \"Козий рог\" на веревке",
+    "price": "227",
+    "old_price": "378",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/lakomstvo-dlya-sobak-koziy-rog-na-verevke-97445/"
+  },
+  "95288": {
+    "name": "Витамин А 10000 МЕ, 90 капсул",
+    "price": "192",
+    "old_price": "320",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/vitamin-a-10000-me-95288/"
   },
   "127573": {
     "name": "Творог мягкий высокобелковый протеиновый \"Вишня-черешня\" Shock Milk 1,4% 150г",
@@ -187,13 +187,6 @@
     "old_price": "112",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/izdelie-kh-b-zernovoy-s-kurkumoy-112775/"
-  },
-  "114976": {
-    "name": "Сырники классические жареные",
-    "price": "185",
-    "old_price": "308",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/syrniki-klassicheskie-zharenye-114976/"
   },
   "113856": {
     "name": "Салат из запеченной свеклы с сыром фета",
@@ -370,13 +363,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-s-kuritsey-39249/"
   },
-  "28997": {
-    "name": "Оладьи куриные",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/oladi-kurinye-28997/"
-  },
   "65395": {
     "name": "Сочники с творогом (набор 250 г)",
     "price": "222",
@@ -397,13 +383,6 @@
     "old_price": "350",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/grechnevaya-lapsha-s-indeykoy-41137/"
-  },
-  "61046": {
-    "name": "Суп \"Куриный\" с домашней лапшой, 390 грамм",
-    "price": "125",
-    "old_price": "208",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-kurinyy-s-domashney-lapshoy-61046/"
   },
   "119527": {
     "name": "Шницель куриный с пряным маслом и лимоном, 400 г",
