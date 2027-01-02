@@ -1,11 +1,4 @@
 {
-  "19434": {
-    "name": "Суп \"Куриный\" с домашней лапшой",
-    "price": "137",
-    "old_price": "228",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-kurinyy-s-domashney-lapshoy-19434/"
-  },
   "106756": {
     "name": "Хлеб \"Монж\", нарезка",
     "price": "77",
@@ -26,13 +19,6 @@
     "old_price": "50",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
-  },
-  "97445": {
-    "name": "Лакомство для собак \"Козий рог\" на веревке",
-    "price": "227",
-    "old_price": "378",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/lakomstvo-dlya-sobak-koziy-rog-na-verevke-97445/"
   },
   "20969": {
     "name": "Котлета куриная с картофельным пюре",
@@ -97,13 +83,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-kurinoy-pechenyu-i-morkovyu-po-koreyski-123942/"
   },
-  "68804": {
-    "name": "Каша пшенная молочная с тыквой, 250 г",
-    "price": "149",
-    "old_price": "248",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kasha-pshennaya-molochnaya-s-tykvoy-68804/"
-  },
   "58178": {
     "name": "Крем-суп с тыквой и индейкой",
     "price": "137",
@@ -124,13 +103,6 @@
     "old_price": "418",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kurinoe-file-gril-s-kinoa-i-ovoshchami-122737/"
-  },
-  "68461": {
-    "name": "Картофель жареный со свининой и грибами в сметанном соусе",
-    "price": "216",
-    "old_price": "360",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/kartofel-zharenyy-so-svininoy-i-gribami-v-smetannom-souse-68461/"
   },
   "95288": {
     "name": "Витамин А 10000 МЕ, 90 капсул",
