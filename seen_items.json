@@ -6,13 +6,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-kurinaya-s-kartofelnym-pyure-20969/"
   },
-  "111616": {
-    "name": "Паста \"Тальятелле\" с лимонной курицей",
-    "price": "198",
-    "old_price": "330",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/pasta-talyatelle-s-limonnoy-kuritsey-111616/"
-  },
   "19434": {
     "name": "Суп \"Куриный\" с домашней лапшой",
     "price": "137",
@@ -55,12 +48,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-pyure-syrnyy-s-grenkami-50163/"
   },
-  "53515": {
-    "name": "Котлеты куриные с моцареллой с булгуром, киноа и овощами",
-    "price": "210",
-    "old_price": "350",
+  "29522": {
+    "name": "Голубцы ленивые в сметанном соусе",
+    "price": "150",
+    "old_price": "250",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/kotlety-kurinye-s-motsarelloy-s-bulgurom-53515/"
+    "link": "https://vkusvill.ru/goods/golubtsy-lenivye-v-smetannom-souse-29522/"
+  },
+  "75244": {
+    "name": "Котлета куриная с фарфалле",
+    "price": "156",
+    "old_price": "260",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kotleta-kurinaya-s-farfalle-75244/"
   },
   "106904": {
     "name": "Макароны с тушёной говядиной",
@@ -76,12 +76,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
   },
-  "24027": {
-    "name": "Тальятелле с курицей в сырном соусе",
-    "price": "179",
-    "old_price": "298",
+  "58178": {
+    "name": "Крем-суп с тыквой и индейкой",
+    "price": "137",
+    "old_price": "228",
     "discount": "40",
-    "link": "https://vkusvill.ru/goods/talyatelle-s-kuritsey-v-syrnom-souse-24027/"
+    "link": "https://vkusvill.ru/goods/krem-sup-s-tykvoy-i-indeykoy-58178/"
   },
   "20835": {
     "name": "Блины с ветчиной (из свинины) и с сыром",
@@ -125,6 +125,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-myagkiy-vysokobelkovyy-proteinovyy-vishnya-chereshnya-shock-milk-1-127573/"
   },
+  "111616": {
+    "name": "Паста \"Тальятелле\" с лимонной курицей",
+    "price": "198",
+    "old_price": "330",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/pasta-talyatelle-s-limonnoy-kuritsey-111616/"
+  },
   "67492": {
     "name": "Рис с куриной бризолью",
     "price": "198",
@@ -139,19 +146,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/plov-s-kuritsey-28799/"
   },
-  "29522": {
-    "name": "Голубцы ленивые в сметанном соусе",
-    "price": "150",
-    "old_price": "250",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/golubtsy-lenivye-v-smetannom-souse-29522/"
-  },
   "38253": {
     "name": "Запеканка творожная с клубникой без добавленного сахара",
     "price": "173",
     "old_price": "288",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/zapekanka-tvorozhnaya-s-klubnikoy-bez-dobavlennogo-sakhara-38253/"
+  },
+  "53515": {
+    "name": "Котлеты куриные с моцареллой с булгуром, киноа и овощами",
+    "price": "210",
+    "old_price": "350",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kotlety-kurinye-s-motsarelloy-s-bulgurom-53515/"
   },
   "108186": {
     "name": "Салат с консервированным тунцом и яблоком",
@@ -166,6 +173,13 @@
     "old_price": "315",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shnitsel-kurinyy-katsu-s-kartofelem-po-koreyski-128034/"
+  },
+  "113856": {
+    "name": "Салат из запеченной свеклы с сыром фета",
+    "price": "142",
+    "old_price": "236",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-iz-zapechennoy-svekly-s-syrom-feta-113856/"
   },
   "114976": {
     "name": "Сырники классические жареные",
@@ -195,6 +209,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/panini-s-kuritsey-gril-91179/"
   },
+  "89458": {
+    "name": "Салат \"Коул Слоу\" постный",
+    "price": "113",
+    "old_price": "188",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-koul-slou-postnyy-89458/"
+  },
   "128821": {
     "name": "Профитроли с риетом из тунца",
     "price": "179",
@@ -208,6 +229,13 @@
     "old_price": "218",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-kurinoy-pechenyu-i-morkovyu-po-koreyski-123942/"
+  },
+  "24027": {
+    "name": "Тальятелле с курицей в сырном соусе",
+    "price": "179",
+    "old_price": "298",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/talyatelle-s-kuritsey-v-syrnom-souse-24027/"
   },
   "122737": {
     "name": "Куриное филе гриль с киноа и овощами",
