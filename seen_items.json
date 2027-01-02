@@ -90,13 +90,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lakomstvo-dlya-sobak-koziy-rog-na-verevke-97445/"
   },
-  "95288": {
-    "name": "Витамин А 10000 МЕ, 90 капсул",
-    "price": "192",
-    "old_price": "320",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/vitamin-a-10000-me-95288/"
-  },
   "111616": {
     "name": "Паста \"Тальятелле\" с лимонной курицей",
     "price": "198",
@@ -321,13 +314,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/chiabatta-s-kuritsey-39249/"
   },
-  "65395": {
-    "name": "Сочники с творогом (набор 250 г)",
-    "price": "222",
-    "old_price": "370",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sochniki-s-tvorogom-nabor-250-g-65395/"
-  },
   "126946": {
     "name": "Салат \"Цезарь\" с креветками, 450 г",
     "price": "541",
@@ -348,5 +334,12 @@
     "old_price": "540",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/shnitsel-kurinyy-s-pryanym-maslom-i-limonom-119527/"
+  },
+  "95288": {
+    "name": "Витамин А 10000 МЕ, 90 капсул",
+    "price": "192",
+    "old_price": "320",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/vitamin-a-10000-me-95288/"
   }
 }
