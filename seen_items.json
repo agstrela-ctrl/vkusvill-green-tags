@@ -1,11 +1,4 @@
 {
-  "606": {
-    "name": "Морковь",
-    "price": "41",
-    "old_price": "68",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/morkov-606/"
-  },
   "106756": {
     "name": "Хлеб \"Монж\", нарезка",
     "price": "77",
@@ -19,6 +12,13 @@
     "old_price": "50",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
+  },
+  "606": {
+    "name": "Морковь",
+    "price": "41",
+    "old_price": "68",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/morkov-606/"
   },
   "20969": {
     "name": "Котлета куриная с картофельным пюре",
