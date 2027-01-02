@@ -27,13 +27,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-monzh-106756/"
   },
-  "127673": {
-    "name": "Салат с тунцом, яйцом и слоеным тестом",
-    "price": "233",
-    "old_price": "388",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/salat-s-tuntsom-127673/"
-  },
   "61602": {
     "name": "Суп с куриными фрикадельками и пастой \"Звездочки\"",
     "price": "136",
@@ -146,12 +139,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-blinnyy-shokoladnyy-29906/"
   },
+  "127673": {
+    "name": "Салат с тунцом, яйцом и слоеным тестом",
+    "price": "233",
+    "old_price": "388",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-s-tuntsom-127673/"
+  },
   "67492": {
     "name": "Рис с куриной бризолью",
     "price": "198",
     "old_price": "330",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/ris-s-kurinoy-brizolyu-67492/"
+  },
+  "34217": {
+    "name": "Батон нарезной, половинка",
+    "price": "28",
+    "old_price": "46",
+    "discount": "39",
+    "link": "https://vkusvill.ru/goods/baton-nareznoy-34217/"
   },
   "28799": {
     "name": "Плов с курицей",
@@ -230,6 +237,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lazanya-s-kuritsey-111618/"
   },
+  "58728": {
+    "name": "Хлеб цельнозерновой с отрубями",
+    "price": "180",
+    "old_price": "300",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-tselnozernovoy-s-otrubyami-58728/"
+  },
   "127541": {
     "name": "Профитроли открытые с риетом из печени трески и икры мойвы",
     "price": "528",
@@ -257,6 +271,13 @@
     "old_price": "298",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/desert-bonfua-s-tselnoy-klubnikoy-i-krem-chiz-102917/"
+  },
+  "89186": {
+    "name": "Хлеб \"На кефире с сывороткой\", нарезка",
+    "price": "60",
+    "old_price": "100",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-na-kefire-s-syvorotkoy-89186/"
   },
   "89458": {
     "name": "Салат \"Коул Слоу\" постный",
