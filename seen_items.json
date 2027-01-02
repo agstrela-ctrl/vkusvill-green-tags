@@ -6,19 +6,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-kurinaya-s-kartofelnym-pyure-20969/"
   },
-  "19080": {
-    "name": "Хлеб \"Донской\", нарезка",
-    "price": "30",
-    "old_price": "50",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
-  },
   "61602": {
     "name": "Суп с куриными фрикадельками и пастой \"Звездочки\"",
     "price": "136",
     "old_price": "226",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-s-kurinymi-frikadelkami-i-pastoy-zvezdochki-61602/"
+  },
+  "19080": {
+    "name": "Хлеб \"Донской\", нарезка",
+    "price": "30",
+    "old_price": "50",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
   },
   "67492": {
     "name": "Рис с куриной бризолью",
@@ -68,13 +68,6 @@
     "old_price": "228",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/krem-sup-s-tykvoy-i-indeykoy-58178/"
-  },
-  "16416": {
-    "name": "Суп с фрикадельками из индейки",
-    "price": "136",
-    "old_price": "226",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/sup-s-frikadelkami-iz-indeyki-16416/"
   },
   "122737": {
     "name": "Куриное филе гриль с киноа и овощами",
