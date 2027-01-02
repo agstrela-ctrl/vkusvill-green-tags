@@ -48,13 +48,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-pyure-syrnyy-s-grenkami-50163/"
   },
-  "29522": {
-    "name": "Голубцы ленивые в сметанном соусе",
-    "price": "150",
-    "old_price": "250",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/golubtsy-lenivye-v-smetannom-souse-29522/"
-  },
   "75244": {
     "name": "Котлета куриная с фарфалле",
     "price": "156",
@@ -377,26 +370,12 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/oladi-kurinye-28997/"
   },
-  "108520": {
-    "name": "Вертута с картофелем и грибами (постная)",
-    "price": "126",
-    "old_price": "210",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/vertuta-s-kartofelem-i-gribami-postnaya-108520/"
-  },
   "65395": {
     "name": "Сочники с творогом (набор 250 г)",
     "price": "222",
     "old_price": "370",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sochniki-s-tvorogom-nabor-250-g-65395/"
-  },
-  "125236": {
-    "name": "Галета \"Вишневая\" без добавления сахара",
-    "price": "148",
-    "old_price": "246",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/galeta-vishnevaya-bez-dobavleniya-sakhara-125236/"
   },
   "126946": {
     "name": "Салат \"Цезарь\" с креветками, 450 г",
