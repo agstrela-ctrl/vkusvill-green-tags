@@ -97,19 +97,19 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/lakomstvo-dlya-sobak-koziy-rog-na-verevke-97445/"
   },
-  "95288": {
-    "name": "Витамин А 10000 МЕ, 90 капсул",
-    "price": "192",
-    "old_price": "320",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/vitamin-a-10000-me-95288/"
-  },
   "127573": {
     "name": "Творог мягкий высокобелковый протеиновый \"Вишня-черешня\" Shock Milk 1,4% 150г",
     "price": "89",
     "old_price": "149",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-myagkiy-vysokobelkovyy-proteinovyy-vishnya-chereshnya-shock-milk-1-127573/"
+  },
+  "95288": {
+    "name": "Витамин А 10000 МЕ, 90 капсул",
+    "price": "192",
+    "old_price": "320",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/vitamin-a-10000-me-95288/"
   },
   "111616": {
     "name": "Паста \"Тальятелле\" с лимонной курицей",
