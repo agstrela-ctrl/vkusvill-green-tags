@@ -62,13 +62,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotleta-kurinaya-s-farfalle-75244/"
   },
-  "106904": {
-    "name": "Макароны с тушёной говядиной",
-    "price": "174",
-    "old_price": "290",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/makarony-s-tushyenoy-govyadinoy-106904/"
-  },
   "19080": {
     "name": "Хлеб \"Донской\", нарезка",
     "price": "30",
@@ -117,13 +110,6 @@
     "old_price": "149",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-myagkiy-vysokobelkovyy-proteinovyy-vishnya-chereshnya-shock-milk-1-127573/"
-  },
-  "58178": {
-    "name": "Крем-суп с тыквой и индейкой",
-    "price": "137",
-    "old_price": "228",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krem-sup-s-tykvoy-i-indeykoy-58178/"
   },
   "111616": {
     "name": "Паста \"Тальятелле\" с лимонной курицей",
@@ -320,6 +306,13 @@
     "old_price": "248",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kasha-pshennaya-molochnaya-s-tykvoy-68804/"
+  },
+  "58178": {
+    "name": "Крем-суп с тыквой и индейкой",
+    "price": "137",
+    "old_price": "228",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/krem-sup-s-tykvoy-i-indeykoy-58178/"
   },
   "24027": {
     "name": "Тальятелле с курицей в сырном соусе",
