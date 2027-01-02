@@ -76,13 +76,6 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/khleb-donskoy-19080/"
   },
-  "58178": {
-    "name": "Крем-суп с тыквой и индейкой",
-    "price": "137",
-    "old_price": "228",
-    "discount": "40",
-    "link": "https://vkusvill.ru/goods/krem-sup-s-tykvoy-i-indeykoy-58178/"
-  },
   "20835": {
     "name": "Блины с ветчиной (из свинины) и с сыром",
     "price": "167",
@@ -111,6 +104,13 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tort-brauni-101137/"
   },
+  "65395": {
+    "name": "Сочники с творогом (набор 250 г)",
+    "price": "222",
+    "old_price": "370",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/sochniki-s-tvorogom-nabor-250-g-65395/"
+  },
   "121881": {
     "name": "Котлеты для бургера из мяса цыплят-бройлеров \"Формула фитнеса\"",
     "price": "120",
@@ -124,6 +124,13 @@
     "old_price": "149",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/tvorog-myagkiy-vysokobelkovyy-proteinovyy-vishnya-chereshnya-shock-milk-1-127573/"
+  },
+  "58178": {
+    "name": "Крем-суп с тыквой и индейкой",
+    "price": "137",
+    "old_price": "228",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/krem-sup-s-tykvoy-i-indeykoy-58178/"
   },
   "111616": {
     "name": "Паста \"Тальятелле\" с лимонной курицей",
@@ -160,12 +167,26 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/kotlety-kurinye-s-motsarelloy-s-bulgurom-53515/"
   },
+  "61483": {
+    "name": "Салат \"Цезарь\" с курицей и пекинской капустой",
+    "price": "181",
+    "old_price": "301",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-tsezar-s-kuritsey-i-pekinskoy-kapustoy-61483/"
+  },
   "108186": {
     "name": "Салат с консервированным тунцом и яблоком",
     "price": "179",
     "old_price": "298",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-konservirovannym-tuntsom-i-yablokom-108186/"
+  },
+  "89206": {
+    "name": "Салат \"Столичный\", 300 г",
+    "price": "203",
+    "old_price": "338",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/salat-stolichnyy-89206/"
   },
   "128034": {
     "name": "Шницель куриный кацу с картофелем по-корейски",
@@ -187,6 +208,13 @@
     "old_price": "308",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/syrniki-klassicheskie-zharenye-114976/"
+  },
+  "111618": {
+    "name": "Лазанья с курицей",
+    "price": "233",
+    "old_price": "388",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/lazanya-s-kuritsey-111618/"
   },
   "127541": {
     "name": "Профитроли открытые с риетом из печени трески и икры мойвы",
@@ -223,12 +251,33 @@
     "discount": "40",
     "link": "https://vkusvill.ru/goods/profitroli-s-rietom-iz-tuntsa-128821/"
   },
+  "53516": {
+    "name": "Курица в сливочном соусе с гречкой",
+    "price": "186",
+    "old_price": "310",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kuritsa-v-slivochnom-souse-s-grechkoy-53516/"
+  },
   "123942": {
     "name": "Салат с куриной печенью и морковью по-корейски",
     "price": "131",
     "old_price": "218",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/salat-s-kurinoy-pechenyu-i-morkovyu-po-koreyski-123942/"
+  },
+  "78288": {
+    "name": "Каша пшенно-рисовая на молоке, 270 г",
+    "price": "120",
+    "old_price": "200",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kasha-pshenno-risovaya-na-moloke-78288/"
+  },
+  "68804": {
+    "name": "Каша пшенная молочная с тыквой, 250 г",
+    "price": "149",
+    "old_price": "248",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kasha-pshennaya-molochnaya-s-tykvoy-68804/"
   },
   "24027": {
     "name": "Тальятелле с курицей в сырном соусе",
@@ -250,6 +299,20 @@
     "old_price": "226",
     "discount": "40",
     "link": "https://vkusvill.ru/goods/sup-s-frikadelkami-iz-indeyki-16416/"
+  },
+  "96067": {
+    "name": "Конвертики с яйцом и луком",
+    "price": "137",
+    "old_price": "229",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/konvertiki-s-yaytsom-i-lukom-96067/"
+  },
+  "68461": {
+    "name": "Картофель жареный со свининой и грибами в сметанном соусе",
+    "price": "216",
+    "old_price": "360",
+    "discount": "40",
+    "link": "https://vkusvill.ru/goods/kartofel-zharenyy-so-svininoy-i-gribami-v-smetannom-souse-68461/"
   },
   "39249": {
     "name": "Чиабатта с курицей, моцареллой и омлетом, кафе",
